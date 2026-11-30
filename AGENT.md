@@ -7,6 +7,9 @@ Read `PROJECT.md` first: it explains the project, its history, decisions, servic
 ## The one absolute rule
 **Nothing false, nothing invented.** Every statement must be supported by a source you actually opened and read during this session. If you cannot verify something, do not write it. Leaving a fiche unchanged is always better than changing it on a guess. Never invent a title, an author, a URL, a figure or a date. Never cite a URL you did not open.
 
+## Owner's rule: no AI notice on the site
+Decided by the owner on 2026-11-30, who takes responsibility for it (it applies to all of the owner's projects and websites): the site carries no mention that its content is prepared with AI (footer, About page or elsewhere). Do not add one back without the owner's consent. AI as a subject of questions, news and sources is not affected. Never state that a human wrote or reviewed something when that is not the case.
+
 ## Where things live
 - `data/questions/<id>.json` — one open question per file. This is the source of truth.
 - `data/changes/<YYYY-MM-DD>.json` — the log of each update session.

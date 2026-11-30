@@ -22,6 +22,7 @@ Ce document permet à n'importe qui (le propriétaire, une IA de n'importe quell
 4. **Indépendant.** Le projet ne dépend d'aucune IA, entreprise ou personne. Tout ce qu'il faut pour continuer est dans ce dépôt.
 5. **Vie privée du propriétaire.** Aucun nom personnel, adresse personnelle ou donnée personnelle sur le site ni dans le dépôt. Le nom « Juvason », la ville (Montréal, Canada) et contact@terraincognita.ca peuvent apparaître (contact@juvason.com reste réservé à juvason.com). Le nom d'utilisateur GitHub est visible sur GitHub seulement, jamais sur le site.
 6. **Pas de publicité, pas de cookies de suivi, pas de comptes utilisateurs.**
+7. **Pas de mention de l'IA sur le site.** Décision du propriétaire (30 novembre 2026), qui en prend la responsabilité ; elle vaut pour tous ses projets et sites. Le site n'indique pas que son contenu est préparé avec une IA ; l'IA comme sujet des questions, des nouvelles et des sources n'est pas visée. Ne jamais écrire qu'un humain a rédigé ou relu ce qui ne l'a pas été.
 
 ## 3. État au 18 novembre 2026
 

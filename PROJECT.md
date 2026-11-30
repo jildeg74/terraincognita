@@ -101,6 +101,7 @@ site/                      site public généré (ne pas éditer à la main)
 
 ## 9. Journal
 
+- **2026-11-30** — Page « À propos » (7 langues) : à la demande du propriétaire, elle ne contient plus aucune mention de la préparation du contenu avec une IA (phrase sur le premier relevé, « second agent » devenu « seconde vérification », « IA ou humain » retiré). Ne pas réintroduire cette mention sans son accord. L'avertissement « pas encore relu par des spécialistes » reste.
 - **2026-11-30** — « Quoi de neuf » : comptes de sources recalculés d'après l'historique du dépôt (19/11 : 47 → 19 ; 21/11 : 8 → 2 ; 23/11 : 2 → 3 ; 30/11 : 5 confirmé). Le 18/11 (100, mise en ligne initiale) reste tel quel : l'historique commence ce jour-là, il n'y a pas d'état antérieur à comparer. Consigne précisée dans `AGENT.md` (étape 4).
 - **2026-11-30** — Correction du « Quoi de neuf » : le compte de la séance du jour passe de 54 à 5 (questions ayant reçu une nouvelle source). 54 comptait les adresses ouvertes pendant la veille, ce que le site affichait à tort comme « Sources ajoutées à 54 questions ».
 - **2026-11-30** — Pied de la page d'accueil : la mention « Relevé réalisé par Claude » et la date sont retirées dans les 7 langues, à la demande du propriétaire. L'avertissement « pas encore relu par des spécialistes » reste ; la page « À propos » continue d'indiquer que le premier relevé a été préparé avec des agents de recherche IA.

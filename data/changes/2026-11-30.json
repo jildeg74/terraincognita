@@ -1,0 +1,97 @@
+{
+ "date": "2026-11-30",
+ "items": [
+  {
+   "f": "n",
+   "q": "riemann"
+  },
+  {
+   "f": "known",
+   "q": "riemann"
+  },
+  {
+   "f": "block",
+   "q": "riemann"
+  },
+  {
+   "f": "leads",
+   "q": "riemann"
+  },
+  {
+   "f": "src",
+   "q": "riemann"
+  },
+  {
+   "f": "sub",
+   "q": "riemann"
+  },
+  {
+   "f": "known",
+   "q": "premiers-jumeaux"
+  },
+  {
+   "f": "src",
+   "q": "premiers-jumeaux"
+  },
+  {
+   "f": "known",
+   "q": "biodiversite"
+  },
+  {
+   "f": "src",
+   "q": "biodiversite"
+  },
+  {
+   "f": "known",
+   "q": "vivre-espace"
+  },
+  {
+   "f": "src",
+   "q": "vivre-espace"
+  },
+  {
+   "f": "known",
+   "q": "maths-ia"
+  },
+  {
+   "f": "src",
+   "q": "maths-ia"
+  },
+  {
+   "f": "known",
+   "q": "origine-univers"
+  },
+  {
+   "f": "block",
+   "q": "origine-univers"
+  },
+  {
+   "f": "sub",
+   "q": "origine-univers"
+  },
+  {
+   "f": "known",
+   "q": "neuromorphique"
+  },
+  {
+   "f": "block",
+   "q": "neuromorphique"
+  },
+  {
+   "f": "known",
+   "q": "collatz"
+  },
+  {
+   "f": "src",
+   "q": "energie-sombre"
+  },
+  {
+   "k": "sources",
+   "n": 54
+  },
+  {
+   "k": "note",
+   "text": "Weekly check of the week-49 quarter: 20 of 25 questions checked, plus riemann because of the proof announced on 2026-11-20 (status raised to 'close', not solved: no peer-reviewed publication found). Not marked as checked: alzheimer, dispersion-humaine, neuromorphique, obesite, vaccin-vih (at least one listed source could not be opened). Arabic text fixed in collatz, neuromorphique and origine-univers (two fields were swapped in the last two). Independent verifier: no change rejected, corrections to riemann, premiers-jumeaux, biodiversite and origine-univers applied and approved. No 'In depth' section added this session."
+  }
+ ]
+}

@@ -1,59 +1,59 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-11-30",
  "d": "M",
  "i18n": {
   "ar": {
-   "block": "لم ينجح أي نهج منذ عام 1859.",
-   "known": "جرى التحقق منها حاسوبيًا في تريليونات الحالات. وهي تتحكم في توزّع الأعداد الأولية.",
-   "leads": "الروابط مع فيزياء المصفوفات العشوائية، والبراهين الصورية المتحقَّق منها حاسوبيًا.",
+   "block": "بعد الإعلان بوقت قصير، قال عالم الرياضيات كيفن بازارد (Kevin Buzzard) إنه لا يُعرف بعدُ لماذا المبرهنة صحيحة. وقد نُشر البرهان أول مرة في نحو 17 مليون سطر من الشفرة، ولا تزال أفكاره الجديدة بحاجة إلى شرح. والمسألة لم تُحسم رسميًا: إذ يصنّف معهد كلاي المسألة بأنها «نشطة»، وتشترط جائزته النشر وانتظار عامين على الأقل وقبولًا واسعًا.",
+   "known": "تحققت الحواسيب من أول 10 تريليونات صفر، وترتبط الفرضية ارتباطًا وثيقًا بطريقة توزّع الأعداد الأولية. وفي 20 نوفمبر 2026 أعلن ليفنت ألبوغه (Levent Alpöge) من Anthropic عن برهان يقول إنه طوّره بمساعدة الذكاء الاصطناعي Claude، ومكتوب على شكل شفرة حاسوبية بلغة Lean. وتقول منظمة Lean Focused Research Organization ومبادرة Mathlib Initiative إن لديهما ثقة كاملة بأنه صحيح.",
+   "leads": "تحويل البرهان الحاسوبي إلى رياضيات يستطيع الناس قراءتها وفهمها؛ والروابط مع نظرية المصفوفات العشوائية.",
    "s": "فرضية ريمان",
    "t": "هل فرضية ريمان صحيحة؟",
    "why": "للأعداد الأولية أهمية في الرياضيات البحتة وتطبيقاتها، ومع ذلك لا تتبع أي نمط منتظم. ومن شأن البرهان أن يخبرنا بمدى ابتعاد الأعداد الأولية عن توزّعها المتوسط، وأن يلقي الضوء على كثير من ألغاز توزيعها."
   },
   "en": {
-   "block": "No approach has succeeded since 1859.",
-   "known": "Checked by computer for trillions of cases. It governs how prime numbers are distributed.",
-   "leads": "Links with random-matrix physics, computer-verified formal proofs.",
+   "block": "Shortly after the announcement, mathematician Kevin Buzzard said that it was not yet known why the theorem is true. The proof was first released as about 17 million lines of code, and its new ideas still need to be explained. The question is not officially settled: the Clay Institute lists the problem as 'Active', and its prize requires publication, at least two years of waiting and wide acceptance.",
+   "known": "Computers have checked the first 10 trillion zeros, and the hypothesis is closely tied to how prime numbers are distributed. On 20 November 2026, Levent Alpöge of Anthropic announced a proof, which he says he developed with the help of the AI Claude, written as computer code in the Lean language. The Lean Focused Research Organization and the Mathlib Initiative say they have full confidence that it is correct.",
+   "leads": "Turning the computer proof into mathematics that people can read and understand; links with the theory of random matrices.",
    "s": "Riemann hypothesis",
    "t": "Is the Riemann hypothesis true?",
    "why": "Prime numbers matter in pure mathematics and its applications, yet they follow no regular pattern. A proof would tell us how far the primes stray from their average spread and shed light on many mysteries of how they are distributed."
   },
   "es": {
-   "block": "Ningún enfoque ha tenido éxito desde 1859.",
-   "known": "Se ha comprobado por ordenador en billones de casos. Rige cómo se distribuyen los números primos.",
-   "leads": "Vínculos con la física de matrices aleatorias, demostraciones formales verificadas por ordenador.",
+   "block": "Poco después del anuncio, el matemático Kevin Buzzard dijo que aún no se sabía por qué el teorema es cierto. La demostración se difundió primero como unos 17 millones de líneas de código, y sus ideas nuevas todavía deben explicarse. La cuestión no está resuelta oficialmente: el Instituto Clay clasifica el problema como «activo», y su premio exige publicación, al menos dos años de espera y una amplia aceptación.",
+   "known": "Los ordenadores han comprobado los primeros 10 billones de ceros, y la hipótesis está estrechamente ligada a cómo se distribuyen los números primos. El 20 de noviembre de 2026, Levent Alpöge, de Anthropic, anunció una demostración, que según dice desarrolló con ayuda de la IA Claude, escrita como código informático en el lenguaje Lean. La Lean Focused Research Organization y la Mathlib Initiative afirman tener plena confianza en que es correcta.",
+   "leads": "Convertir la demostración informática en matemáticas que se puedan leer y comprender; vínculos con la teoría de matrices aleatorias.",
    "s": "Hipótesis de Riemann",
    "t": "¿Es cierta la hipótesis de Riemann?",
    "why": "Los números primos importan en las matemáticas puras y sus aplicaciones, pero no siguen ningún patrón regular. Una demostración nos diría cuánto se desvían los primos de su reparto medio y arrojaría luz sobre muchos misterios de su distribución."
   },
   "fr": {
-   "block": "Aucune approche n'a abouti depuis 1859.",
-   "known": "Vérifiée par ordinateur pour des milliers de milliards de cas. Elle gouverne la répartition des nombres premiers.",
-   "leads": "Liens avec la physique des matrices aléatoires, preuves formelles vérifiées par ordinateur.",
+   "block": "Peu après l'annonce, le mathématicien Kevin Buzzard disait que l'on ne savait pas encore pourquoi le théorème est vrai. La preuve a d'abord été diffusée sous la forme d'environ 17 millions de lignes de code, et ses idées nouvelles restent à expliquer. La question n'est pas officiellement réglée : l'Institut Clay classe le problème comme « actif », et son prix exige une publication, au moins deux ans d'attente et une large acceptation.",
+   "known": "Les ordinateurs ont vérifié les 10 000 premiers milliards de zéros, et l'hypothèse est étroitement liée à la répartition des nombres premiers. Le 20 novembre 2026, Levent Alpöge, d'Anthropic, a annoncé une preuve, qu'il dit avoir mise au point avec l'aide de l'IA Claude, écrite sous forme de code informatique dans le langage Lean. La Lean Focused Research Organization et la Mathlib Initiative disent avoir pleine confiance dans son exactitude.",
+   "leads": "Transformer la preuve informatique en mathématiques que l'on peut lire et comprendre ; liens avec la théorie des matrices aléatoires.",
    "s": "Hypothèse de Riemann",
    "t": "L'hypothèse de Riemann est-elle vraie ?",
    "why": "Les nombres premiers comptent en mathématiques pures et dans leurs applications, mais ils ne suivent aucun motif régulier. Une preuve dirait à quel point les nombres premiers s'écartent de leur répartition moyenne et éclairerait de nombreux mystères de leur distribution."
   },
   "hi": {
-   "block": "1859 से अब तक कोई तरीका सफल नहीं हुआ है।",
-   "known": "कंप्यूटर से खरबों मामलों में जाँची जा चुकी है। यह तय करती है कि अभाज्य संख्याएँ कैसे वितरित होती हैं।",
-   "leads": "रैंडम-मैट्रिक्स भौतिकी से संबंध, कंप्यूटर द्वारा सत्यापित औपचारिक प्रमाण।",
+   "block": "घोषणा के कुछ ही समय बाद गणितज्ञ केविन बज़र्ड (Kevin Buzzard) ने कहा कि अभी यह पता नहीं है कि यह प्रमेय क्यों सही है। प्रमाण पहली बार लगभग 1.7 करोड़ पंक्तियों के कोड के रूप में जारी किया गया था, और इसके नए विचारों को समझाया जाना बाकी है। प्रश्न आधिकारिक रूप से सुलझा नहीं है: क्ले इंस्टीट्यूट इस समस्या को ‘सक्रिय’ (Active) बताता है, और उसके पुरस्कार के लिए प्रकाशन, कम से कम दो वर्ष की प्रतीक्षा और व्यापक स्वीकृति ज़रूरी है।",
+   "known": "कंप्यूटरों ने पहले 10 लाख करोड़ (10,000,000,000,000) शून्यों की जाँच की है, और इस परिकल्पना का अभाज्य संख्याओं के वितरण से गहरा संबंध है। 20 नवंबर 2026 को Anthropic के लेवेंट आल्पोगे (Levent Alpöge) ने एक प्रमाण की घोषणा की, जिसे उनके अनुसार उन्होंने AI Claude की मदद से तैयार किया और जो Lean भाषा में कंप्यूटर कोड के रूप में लिखा गया है। Lean Focused Research Organization और Mathlib Initiative का कहना है कि उन्हें इसके सही होने पर पूरा भरोसा है।",
+   "leads": "कंप्यूटर प्रमाण को ऐसे गणित में बदलना जिसे लोग पढ़ और समझ सकें; रैंडम-मैट्रिक्स सिद्धांत से संबंध।",
    "s": "रीमान परिकल्पना",
    "t": "क्या रीमान परिकल्पना सत्य है?",
    "why": "अभाज्य संख्याएँ शुद्ध गणित और उसके अनुप्रयोगों में मायने रखती हैं, फिर भी वे किसी नियमित पैटर्न का पालन नहीं करतीं। एक प्रमाण बताएगा कि अभाज्य संख्याएँ अपने औसत फैलाव से कितना हटती हैं और उनके वितरण के कई रहस्यों पर प्रकाश डालेगा।"
   },
   "pt": {
-   "block": "Nenhuma abordagem teve sucesso desde 1859.",
-   "known": "Foi verificada por computador para trilhões de casos. Ela rege como os números primos se distribuem.",
-   "leads": "Ligações com a física das matrizes aleatórias, demonstrações formais verificadas por computador.",
+   "block": "Pouco depois do anúncio, o matemático Kevin Buzzard disse que ainda não se sabia por que o teorema é verdadeiro. A prova foi divulgada inicialmente como cerca de 17 milhões de linhas de código, e suas ideias novas ainda precisam ser explicadas. A questão não está oficialmente resolvida: o Instituto Clay lista o problema como «ativo», e seu prêmio exige publicação, pelo menos dois anos de espera e ampla aceitação.",
+   "known": "Computadores verificaram os primeiros 10 trilhões de zeros, e a hipótese está estreitamente ligada à forma como os números primos se distribuem. Em 20 de novembro de 2026, Levent Alpöge, da Anthropic, anunciou uma prova, que ele diz ter desenvolvido com a ajuda da IA Claude, escrita como código de computador na linguagem Lean. A Lean Focused Research Organization e a Mathlib Initiative afirmam ter plena confiança de que ela está correta.",
+   "leads": "Transformar a prova computacional em matemática que as pessoas possam ler e compreender; ligações com a teoria das matrizes aleatórias.",
    "s": "Hipótese de Riemann",
    "t": "A hipótese de Riemann é verdadeira?",
    "why": "Os números primos importam na matemática pura e nas suas aplicações, mas não seguem nenhum padrão regular. Uma prova diria quanto os primos se afastam da sua distribuição média e lançaria luz sobre muitos mistérios da forma como se distribuem."
   },
   "zh": {
-   "block": "自1859年以来,没有任何方法取得成功。",
-   "known": "已用计算机验证了数万亿个情形。它决定着素数的分布方式。",
-   "leads": "与随机矩阵物理的联系,经计算机验证的形式化证明。",
+   "block": "在该证明宣布后不久，数学家凯文·巴扎德（Kevin Buzzard）表示，人们尚不知道这一定理为何成立。该证明最初发布时约有1700万行代码，其中的新思想仍有待解释。这个问题尚无官方定论：克雷研究所将其状态列为“活跃”（Active），而其奖金要求证明正式发表、至少等待两年并获得广泛认可。",
+   "known": "计算机已验证了前10万亿个零点，该猜想与素数的分布方式密切相关。2026年11月20日，Anthropic的列文特·阿尔珀格（Levent Alpöge）宣布了一个证明，他说这是在人工智能Claude的帮助下完成的，以Lean语言的计算机代码写成。Lean专注研究组织（Lean FRO）和Mathlib Initiative表示，他们完全确信该证明是正确的。",
+   "leads": "把计算机证明转化为人们能够阅读和理解的数学；与随机矩阵理论的联系。",
    "s": "黎曼猜想",
    "t": "黎曼猜想成立吗?",
    "why": "素数在纯数学及其应用中都很重要，但它们的分布没有任何规律。一个证明将告诉我们素数偏离其平均分布的程度，并揭示其分布的许多奥秘。"
@@ -62,7 +62,7 @@
  "links": [
   "maths-ia"
  ],
- "n": 0,
+ "n": 2,
  "src": [
   {
    "t": "Riemann Hypothesis (Clay Mathematics Institute)",
@@ -70,29 +70,34 @@
    "u": "https://www.claymath.org/millennium/riemann-hypothesis/"
   },
   {
-   "t": "The Riemann hypothesis is true up to 3·10^12",
-   "ty": "preprint",
-   "u": "https://arxiv.org/abs/2004.09765"
+   "t": "Lean verification of the Riemann Hypothesis",
+   "ty": "institution",
+   "u": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+  },
+  {
+   "t": "Anthropic says Claude solved an age-old math problem, but the written proof is 250,000 pages of slop (The Register, 2026)",
+   "ty": "press",
+   "u": "https://www.theregister.com/ai-and-ml/2026/11/24/anthropic-says-claude-solved-an-age-old-math-problem-but-the-written-proof-is-250000-pages-of-slop/5311775"
   }
  ],
  "sub": [
   {
-   "ar": "من المعروف أن أكثر من 40% من الأصفار تقع على الخط الحرج. هل يمكن رفع هذه النسبة إلى 100%؟",
-   "en": "More than 40% of the zeros are known to lie on the critical line. Can this be raised to 100%?",
-   "es": "Se sabe que más del 40 % de los ceros están en la recta crítica. ¿Se puede elevar esa proporción al 100 %?",
-   "fr": "On sait que plus de 40 % des zéros sont sur la droite critique. Peut-on porter cette part à 100 % ?",
-   "hi": "यह ज्ञात है कि 40% से अधिक शून्य क्रांतिक रेखा पर हैं। क्या इसे 100% तक बढ़ाया जा सकता है?",
-   "pt": "Sabe-se que mais de 40% dos zeros estão na reta crítica. É possível elevar isso a 100%?",
-   "zh": "已知超过40%的零点位于临界线上。能否把这一比例提高到100%？"
+   "ar": "هل يمكن شرح الأفكار الجديدة في البرهان الحاسوبي بحيث يفهم الناس لماذا تكون الفرضية صحيحة؟",
+   "en": "Can the new ideas in the computer proof be explained so that people understand why the hypothesis would be true?",
+   "es": "¿Pueden explicarse las ideas nuevas de la demostración informática para que se entienda por qué la hipótesis sería cierta?",
+   "fr": "Peut-on expliquer les idées nouvelles de la preuve informatique pour que l'on comprenne pourquoi l'hypothèse serait vraie ?",
+   "hi": "क्या कंप्यूटर प्रमाण के नए विचारों को इस तरह समझाया जा सकता है कि लोग समझ सकें कि परिकल्पना क्यों सही होगी?",
+   "pt": "É possível explicar as ideias novas da prova computacional para que se entenda por que a hipótese seria verdadeira?",
+   "zh": "能否解释清楚计算机证明中的新思想，让人们理解该猜想为何成立？"
   },
   {
-   "ar": "هل تصح فرضية ريمان ولو لدالة واحدة من «دوال L» المرتبطة بها؟ لا تُعرف ولا حالة واحدة.",
-   "en": "Does the Riemann hypothesis hold for even one of the related 'L-functions'? Not a single case is known.",
-   "es": "¿Se cumple la hipótesis de Riemann aunque sea para una de las «funciones L» relacionadas? No se conoce ni un solo caso.",
-   "fr": "L'hypothèse de Riemann est-elle vraie pour au moins une des « fonctions L » apparentées ? Aucun cas n'est connu.",
-   "hi": "क्या रीमान परिकल्पना संबंधित ‘L-फलनों’ में से किसी एक के लिए भी सही है? एक भी उदाहरण ज्ञात नहीं है।",
-   "pt": "A hipótese de Riemann vale para pelo menos uma das «funções L» relacionadas? Não se conhece nenhum caso.",
-   "zh": "黎曼猜想对哪怕一个相关的“L函数”成立吗？目前一个例子都不知道。"
+   "ar": "ماذا ستكشف الأفكار الجديدة في البرهان عن الألغاز التي لا تزال تحيط بتوزّع الأعداد الأولية؟",
+   "en": "What will the proof's new ideas reveal about the remaining mysteries of how prime numbers are distributed?",
+   "es": "¿Qué revelarán las ideas nuevas de la demostración sobre los misterios que aún rodean la distribución de los números primos?",
+   "fr": "Que révéleront les idées nouvelles de la preuve sur les mystères qui entourent encore la répartition des nombres premiers ?",
+   "hi": "अभाज्य संख्याओं के वितरण के बचे हुए रहस्यों के बारे में प्रमाण के नए विचार क्या बताएँगे?",
+   "pt": "O que as ideias novas da prova revelarão sobre os mistérios que ainda cercam a distribuição dos números primos?",
+   "zh": "关于素数分布中尚存的奥秘，该证明的新思想能揭示什么？"
   },
   {
    "ar": "هل تتبع المسافات بين الأصفار فعلًا حدسيات دايسون ومونتغمري، التي تدعمها الحسابات الحاسوبية بقوة؟",

@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-11-30",
  "d": "T",
  "i18n": {
   "ar": {
    "block": "معظم الأنواع، وخاصة الحشرات والكائنات الدقيقة، ما زال مجهولًا.",
-   "known": "وُصف نحو مليوني نوع، وتصل التقديرات إلى ملايين كثيرة أخرى.",
+   "known": "أشارت دراسة عام 2011 إلى أن أكثر من 1.2 مليون نوع كانت مفهرسة بالفعل في قاعدة بيانات مركزية، وقدّرت العدد الإجمالي لأنواع الحياة المعقدة (حقيقيات النوى) بنحو 8.7 مليون. وتقدّم دراسة عام 2026 تقديرًا متحفظًا، بوصفه حدًّا أدنى، لأنواع الحشرات وحدها بما بين 14 و20 مليونًا، أي ضعفين إلى ثلاثة أضعاف الرقم المعتاد البالغ نحو 6 ملايين، وذلك بتعميم نتائج عيّنات أُخذت من منطقة محمية واحدة في كوستاريكا.",
    "leads": "الحمض النووي البيئي، والتعرّف على الأنواع بمساعدة الذكاء الاصطناعي.",
    "s": "عدد الأنواع",
    "t": "كم عدد الأنواع التي تعيش على الأرض؟",
@@ -12,7 +12,7 @@
   },
   "en": {
    "block": "Most species, especially insects and microbes, are still unknown.",
-   "known": "About 2 million species have been described; estimates run to many millions more.",
+   "known": "A 2011 study noted that over 1.2 million species were already catalogued in a central database, and estimated about 8.7 million species of complex life (eukaryotes) in total. A 2026 study gives a conservative, lower-bound estimate of 14 to 20 million insect species alone, two to three times the usual figure of about 6 million, by scaling up from samples taken in one protected area of Costa Rica.",
    "leads": "Environmental DNA, AI-assisted identification.",
    "s": "Species count",
    "t": "How many species live on Earth?",
@@ -20,7 +20,7 @@
   },
   "es": {
    "block": "La mayoría de las especies, sobre todo insectos y microbios, siguen sin conocerse.",
-   "known": "Se han descrito unos 2 millones de especies; las estimaciones llegan a muchos millones más.",
+   "known": "Un estudio de 2011 señalaba que ya había más de 1,2 millones de especies catalogadas en una base de datos central y estimaba en unos 8,7 millones el total de especies de vida compleja (eucariotas). Un estudio de 2026 da una estimación prudente, de mínimos, de entre 14 y 20 millones de especies solo de insectos, de dos a tres veces la cifra habitual de unos 6 millones, extrapolando a partir de muestras tomadas en un área protegida de Costa Rica.",
    "leads": "ADN ambiental, identificación asistida por IA.",
    "s": "Número de especies",
    "t": "¿Cuántas especies viven en la Tierra?",
@@ -28,7 +28,7 @@
   },
   "fr": {
    "block": "La plupart des espèces, surtout insectes et microbes, restent inconnues.",
-   "known": "Environ 2 millions d'espèces ont été décrites ; les estimations en ajoutent plusieurs millions.",
+   "known": "Une étude de 2011 indiquait que plus de 1,2 million d'espèces étaient déjà cataloguées dans une base de données centrale, et estimait à environ 8,7 millions le total des espèces à cellules complexes (eucaryotes). Une étude de 2026 donne une estimation prudente, un minimum, de 14 à 20 millions d'espèces pour les seuls insectes, soit deux à trois fois le chiffre habituel d'environ 6 millions, en extrapolant à partir d'échantillons prélevés dans une zone protégée du Costa Rica.",
    "leads": "ADN environnemental, identification assistée par IA.",
    "s": "Nombre d'espèces",
    "t": "Combien d'espèces vivent sur Terre ?",
@@ -36,7 +36,7 @@
   },
   "hi": {
    "block": "अधिकांश प्रजातियाँ, खासकर कीट और सूक्ष्मजीव, अभी अज्ञात हैं।",
-   "known": "लगभग 20 लाख प्रजातियों का वर्णन हो चुका है; अनुमान है कि इनसे कई लाख और हैं।",
+   "known": "2011 के एक अध्ययन ने बताया कि 12 लाख से अधिक प्रजातियाँ पहले ही एक केंद्रीय डेटाबेस में सूचीबद्ध थीं, और जटिल जीवन (यूकैरियोट) की कुल लगभग 87 लाख प्रजातियों का अनुमान लगाया। 2026 के एक अध्ययन ने कोस्टा रिका के एक संरक्षित क्षेत्र से लिए गए नमूनों के आधार पर विस्तार करके अकेले कीटों की 1.4 से 2 करोड़ प्रजातियों का सतर्क, न्यूनतम-सीमा वाला अनुमान दिया है, जो लगभग 60 लाख के प्रचलित आँकड़े से दो से तीन गुना है।",
    "leads": "पर्यावरणीय DNA, AI की मदद से पहचान।",
    "s": "प्रजातियों की संख्या",
    "t": "पृथ्वी पर कितनी प्रजातियाँ रहती हैं?",
@@ -44,7 +44,7 @@
   },
   "pt": {
    "block": "A maioria das espécies, sobretudo insetos e micróbios, ainda é desconhecida.",
-   "known": "Cerca de 2 milhões de espécies foram descritas; as estimativas chegam a muitos milhões a mais.",
+   "known": "Um estudo de 2011 apontou que mais de 1,2 milhão de espécies já estavam catalogadas em um banco de dados central e estimou em cerca de 8,7 milhões o total de espécies de vida complexa (eucariontes). Um estudo de 2026 apresenta uma estimativa conservadora, um limite inferior, de 14 a 20 milhões de espécies só de insetos, duas a três vezes o número habitual de cerca de 6 milhões, extrapolando a partir de amostras coletadas em uma área protegida da Costa Rica.",
    "leads": "DNA ambiental, identificação assistida por IA.",
    "s": "Número de espécies",
    "t": "Quantas espécies vivem na Terra?",
@@ -52,7 +52,7 @@
   },
   "zh": {
    "block": "大多数物种,尤其是昆虫和微生物,仍然未知。",
-   "known": "已被描述的物种约有200万种;估计还有数百万种。",
+   "known": "2011年的一项研究指出，已有超过120万个物种编入一个中央数据库，并估计复杂生命（真核生物）的物种总数约为870万种。2026年的一项研究根据在哥斯达黎加一个保护区采集的样本外推，给出了保守的下限估计：仅昆虫就有1400万至2000万种，是通常所说约600万种的两到三倍。",
    "leads": "环境DNA,人工智能辅助识别。",
    "s": "物种数量",
    "t": "地球上有多少物种?",
@@ -69,6 +69,11 @@
    "t": "Mora et al., How many species are there on Earth and in the ocean? (PLOS Biology, 2011)",
    "ty": "study",
    "u": "https://journals.plos.org/plosbiology/article/info:doi/10.1371/journal.pbio.1001127"
+  },
+  {
+   "t": "Constructing a lower-bound estimate of the global number of insect species on a hyperdiverse empirical foundation",
+   "ty": "study",
+   "u": "https://researchportal.plymouth.ac.uk/en/publications/148dea0e-5031-4860-8166-4925a655b44b/"
   }
  ],
  "sub": [

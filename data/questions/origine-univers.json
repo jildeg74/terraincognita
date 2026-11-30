@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-11-30",
  "d": "P",
  "i18n": {
   "ar": {
-   "block": "عمر الكون المرصود 13.8 مليار سنة؛ ومن المرجّح وجود مرحلة تضخم وجيزة جدًا.",
-   "known": "تنهار الفيزياء المعروفة عند الزمن صفر، ولم يُؤكَّد التضخم الكوني بعد.",
+   "block": "تنهار الفيزياء المعروفة عند الزمن صفر، ولم يُؤكَّد التضخم الكوني بعد.",
+   "known": "عمر الكون المرصود 13.8 مليار سنة؛ ومن المرجّح وجود مرحلة تضخم وجيزة جدًا.",
    "leads": "البحث عن موجات الجاذبية البدائية في الخلفية الكونية الميكروية (LiteBIRD ومرصد سيمونز).",
    "s": "أصل الكون",
    "t": "ماذا حدث في بداية الكون؟",
@@ -78,13 +78,13 @@
  ],
  "sub": [
   {
-   "ar": "هل أنتج التضخم موجات جاذبية بدائية؟ شدتها (النسبة r) محدودة حاليًا بأقل من 0.056.",
-   "en": "Did inflation produce primordial gravitational waves? Their strength (the ratio r) is now limited to below 0.056.",
-   "es": "¿Produjo la inflación ondas gravitacionales primordiales? Su intensidad (el cociente r) está hoy limitada a menos de 0,056.",
-   "fr": "L'inflation a-t-elle produit des ondes gravitationnelles primordiales ? Leur intensité (le rapport r) est aujourd'hui limitée à moins de 0,056.",
-   "hi": "क्या स्फीति (इन्फ़्लेशन) ने आदिम गुरुत्वीय तरंगें पैदा कीं? उनकी तीव्रता (अनुपात r) अब 0.056 से कम तक सीमित है।",
-   "pt": "A inflação produziu ondas gravitacionais primordiais? Sua intensidade (a razão r) está hoje limitada a menos de 0,056.",
-   "zh": "暴胀是否产生了原初引力波？其强度（张标比r）目前被限制在0.056以下。"
+   "ar": "هل أنتج التضخم الكوني موجات ثقالية بدائية؟ إن شدتها (النسبة r) محصورة دون 0.036.",
+   "en": "Did inflation produce primordial gravitational waves? Their strength (the ratio r) is limited to below 0.036.",
+   "es": "¿Produjo la inflación ondas gravitacionales primordiales? Su intensidad (la razón r) está limitada a menos de 0,036.",
+   "fr": "L'inflation a-t-elle produit des ondes gravitationnelles primordiales ? Leur intensité (le rapport r) est limitée à moins de 0,036.",
+   "hi": "क्या स्फीति ने आदिम गुरुत्वीय तरंगें पैदा कीं? उनकी तीव्रता (अनुपात r) 0.036 से कम तक सीमित है।",
+   "pt": "A inflação produziu ondas gravitacionais primordiais? Sua intensidade (a razão r) está limitada a menos de 0,036.",
+   "zh": "暴胀是否产生了原初引力波？它们的强度（比值r）已被限制在0.036以下。"
   },
   {
    "ar": "ما شكل منظر الطاقة (الجهد) الذي دفع التضخم؟ تميل البيانات بشكل متزايد إلى الأشكال المقعّرة.",

@@ -101,6 +101,7 @@ site/                      site public généré (ne pas éditer à la main)
 
 ## 9. Journal
 
+- **2026-11-30** — Correction du « Quoi de neuf » : le compte de la séance du jour passe de 54 à 5 (questions ayant reçu une nouvelle source). 54 comptait les adresses ouvertes pendant la veille, ce que le site affichait à tort comme « Sources ajoutées à 54 questions ».
 - **2026-11-30** — Pied de la page d'accueil : la mention « Relevé réalisé par Claude » et la date sont retirées dans les 7 langues, à la demande du propriétaire. L'avertissement « pas encore relu par des spécialistes » reste ; la page « À propos » continue d'indiquer que le premier relevé a été préparé avec des agents de recherche IA.
 - **2026-11-30** — Veille de la semaine 49 : 20 des 25 questions prévues revérifiées, plus riemann (démonstration annoncée le 20/11, vérifiée par ordinateur avec Lean ; statut « percée en vue », pas « résolue »). Textes corrigés : riemann, maths-ia, premiers-jumeaux, biodiversite, vivre-espace, origine-univers ; traductions corrigées (arabe, hindi) ; Planck 2018 cité par la revue. Vérification par un second agent : aucun changement rejeté, ses corrections appliquées. Aucune section « En détail » ajoutée cette semaine.
 - **2026-11-26** — Ajout de Cloudflare Web Analytics sur toutes les pages et mention dans « À propos » en 7 langues. Texte relu par un second agent avant publication ; ses corrections (portée exacte de la déclaration de Cloudflare sur l'empreinte des visiteurs, formulation espagnole, affichage de l'adresse en arabe) ont été appliquées.

@@ -11,3 +11,4 @@ Maintainers: handle these first, then remove each line once settled.
 - origine-univers: "13.8 billion years" not confirmed in the pages read on 2026-11-30.
 - ia-raisonnement: a Nature version of Kalai et al. appears in search results (s41586-026-10549-w) but could not be opened; replace the preprint once the article can be read.
 - Listed sources that could not be opened on 2026-11-30: alzheimer (PubMed 36449413), dispersion-humaine (Nobel press release), neuromorphique (IEEE page behind the DOI), obesite (PubMed 33567185), vaccin-vih (NEJM DOI and NPR).
+- "Quoi de neuf" source counts: AGENT.md step 4 defines `n` as "count checked" but the site shows "Sources added to {n} questions" (2026-11-30 corrected from 54 to 5). Earlier entries may be wrong too: a rough URL comparison, not inspected case by case, gives 22 vs 47 logged (11-19), 2 vs 8 (11-21), 3 vs 2 (11-23).

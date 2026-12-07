@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "E",
  "i18n": {
   "ar": {
@@ -74,6 +74,11 @@
    "t": "Rethinking the First Episode of Schizophrenia: Identifying Convergent Mechanisms During Development and Moving Toward Prediction",
    "ty": "reference",
    "u": "https://psychiatryonline.org/doi/10.1176/appi.ajp.20230736"
+  },
+  {
+   "t": "Drug Trials Snapshot: COBENFY",
+   "ty": "official",
+   "u": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-cobenfy"
   }
  ],
  "sub": [

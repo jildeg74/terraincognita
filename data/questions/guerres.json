@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "H",
  "i18n": {
   "ar": {
@@ -69,6 +69,11 @@
    "t": "Fearon, Rationalist explanations for war (International Organization, 1995)",
    "ty": "study",
    "u": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD"
+  },
+  {
+   "t": "Hegre et al., ViEWS: A political Violence Early-Warning System (Journal of Peace Research, 2019)",
+   "ty": "study",
+   "u": "https://www.prio.org/publications/11231"
   }
  ],
  "sub": [

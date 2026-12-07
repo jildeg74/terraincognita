@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "I",
  "i18n": {
   "ar": {
@@ -66,9 +66,9 @@
  "n": 1,
  "src": [
   {
-   "t": "Davies et al., Loihi: a neuromorphic manycore processor with on-chip learning (IEEE Micro, 2018)",
+   "t": "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning",
    "ty": "study",
-   "u": "https://doi.org/10.1109/MM.2018.112130359"
+   "u": "https://scispace.com/papers/loihi-a-neuromorphic-manycore-processor-with-on-chip-n8y7er80xi"
   },
   {
    "t": "Intel unveils largest-ever neuromorphic computer, Hala Point (Live Science, 2024)",
@@ -76,9 +76,9 @@
    "u": "https://www.livescience.com/technology/computing/intel-unveils-largest-ever-ai-neuromorphic-computer-that-mimics-the-human-brain"
   },
   {
-   "t": "Brain-inspired computing – We need a master plan",
-   "ty": "preprint",
-   "u": "https://arxiv.org/abs/2104.14517"
+   "t": "Brain-inspired computing needs a master plan",
+   "ty": "study",
+   "u": "https://discovery.ucl.ac.uk/id/eprint/10147578/1/Accepted%20manuscript.pdf"
   }
  ],
  "sub": [

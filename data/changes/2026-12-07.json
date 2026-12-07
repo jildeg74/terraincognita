@@ -1,0 +1,137 @@
+{
+ "date": "2026-12-07",
+ "items": [
+  {
+   "q": "ia-energie",
+   "f": "known"
+  },
+  {
+   "q": "ia-energie",
+   "f": "src"
+  },
+  {
+   "q": "pauvrete-extreme",
+   "f": "known"
+  },
+  {
+   "q": "pauvrete-extreme",
+   "f": "src"
+  },
+  {
+   "q": "interface-cerveau",
+   "f": "leads"
+  },
+  {
+   "q": "interface-cerveau",
+   "f": "src"
+  },
+  {
+   "q": "moralite",
+   "f": "known"
+  },
+  {
+   "q": "moralite",
+   "f": "src"
+  },
+  {
+   "q": "vivre-espace",
+   "f": "block"
+  },
+  {
+   "q": "vivre-espace",
+   "f": "leads"
+  },
+  {
+   "q": "biodiversite",
+   "f": "leads"
+  },
+  {
+   "q": "biodiversite",
+   "f": "src"
+  },
+  {
+   "q": "premiers-jumeaux",
+   "f": "why"
+  },
+  {
+   "q": "reves",
+   "f": "src"
+  },
+  {
+   "q": "reves",
+   "f": "sub"
+  },
+  {
+   "q": "origine-vie",
+   "f": "src"
+  },
+  {
+   "q": "origine-univers",
+   "f": "src"
+  },
+  {
+   "q": "communication-animale",
+   "f": "src"
+  },
+  {
+   "q": "libre-arbitre",
+   "f": "src"
+  },
+  {
+   "q": "ocean-profond",
+   "f": "src"
+  },
+  {
+   "q": "guerres",
+   "f": "src"
+  },
+  {
+   "q": "ia-science",
+   "f": "src"
+  },
+  {
+   "q": "schizophrenie",
+   "f": "src"
+  },
+  {
+   "q": "neuromorphique",
+   "f": "src"
+  },
+  {
+   "q": "alzheimer",
+   "f": "src"
+  },
+  {
+   "q": "vaccin-vih",
+   "f": "src"
+  },
+  {
+   "q": "obesite",
+   "f": "src"
+  },
+  {
+   "q": "memoire",
+   "f": "src"
+  },
+  {
+   "q": "supraconducteur",
+   "f": "src"
+  },
+  {
+   "q": "vie-ailleurs",
+   "f": "src"
+  },
+  {
+   "q": "previsions-meteo",
+   "f": "src"
+  },
+  {
+   "k": "sources",
+   "n": 14
+  },
+  {
+   "k": "note",
+   "text": "Weekly check of the week-50 quarter (index % 4 == 2): 23 of 25 questions checked and marked; not marked: fusion (PRL DOI page could not be opened) and previsions-meteo (PubMed page could not be opened). Open issues settled: moralite (2025 multi-lab replication found no infant preference for helpers; unsupported infant-fairness claim removed), origine-univers (13.8 billion years sourced to ESA), vivre-espace, biodiversite, premiers-jumeaux (unsupported sentence of 'why' removed), and the unreadable sources of alzheimer, obesite, vaccin-vih and neuromorphique (replaced by readable copies of the same papers). origine-vie: '3.5 billion years' was unsourced, now sourced (Schopf 2006 review). Independent verifier: nothing rejected; two wording fixes applied (pauvrete-extreme: figures from different World Bank data vintages no longer read as a decline; vivre-espace: the outpost is in lunar orbit). No 'In depth' section and no new question added this session."
+  }
+ ]
+}

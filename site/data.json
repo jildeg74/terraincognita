@@ -2,7 +2,7 @@
  "name": "Terra Incognita",
  "license": "CC BY 4.0",
  "url": "https://terraincognita.ca/",
- "updated": "2026-11-30",
+ "updated": "2026-12-07",
  "questions": [
   {
    "id": "addiction",
@@ -115,7 +115,7 @@
   },
   {
    "id": "alzheimer",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "dsrc": [
     {
@@ -247,9 +247,9 @@
    "n": 1,
    "src": [
     {
-     "t": "van Dyck et al., Lecanemab in early Alzheimer's disease (NEJM, 2023)",
+     "t": "Lecanemab in Early Alzheimer's Disease",
      "ty": "study",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/36449413/"
+     "u": "https://profiles.wustl.edu/en/publications/lecanemab-in-early-alzheimers-disease/"
     },
     {
      "t": "Another new Alzheimer's drug: what the trial results mean (Scientific American)",
@@ -289,7 +289,7 @@
   },
   {
    "id": "antibioresistance",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "dsrc": [
     {
@@ -691,7 +691,7 @@
     "ar": {
      "block": "معظم الأنواع، وخاصة الحشرات والكائنات الدقيقة، ما زال مجهولًا.",
      "known": "أشارت دراسة عام 2011 إلى أن أكثر من 1.2 مليون نوع كانت مفهرسة بالفعل في قاعدة بيانات مركزية، وقدّرت العدد الإجمالي لأنواع الحياة المعقدة (حقيقيات النوى) بنحو 8.7 مليون. وتقدّم دراسة عام 2026 تقديرًا متحفظًا، بوصفه حدًّا أدنى، لأنواع الحشرات وحدها بما بين 14 و20 مليونًا، أي ضعفين إلى ثلاثة أضعاف الرقم المعتاد البالغ نحو 6 ملايين، وذلك بتعميم نتائج عيّنات أُخذت من منطقة محمية واحدة في كوستاريكا.",
-     "leads": "الحمض النووي البيئي، والتعرّف على الأنواع بمساعدة الذكاء الاصطناعي.",
+     "leads": "التعرّف على أنواع جديدة بمساعدة الذكاء الاصطناعي في الصور وعيّنات الحمض النووي والتسجيلات الصوتية.",
      "s": "عدد الأنواع",
      "t": "كم عدد الأنواع التي تعيش على الأرض؟",
      "why": "إن معرفة عدد الأنواع الموجودة ستوفر نقطة مرجعية لقياس فقدان التنوع البيولوجي. وهذا مهم لأنه، بالوتيرة الحالية للاكتشاف، قد تنقرض بعض الأنواع قبل أن يعرف أحد بوجودها أصلًا."
@@ -699,7 +699,7 @@
     "en": {
      "block": "Most species, especially insects and microbes, are still unknown.",
      "known": "A 2011 study noted that over 1.2 million species were already catalogued in a central database, and estimated about 8.7 million species of complex life (eukaryotes) in total. A 2026 study gives a conservative, lower-bound estimate of 14 to 20 million insect species alone, two to three times the usual figure of about 6 million, by scaling up from samples taken in one protected area of Costa Rica.",
-     "leads": "Environmental DNA, AI-assisted identification.",
+     "leads": "AI-assisted identification of new species in images, DNA samples and sound recordings.",
      "s": "Species count",
      "t": "How many species live on Earth?",
      "why": "Knowing how many species exist would give a reference point for measuring biodiversity loss. It matters because, at the current pace of discovery, some species may go extinct before anyone even knows they existed."
@@ -707,7 +707,7 @@
     "es": {
      "block": "La mayoría de las especies, sobre todo insectos y microbios, siguen sin conocerse.",
      "known": "Un estudio de 2011 señalaba que ya había más de 1,2 millones de especies catalogadas en una base de datos central y estimaba en unos 8,7 millones el total de especies de vida compleja (eucariotas). Un estudio de 2026 da una estimación prudente, de mínimos, de entre 14 y 20 millones de especies solo de insectos, de dos a tres veces la cifra habitual de unos 6 millones, extrapolando a partir de muestras tomadas en un área protegida de Costa Rica.",
-     "leads": "ADN ambiental, identificación asistida por IA.",
+     "leads": "Identificación asistida por IA de nuevas especies en imágenes, muestras de ADN y grabaciones de sonido.",
      "s": "Número de especies",
      "t": "¿Cuántas especies viven en la Tierra?",
      "why": "Saber cuántas especies existen daría un punto de referencia para medir la pérdida de biodiversidad. Importa porque, al ritmo actual de descubrimiento, algunas especies podrían extinguirse antes de que alguien sepa siquiera que existieron."
@@ -715,7 +715,7 @@
     "fr": {
      "block": "La plupart des espèces, surtout insectes et microbes, restent inconnues.",
      "known": "Une étude de 2011 indiquait que plus de 1,2 million d'espèces étaient déjà cataloguées dans une base de données centrale, et estimait à environ 8,7 millions le total des espèces à cellules complexes (eucaryotes). Une étude de 2026 donne une estimation prudente, un minimum, de 14 à 20 millions d'espèces pour les seuls insectes, soit deux à trois fois le chiffre habituel d'environ 6 millions, en extrapolant à partir d'échantillons prélevés dans une zone protégée du Costa Rica.",
-     "leads": "ADN environnemental, identification assistée par IA.",
+     "leads": "Identification assistée par IA de nouvelles espèces dans des images, des échantillons d'ADN et des enregistrements sonores.",
      "s": "Nombre d'espèces",
      "t": "Combien d'espèces vivent sur Terre ?",
      "why": "Savoir combien d'espèces existent fournirait un point de référence pour mesurer la perte de biodiversité. C'est important car, au rythme actuel des découvertes, certaines espèces pourraient disparaître avant même que leur existence soit connue."
@@ -723,7 +723,7 @@
     "hi": {
      "block": "अधिकांश प्रजातियाँ, खासकर कीट और सूक्ष्मजीव, अभी अज्ञात हैं।",
      "known": "2011 के एक अध्ययन ने बताया कि 12 लाख से अधिक प्रजातियाँ पहले ही एक केंद्रीय डेटाबेस में सूचीबद्ध थीं, और जटिल जीवन (यूकैरियोट) की कुल लगभग 87 लाख प्रजातियों का अनुमान लगाया। 2026 के एक अध्ययन ने कोस्टा रिका के एक संरक्षित क्षेत्र से लिए गए नमूनों के आधार पर विस्तार करके अकेले कीटों की 1.4 से 2 करोड़ प्रजातियों का सतर्क, न्यूनतम-सीमा वाला अनुमान दिया है, जो लगभग 60 लाख के प्रचलित आँकड़े से दो से तीन गुना है।",
-     "leads": "पर्यावरणीय DNA, AI की मदद से पहचान।",
+     "leads": "छवियों, डीएनए नमूनों और ध्वनि रिकॉर्डिंग में नई प्रजातियों की एआई की मदद से पहचान।",
      "s": "प्रजातियों की संख्या",
      "t": "पृथ्वी पर कितनी प्रजातियाँ रहती हैं?",
      "why": "यह जानना कि कितनी प्रजातियाँ मौजूद हैं, जैव विविधता के नुकसान को मापने के लिए एक संदर्भ बिंदु देगा। यह इसलिए ज़रूरी है क्योंकि खोज की मौजूदा रफ़्तार से कुछ प्रजातियाँ इससे पहले ही विलुप्त हो सकती हैं कि किसी को उनके होने का पता भी चले।"
@@ -731,7 +731,7 @@
     "pt": {
      "block": "A maioria das espécies, sobretudo insetos e micróbios, ainda é desconhecida.",
      "known": "Um estudo de 2011 apontou que mais de 1,2 milhão de espécies já estavam catalogadas em um banco de dados central e estimou em cerca de 8,7 milhões o total de espécies de vida complexa (eucariontes). Um estudo de 2026 apresenta uma estimativa conservadora, um limite inferior, de 14 a 20 milhões de espécies só de insetos, duas a três vezes o número habitual de cerca de 6 milhões, extrapolando a partir de amostras coletadas em uma área protegida da Costa Rica.",
-     "leads": "DNA ambiental, identificação assistida por IA.",
+     "leads": "Identificação assistida por IA de novas espécies em imagens, amostras de DNA e gravações sonoras.",
      "s": "Número de espécies",
      "t": "Quantas espécies vivem na Terra?",
      "why": "Saber quantas espécies existem daria um ponto de referência para medir a perda de biodiversidade. Isso importa porque, no ritmo atual de descoberta, algumas espécies podem se extinguir antes que alguém saiba que existiram."
@@ -739,7 +739,7 @@
     "zh": {
      "block": "大多数物种,尤其是昆虫和微生物,仍然未知。",
      "known": "2011年的一项研究指出，已有超过120万个物种编入一个中央数据库，并估计复杂生命（真核生物）的物种总数约为870万种。2026年的一项研究根据在哥斯达黎加一个保护区采集的样本外推，给出了保守的下限估计：仅昆虫就有1400万至2000万种，是通常所说约600万种的两到三倍。",
-     "leads": "环境DNA,人工智能辅助识别。",
+     "leads": "借助人工智能,从图像、DNA样本和录音中识别新物种。",
      "s": "物种数量",
      "t": "地球上有多少物种?",
      "why": "知道地球上有多少物种，可以为衡量生物多样性丧失提供一个参照点。这很重要，因为按照目前的发现速度，一些物种可能在人们知道它们存在之前就已灭绝。"
@@ -760,6 +760,11 @@
      "t": "Constructing a lower-bound estimate of the global number of insect species on a hyperdiverse empirical foundation",
      "ty": "study",
      "u": "https://researchportal.plymouth.ac.uk/en/publications/148dea0e-5031-4860-8166-4925a655b44b/"
+    },
+    {
+     "t": "Harnessing artificial intelligence to fill global shortfalls in biodiversity knowledge",
+     "ty": "reference",
+     "u": "https://par.nsf.gov/servlets/purl/10615139"
     }
    ],
    "sub": [
@@ -794,7 +799,7 @@
   },
   {
    "id": "birch-swinnerton-dyer",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "M",
    "i18n": {
     "ar": {
@@ -1226,7 +1231,7 @@
   },
   {
    "id": "cellule-virtuelle",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "i18n": {
     "ar": {
@@ -1736,7 +1741,7 @@
   },
   {
    "id": "communication-animale",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "H",
    "i18n": {
     "ar": {
@@ -1806,6 +1811,11 @@
      "t": "Sperm whale phonetic alphabet proposed for the first time (Project CETI, 2024)",
      "ty": "institution",
      "u": "https://www.projectceti.org/blog-posts/sperm-whale-phonetic-alphabet-proposed-for-the-first-time"
+    },
+    {
+     "t": "Contextual and combinatorial structure in sperm whale vocalisations",
+     "ty": "study",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11076547"
     },
     {
      "t": "Toward understanding the communication in sperm whales",
@@ -2230,7 +2240,7 @@
   },
   {
    "id": "democratie",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "H",
    "i18n": {
     "ar": {
@@ -2653,7 +2663,7 @@
   },
   {
    "id": "douleur-chronique",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
@@ -3095,7 +3105,7 @@
   },
   {
    "id": "efficacite-donnees",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "I",
    "i18n": {
     "ar": {
@@ -4022,7 +4032,7 @@
   },
   {
    "id": "guerres",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "H",
    "i18n": {
     "ar": {
@@ -4092,6 +4102,11 @@
      "t": "Fearon, Rationalist explanations for war (International Organization, 1995)",
      "ty": "study",
      "u": "https://www.cambridge.org/core/journals/international-organization/article/abs/rationalist-explanations-for-war/E3B716A4034C11ECF8CE8732BC2F80DD"
+    },
+    {
+     "t": "Hegre et al., ViEWS: A political Violence Early-Warning System (Journal of Peace Research, 2019)",
+     "ty": "study",
+     "u": "https://www.prio.org/publications/11231"
     }
    ],
    "sub": [
@@ -4445,12 +4460,12 @@
   },
   {
    "id": "ia-energie",
-   "checked": "2026-11-23",
+   "checked": "2026-12-07",
    "d": "I",
    "i18n": {
     "ar": {
      "block": "تستغرق الشبكات ومحطات الطاقة النظيفة سنوات لبنائها.",
-     "known": "ينمو الطلب على الكهرباء من مراكز البيانات بسرعة.",
+     "known": "نما استهلاك مراكز البيانات للكهرباء بنسبة 17% في عام 2025، وتتوقع الوكالة الدولية للطاقة أن يتضاعف تقريبًا بحلول عام 2030.",
      "leads": "رقائق أكثر كفاءة، وعقود الطاقة النووية، ووضع مراكز البيانات قرب الطاقة النظيفة.",
      "s": "طاقة الذكاء الاصطناعي",
      "t": "كيف يمكن تلبية احتياجات الذكاء الاصطناعي من الطاقة على نحو مستدام؟",
@@ -4458,7 +4473,7 @@
     },
     "en": {
      "block": "Grids and clean power plants take years to build.",
-     "known": "Electricity demand from data centers is growing fast.",
+     "known": "Data centers' electricity use grew 17% in 2025, and the International Energy Agency expects it to roughly double by 2030.",
      "leads": "More efficient chips, nuclear power contracts, placing data centers near clean energy.",
      "s": "AI energy",
      "t": "How can AI's energy needs be met sustainably?",
@@ -4466,7 +4481,7 @@
     },
     "es": {
      "block": "Las redes eléctricas y las centrales limpias tardan años en construirse.",
-     "known": "La demanda de electricidad de los centros de datos crece rápidamente.",
+     "known": "El consumo de electricidad de los centros de datos creció un 17 % en 2025, y la Agencia Internacional de la Energía prevé que se duplique aproximadamente para 2030.",
      "leads": "Chips más eficientes, contratos de energía nuclear, ubicar los centros de datos cerca de energía limpia.",
      "s": "Energía de la IA",
      "t": "¿Cómo se pueden satisfacer de forma sostenible las necesidades energéticas de la IA?",
@@ -4474,7 +4489,7 @@
     },
     "fr": {
      "block": "Les réseaux et les centrales propres prennent des années à construire.",
-     "known": "La demande d'électricité des centres de données augmente rapidement.",
+     "known": "La consommation d'électricité des centres de données a augmenté de 17 % en 2025, et l'Agence internationale de l'énergie s'attend à ce qu'elle double environ d'ici 2030.",
      "leads": "Puces plus efficaces, contrats d'électricité nucléaire, centres de données près des sources propres.",
      "s": "Énergie de l'IA",
      "t": "Comment répondre durablement aux besoins énergétiques de l'IA ?",
@@ -4482,7 +4497,7 @@
     },
     "hi": {
      "block": "ग्रिड और स्वच्छ बिजली संयंत्र बनने में वर्षों लगते हैं।",
-     "known": "डेटा सेंटरों से बिजली की माँग तेज़ी से बढ़ रही है।",
+     "known": "2025 में डेटा सेंटरों की बिजली खपत 17% बढ़ी, और अंतर्राष्ट्रीय ऊर्जा एजेंसी को उम्मीद है कि 2030 तक यह लगभग दोगुनी हो जाएगी।",
      "leads": "अधिक कुशल चिप्स, परमाणु ऊर्जा अनुबंध, डेटा सेंटरों को स्वच्छ ऊर्जा के निकट रखना।",
      "s": "AI की ऊर्जा",
      "t": "AI की ऊर्जा ज़रूरतें टिकाऊ ढंग से कैसे पूरी की जा सकती हैं?",
@@ -4490,7 +4505,7 @@
     },
     "pt": {
      "block": "Redes elétricas e usinas de energia limpa levam anos para ser construídas.",
-     "known": "A demanda de eletricidade dos data centers está crescendo rápido.",
+     "known": "O consumo de eletricidade dos data centers cresceu 17% em 2025, e a Agência Internacional de Energia prevê que ele praticamente dobre até 2030.",
      "leads": "Chips mais eficientes, contratos de energia nuclear, data centers instalados perto de fontes de energia limpa.",
      "s": "Energia da IA",
      "t": "Como atender de forma sustentável às necessidades de energia da IA?",
@@ -4498,7 +4513,7 @@
     },
     "zh": {
      "block": "电网和清洁电厂需要数年才能建成。",
-     "known": "数据中心的用电需求正在快速增长。",
+     "known": "2025年数据中心的用电量增长了17%，国际能源署预计到2030年将大约翻一番。",
      "leads": "更高效的芯片,核电合同,把数据中心建在清洁能源附近。",
      "s": "AI能耗",
      "t": "如何可持续地满足人工智能的能源需求?",
@@ -4513,9 +4528,9 @@
    "n": 1,
    "src": [
     {
-     "t": "Energy and AI: executive summary (International Energy Agency, 2025)",
+     "t": "Key Questions on Energy and AI: executive summary (International Energy Agency, 2026)",
      "ty": "official",
-     "u": "https://www.iea.org/reports/energy-and-ai/executive-summary"
+     "u": "https://iea.org/reports/key-questions-on-energy-and-ai/executive-summary"
     },
     {
      "t": "Xiao et al., Environmental impact and net-zero pathways for sustainable artificial intelligence servers in the USA (Nature Sustainability, 2025)",
@@ -4888,7 +4903,7 @@
   },
   {
    "id": "ia-science",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "I",
    "i18n": {
     "ar": {
@@ -4958,12 +4973,17 @@
     {
      "t": "Stokes et al., A deep learning approach to antibiotic discovery (Cell, 2020)",
      "ty": "study",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/32084340/"
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178"
     },
     {
      "t": "Autoscience builds automated research lab (SiliconANGLE, 2026)",
      "ty": "press",
      "u": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/"
+    },
+    {
+     "t": "Lu et al., Towards end-to-end automation of AI research (Nature, 2026)",
+     "ty": "study",
+     "u": "https://ora.ox.ac.uk/objects/uuid:92d16200-fbe1-4564-b4d4-694e96223b39"
     }
    ],
    "sub": [
@@ -5296,13 +5316,13 @@
   },
   {
    "id": "interface-cerveau",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
      "block": "سلامة الزرعات على المدى الطويل وكمية المعلومات التي يمكن قراءتها لا تزالان محدودتين.",
      "known": "أتاحت الزرعات لأشخاص مشلولين تحريك مؤشر وإنتاج الكلام من إشارات أدمغتهم.",
-     "leads": "أقطاب عالية الكثافة، وتصاميم أقل تدخلًا.",
+     "leads": "أقطاب عالية الكثافة، وتصاميم أقل تدخلًا. في عام 2026، أجازت إدارة الغذاء والدواء الأمريكية تجربة محورية (يُراد منها دعم طلب الموافقة) لغرسة دماغية لمرضى التصلب الجانبي الضموري.",
      "s": "واجهات الدماغ والحاسوب",
      "t": "هل يمكن لواجهات الدماغ والحاسوب أن تعيد القدرات المفقودة؟",
      "why": "تهدف الغرسات الدماغية إلى إعادة الحركة أو الإحساس أو الكلام للمصابين بالشلل أو بأمراض مثل التصلب الجانبي الضموري. وإذا عملت بشكل موثوق، فقد تتيح لهؤلاء الأشخاص التواصل من جديد واكتساب مزيد من الاستقلالية."
@@ -5310,7 +5330,7 @@
     "en": {
      "block": "Long-term implant safety and the amount of information that can be read remain limited.",
      "known": "Implants have let paralyzed people move a cursor and produce speech from their brain signals.",
-     "leads": "High-density electrodes, less invasive designs.",
+     "leads": "High-density electrodes, less invasive designs. In 2026, the US FDA cleared a pivotal trial (one meant to support approval) of a brain implant for people with ALS.",
      "s": "Brain–computer interfaces",
      "t": "Can brain–computer interfaces restore lost abilities?",
      "why": "Brain implants aim to restore movement, sensation or speech to people with paralysis or diseases such as ALS. If they work reliably, they could let these people communicate again and gain more independence."
@@ -5318,7 +5338,7 @@
     "es": {
      "block": "La seguridad de los implantes a largo plazo y la cantidad de información que se puede leer siguen siendo limitadas.",
      "known": "Los implantes han permitido a personas paralizadas mover un cursor y producir habla a partir de sus señales cerebrales.",
-     "leads": "Electrodos de alta densidad, diseños menos invasivos.",
+     "leads": "Electrodos de alta densidad, diseños menos invasivos. En 2026, la FDA de Estados Unidos autorizó un ensayo pivotal (destinado a respaldar una aprobación) de un implante cerebral para personas con ELA.",
      "s": "Interfaces cerebro-computadora",
      "t": "¿Pueden las interfaces cerebro-computadora devolver capacidades perdidas?",
      "why": "Los implantes cerebrales buscan devolver el movimiento, la sensibilidad o el habla a personas con parálisis o con enfermedades como la ELA. Si funcionan de forma fiable, podrían permitir a estas personas volver a comunicarse y ganar más independencia."
@@ -5326,7 +5346,7 @@
     "fr": {
      "block": "La sécurité à long terme des implants et la quantité d'information lisible restent limitées.",
      "known": "Des implants ont permis à des personnes paralysées de déplacer un curseur et de parler à partir de leurs signaux cérébraux.",
-     "leads": "Électrodes à haute densité, dispositifs moins invasifs.",
+     "leads": "Électrodes à haute densité, dispositifs moins invasifs. En 2026, la FDA américaine a autorisé un essai pivot (destiné à appuyer une autorisation de mise sur le marché) d'un implant cérébral pour des personnes atteintes de SLA.",
      "s": "Interfaces cerveau-machine",
      "t": "Les interfaces cerveau-machine peuvent-elles rendre des capacités perdues ?",
      "why": "Les implants cérébraux visent à rendre le mouvement, les sensations ou la parole aux personnes paralysées ou atteintes de maladies comme la SLA. S'ils fonctionnent de façon fiable, ils pourraient permettre à ces personnes de communiquer à nouveau et de gagner en autonomie."
@@ -5334,7 +5354,7 @@
     "hi": {
      "block": "इम्प्लांट की दीर्घकालिक सुरक्षा और पढ़ी जा सकने वाली जानकारी की मात्रा अब भी सीमित है।",
      "known": "इम्प्लांट ने लकवाग्रस्त लोगों को कर्सर हिलाने और अपने मस्तिष्क संकेतों से बोली उत्पन्न करने में सक्षम बनाया है।",
-     "leads": "उच्च-घनत्व इलेक्ट्रोड, कम आक्रामक डिज़ाइन।",
+     "leads": "उच्च-घनत्व इलेक्ट्रोड, कम आक्रामक डिज़ाइन। 2026 में अमेरिकी FDA ने ALS से पीड़ित लोगों के लिए एक मस्तिष्क इम्प्लांट के पिवटल परीक्षण (जिसका उद्देश्य मंज़ूरी के लिए आधार देना है) को अनुमति दी।",
      "s": "ब्रेन–कंप्यूटर इंटरफ़ेस",
      "t": "क्या ब्रेन–कंप्यूटर इंटरफ़ेस खोई हुई क्षमताएँ लौटा सकते हैं?",
      "why": "मस्तिष्क प्रत्यारोपण का लक्ष्य लकवे या एएलएस जैसी बीमारियों से पीड़ित लोगों की गति, संवेदना या बोलने की क्षमता लौटाना है। अगर ये भरोसेमंद ढंग से काम करें, तो ये इन लोगों को फिर से संवाद करने और अधिक आत्मनिर्भर बनने में सक्षम बना सकते हैं।"
@@ -5342,7 +5362,7 @@
     "pt": {
      "block": "A segurança dos implantes a longo prazo e a quantidade de informação que pode ser lida continuam limitadas.",
      "known": "Implantes permitiram que pessoas paralisadas movessem um cursor e produzissem fala a partir de seus sinais cerebrais.",
-     "leads": "Eletrodos de alta densidade, projetos menos invasivos.",
+     "leads": "Eletrodos de alta densidade, projetos menos invasivos. Em 2026, a FDA dos EUA autorizou um ensaio pivotal (destinado a apoiar uma aprovação) de um implante cerebral para pessoas com ELA.",
      "s": "Interfaces cérebro–computador",
      "t": "As interfaces cérebro–computador podem restaurar capacidades perdidas?",
      "why": "Os implantes cerebrais buscam devolver movimento, sensibilidade ou fala a pessoas com paralisia ou com doenças como a ELA. Se funcionarem de forma confiável, poderiam permitir que essas pessoas voltem a se comunicar e ganhem mais independência."
@@ -5350,7 +5370,7 @@
     "zh": {
      "block": "植入物的长期安全性以及可读取的信息量,仍然有限。",
      "known": "植入物已使瘫痪者能够移动光标,并根据脑信号发出语音。",
-     "leads": "高密度电极,侵入性更小的设计。",
+     "leads": "高密度电极,侵入性更小的设计。2026年,美国食品药品监督管理局批准了一项针对渐冻症(ALS)患者的脑植入物关键性试验(旨在支持产品获批)。",
      "s": "脑机接口",
      "t": "脑机接口能恢复失去的能力吗?",
      "why": "脑植入设备旨在为瘫痪者或渐冻症（ALS）等疾病患者恢复运动、感觉或语言能力。如果能可靠地工作，它们可能让这些人重新与人交流，并获得更多独立生活的能力。"
@@ -5365,12 +5385,17 @@
     {
      "t": "An accurate and rapidly calibrating speech neuroprosthesis (NEJM, 2024)",
      "ty": "study",
-     "u": "https://pubmed.ncbi.nlm.nih.gov/39141853/"
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/"
     },
     {
      "t": "The state of clinical trials of implantable brain–computer interfaces",
      "ty": "reference",
      "u": "https://par.nsf.gov/servlets/purl/10617413"
+    },
+    {
+     "t": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS",
+     "ty": "press",
+     "u": "https://alsnewstoday.com/news/fda-clears-pivotal-trial-brain-computer-interface-als/"
     }
    ],
    "sub": [
@@ -5851,7 +5876,7 @@
   },
   {
    "id": "libre-arbitre",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
@@ -5917,7 +5942,7 @@
    "n": 0,
    "src": [
     {
-     "t": "Libet and free will revisited (Discover)",
+     "t": "Libet and Free Will Revisited",
      "ty": "press",
      "u": "https://www.discovermagazine.com/mind/libet-and-free-will-revisited"
     },
@@ -5925,6 +5950,11 @@
      "t": "Free Will (Stanford Encyclopedia of Philosophy)",
      "ty": "reference",
      "u": "https://plato.stanford.edu/entries/freewill/"
+    },
+    {
+     "t": "What Is the Readiness Potential?",
+     "ty": "reference",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192467"
     }
    ],
    "sub": [
@@ -6349,7 +6379,7 @@
   },
   {
    "id": "memoire",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
@@ -6419,7 +6449,7 @@
    "src": [
     {
      "t": "Tonegawa, Morrissey, Kitamura, The role of engram cells in the systems consolidation of memory (Nature Reviews Neuroscience, 2018)",
-     "ty": "study",
+     "ty": "reference",
      "u": "https://dspace.mit.edu/bitstream/1721.1/126264/2/Tonegawa%20NRN%202018%20-%20Main%20Text%20Final.pdf"
     }
    ],
@@ -6669,7 +6699,7 @@
    "i18n": {
     "ar": {
      "block": "من الصعب الفصل بين ما هو فطري وما هو ثقافي.",
-     "known": "تظهر بعض الحدوس الأخلاقية، مثل الإنصاف، عبر الثقافات وحتى لدى الرضّع.",
+     "known": "تظهر بعض الحدوس الأخلاقية، مثل الإنصاف، عبر الثقافات. ولدى الرضّع، لم تجد دراسة كبيرة أُجريت عام 2025 في 37 مختبرًا التفضيلَ الذي أفادت به دراسات سابقة لمن يساعد على من يعرقل.",
      "leads": "استطلاعات واسعة عابرة للثقافات، ودراسات على الأطفال الصغار.",
      "s": "أصول الأخلاق",
      "t": "من أين تأتي قيمنا الأخلاقية؟",
@@ -6677,7 +6707,7 @@
     },
     "en": {
      "block": "Separating what is innate from what is cultural is hard.",
-     "known": "Some moral intuitions, such as fairness, appear across cultures and even in infants.",
+     "known": "Some moral intuitions, such as fairness, appear across cultures. In infants, a large 2025 study in 37 labs did not find the preference for helpers over hinderers reported by earlier studies.",
      "leads": "Large cross-cultural surveys, studies with young children.",
      "s": "Origins of morality",
      "t": "Where do our moral values come from?",
@@ -6685,7 +6715,7 @@
     },
     "es": {
      "block": "Separar lo innato de lo cultural es difícil.",
-     "known": "Algunas intuiciones morales, como la equidad, aparecen en todas las culturas e incluso en los bebés.",
+     "known": "Algunas intuiciones morales, como la equidad, aparecen en todas las culturas. En los bebés, un gran estudio de 2025 en 37 laboratorios no encontró la preferencia por quien ayuda frente a quien obstaculiza que habían señalado estudios anteriores.",
      "leads": "Grandes encuestas transculturales, estudios con niños pequeños.",
      "s": "Origen de la moral",
      "t": "¿De dónde vienen nuestros valores morales?",
@@ -6693,7 +6723,7 @@
     },
     "fr": {
      "block": "Séparer l'inné du culturel est difficile.",
-     "known": "Certaines intuitions morales, comme l'équité, se retrouvent dans toutes les cultures et même chez les nourrissons.",
+     "known": "Certaines intuitions morales, comme l'équité, se retrouvent dans toutes les cultures. Chez les nourrissons, une vaste étude menée en 2025 dans 37 laboratoires n'a pas retrouvé la préférence pour celui qui aide plutôt que pour celui qui gêne, rapportée par des études antérieures.",
      "leads": "Grandes enquêtes interculturelles, études auprès de jeunes enfants.",
      "s": "Origine de la morale",
      "t": "D'où viennent nos valeurs morales ?",
@@ -6701,7 +6731,7 @@
     },
     "hi": {
      "block": "जन्मजात और सांस्कृतिक को अलग करना कठिन है।",
-     "known": "निष्पक्षता जैसी कुछ नैतिक सहज प्रवृत्तियाँ संस्कृतियों में, यहाँ तक कि शिशुओं में भी, दिखाई देती हैं।",
+     "known": "निष्पक्षता जैसी कुछ नैतिक सहज प्रवृत्तियाँ संस्कृतियों में दिखाई देती हैं। शिशुओं पर 37 प्रयोगशालाओं में किए गए 2025 के एक बड़े अध्ययन में, पहले के अध्ययनों में बताई गई, बाधा डालने वाले की तुलना में मदद करने वाले के प्रति पसंद नहीं पाई गई।",
      "leads": "बड़े अंतर-सांस्कृतिक सर्वेक्षण, छोटे बच्चों के साथ अध्ययन।",
      "s": "नैतिकता की उत्पत्ति",
      "t": "हमारे नैतिक मूल्य कहाँ से आते हैं?",
@@ -6709,7 +6739,7 @@
     },
     "pt": {
      "block": "Separar o que é inato do que é cultural é difícil.",
-     "known": "Algumas intuições morais, como a justiça, aparecem em todas as culturas e até em bebês.",
+     "known": "Algumas intuições morais, como a justiça, aparecem em todas as culturas. Em bebês, um grande estudo de 2025 em 37 laboratórios não encontrou a preferência por quem ajuda em vez de quem atrapalha, relatada por estudos anteriores.",
      "leads": "Grandes pesquisas transculturais, estudos com crianças pequenas.",
      "s": "Origens da moral",
      "t": "De onde vêm nossos valores morais?",
@@ -6717,7 +6747,7 @@
     },
     "zh": {
      "block": "区分先天的与文化的很困难。",
-     "known": "一些道德直觉,如公平,在不同文化中乃至婴儿身上都有出现。",
+     "known": "一些道德直觉,如公平,在不同文化中都有出现。在婴儿方面,2025年一项在37个实验室开展的大型研究,没有发现早期研究报告的婴儿偏爱帮助者而非阻碍者的现象。",
      "leads": "大规模跨文化调查,对幼儿的研究。",
      "s": "道德的起源",
      "t": "我们的道德价值观从何而来?",
@@ -6736,9 +6766,9 @@
      "u": "https://dspace.mit.edu/handle/1721.1/125065"
     },
     {
-     "t": "Do infants have a sense of fairness?",
+     "t": "Infants’ Social Evaluation of Helpers and Hinderers: A Large-Scale, Multi-Lab, Coordinated Replication Study",
      "ty": "study",
-     "u": "https://experts.illinois.edu/en/publications/do-infants-have-a-sense-of-fairness/"
+     "u": "https://collaborate.princeton.edu/en/publications/infants-social-evaluation-of-helpers-and-hinderers-a-large-scale-/"
     },
     {
      "t": "Seven Moral Rules Found All Around the World",
@@ -6778,7 +6808,7 @@
   },
   {
    "id": "multiplication-matrices",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "M",
    "i18n": {
     "ar": {
@@ -7097,7 +7127,7 @@
   },
   {
    "id": "neuromorphique",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "I",
    "i18n": {
     "ar": {
@@ -7164,9 +7194,9 @@
    "n": 1,
    "src": [
     {
-     "t": "Davies et al., Loihi: a neuromorphic manycore processor with on-chip learning (IEEE Micro, 2018)",
+     "t": "Loihi: A Neuromorphic Manycore Processor with On-Chip Learning",
      "ty": "study",
-     "u": "https://doi.org/10.1109/MM.2018.112130359"
+     "u": "https://scispace.com/papers/loihi-a-neuromorphic-manycore-processor-with-on-chip-n8y7er80xi"
     },
     {
      "t": "Intel unveils largest-ever neuromorphic computer, Hala Point (Live Science, 2024)",
@@ -7174,9 +7204,9 @@
      "u": "https://www.livescience.com/technology/computing/intel-unveils-largest-ever-ai-neuromorphic-computer-that-mimics-the-human-brain"
     },
     {
-     "t": "Brain-inspired computing – We need a master plan",
-     "ty": "preprint",
-     "u": "https://arxiv.org/abs/2104.14517"
+     "t": "Brain-inspired computing needs a master plan",
+     "ty": "study",
+     "u": "https://discovery.ucl.ac.uk/id/eprint/10147578/1/Accepted%20manuscript.pdf"
     }
    ],
    "sub": [
@@ -7202,7 +7232,7 @@
   },
   {
    "id": "neutrinos-masse",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "P",
    "i18n": {
     "ar": {
@@ -7534,7 +7564,7 @@
   },
   {
    "id": "obesite",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "i18n": {
     "ar": {
@@ -7602,7 +7632,7 @@
    "n": 2,
    "src": [
     {
-     "t": "Once-weekly semaglutide in adults with overweight or obesity (NEJM, 2021)",
+     "t": "Once-Weekly Semaglutide in Adults with Overweight or Obesity",
      "ty": "study",
      "u": "https://pubmed.ncbi.nlm.nih.gov/33567185/"
     }
@@ -7630,7 +7660,7 @@
   },
   {
    "id": "ocean-profond",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "T",
    "i18n": {
     "ar": {
@@ -7698,14 +7728,14 @@
    "n": 1,
    "src": [
     {
-     "t": "Ocean Census reveals more than 1,100 new species (Scientific American)",
+     "t": "Ocean census reveals more than 1,100 new species",
      "ty": "press",
      "u": "https://www.scientificamerican.com/article/ocean-census-reveals-more-than-1-100-new-species/"
     },
     {
-     "t": "Bell et al., study of how much of the deep seafloor has been visually observed (Science Advances, 2025): repository record",
-     "ty": "institution",
-     "u": "https://marineinfo.org/doc/publication/408357"
+     "t": "Framing Cutting-Edge Integrative Deep-Sea Biodiversity Monitoring via Environmental DNA and Optoacoustic Augmented Infrastructures",
+     "ty": "study",
+     "u": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.797140/full"
     },
     {
      "t": "How little we've seen: A visual coverage estimate of the deep seafloor",
@@ -8044,6 +8074,11 @@
      "t": "Planck 2018 results: X. Constraints on inflation",
      "ty": "study",
      "u": "https://collaborate.princeton.edu/en/publications/planck-2018-results-x-constraints-on-inflation/"
+    },
+    {
+     "t": "Planck science highlights",
+     "ty": "official",
+     "u": "https://www.esa.int/Science_Exploration/Space_Science/Planck/Planck_science_highlights"
     }
    ],
    "sub": [
@@ -8078,7 +8113,7 @@
   },
   {
    "id": "origine-vie",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "dsrc": [
     {
@@ -8205,14 +8240,14 @@
    "n": 0,
    "src": [
     {
-     "t": "Harrison et al., Life as a guide to its own origins (Annual Review of Ecology, Evolution, and Systematics, 2023)",
-     "ty": "study",
+     "t": "Life as a Guide to its Own Origins (Annual Review of Ecology, Evolution, and Systematics, 2023)",
+     "ty": "reference",
      "u": "https://discovery.ucl.ac.uk/10177411/1/Harrison%20et%20al%20Annu%20Rev%20Ecol%20Evol%20System%202023.pdf"
     },
     {
-     "t": "The ocean vents where life on Earth likely began (JSTOR Daily)",
-     "ty": "press",
-     "u": "https://daily.jstor.org/the-ocean-vents-where-life-on-earth-likely-began"
+     "t": "Fossil evidence of Archaean life",
+     "ty": "reference",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1578735"
     }
    ],
    "sub": [
@@ -8633,12 +8668,12 @@
   },
   {
    "id": "pauvrete-extreme",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "H",
    "i18n": {
     "ar": {
      "block": "يتركز الفقر المتبقي في البلدان الهشة والمتضررة من النزاعات.",
-     "known": "انخفض عدد الأشخاص الذين يعيشون في فقر مدقع من نحو 2.3 مليار عام 1990 إلى نحو 831 مليونًا عام 2025، أي نحو شخص واحد من كل عشرة.",
+     "known": "انخفض عدد الأشخاص الذين يعيشون في فقر مدقع من نحو 2.3 مليار عام 1990 إلى نحو 831 مليونًا عام 2025، أي نحو شخص واحد من كل عشرة. ولا يزال تقرير للبنك الدولي صدر عام 2026، استنادًا إلى بيانات جديدة، يُحصي نحو 811 مليون شخص، أي شخصًا واحدًا من كل عشرة، ويقول إن التقدم قد توقف.",
      "leads": "التحويلات النقدية المباشرة، والنمو، وبيانات أفضل عن هوية الفقراء.",
      "s": "الفقر المدقع",
      "t": "هل يمكن القضاء على الفقر المدقع؟",
@@ -8646,7 +8681,7 @@
     },
     "en": {
      "block": "The remaining poverty is concentrated in fragile and conflict-hit countries.",
-     "known": "The number of people in extreme poverty fell from about 2.3 billion in 1990 to about 831 million in 2025, about one person in ten.",
+     "known": "The number of people in extreme poverty fell from about 2.3 billion in 1990 to about 831 million in 2025, about one person in ten. A 2026 World Bank report, using new data, still counts about 811 million people, one in ten, and says progress has come to a standstill.",
      "leads": "Direct cash transfers, growth, better data on who is poor.",
      "s": "Extreme poverty",
      "t": "Can extreme poverty be ended?",
@@ -8654,7 +8689,7 @@
     },
     "es": {
      "block": "La pobreza restante se concentra en países frágiles y afectados por conflictos.",
-     "known": "El número de personas en pobreza extrema bajó de unos 2.300 millones en 1990 a unos 831 millones en 2025, alrededor de una de cada diez personas.",
+     "known": "El número de personas en pobreza extrema bajó de unos 2.300 millones en 1990 a unos 831 millones en 2025, alrededor de una de cada diez personas. Un informe del Banco Mundial de 2026, basado en nuevos datos, sigue contando unos 811 millones de personas, una de cada diez, y afirma que el progreso se ha estancado.",
      "leads": "Transferencias directas de dinero, crecimiento, mejores datos sobre quién es pobre.",
      "s": "Pobreza extrema",
      "t": "¿Se puede acabar con la pobreza extrema?",
@@ -8662,7 +8697,7 @@
     },
     "fr": {
      "block": "La pauvreté restante se concentre dans des pays fragiles ou en conflit.",
-     "known": "Le nombre de personnes en extrême pauvreté est passé d'environ 2,3 milliards en 1990 à environ 831 millions en 2025, soit environ une personne sur dix.",
+     "known": "Le nombre de personnes en extrême pauvreté est passé d'environ 2,3 milliards en 1990 à environ 831 millions en 2025, soit environ une personne sur dix. Un rapport de la Banque mondiale de 2026, fondé sur de nouvelles données, compte toujours environ 811 millions de personnes, une sur dix, et indique que les progrès sont au point mort.",
      "leads": "Transferts d'argent directs, croissance, meilleures données sur qui est pauvre.",
      "s": "Extrême pauvreté",
      "t": "Peut-on mettre fin à l'extrême pauvreté ?",
@@ -8670,7 +8705,7 @@
     },
     "hi": {
      "block": "बची हुई गरीबी नाज़ुक और संघर्ष-ग्रस्त देशों में केंद्रित है।",
-     "known": "अत्यधिक गरीबी में रहने वाले लोगों की संख्या 1990 में लगभग 2.3 अरब से घटकर 2025 में लगभग 83.1 करोड़ रह गई, यानी लगभग हर दस में से एक व्यक्ति।",
+     "known": "अत्यधिक गरीबी में रहने वाले लोगों की संख्या 1990 में लगभग 2.3 अरब से घटकर 2025 में लगभग 83.1 करोड़ रह गई, यानी लगभग हर दस में से एक व्यक्ति। विश्व बैंक की 2026 की एक रिपोर्ट, नए आँकड़ों के आधार पर, अब भी लगभग 81.1 करोड़ लोगों को अत्यधिक गरीबी में गिनती है, यानी हर दस में से एक, और कहती है कि प्रगति रुक गई है।",
      "leads": "सीधे नकद हस्तांतरण, आर्थिक वृद्धि, यह जानने के लिए बेहतर आँकड़े कि कौन गरीब है।",
      "s": "अत्यधिक गरीबी",
      "t": "क्या अत्यधिक गरीबी खत्म की जा सकती है?",
@@ -8678,7 +8713,7 @@
     },
     "pt": {
      "block": "A pobreza restante se concentra em países frágeis e atingidos por conflitos.",
-     "known": "O número de pessoas em pobreza extrema caiu de cerca de 2,3 bilhões em 1990 para cerca de 831 milhões em 2025, cerca de uma pessoa em cada dez.",
+     "known": "O número de pessoas em pobreza extrema caiu de cerca de 2,3 bilhões em 1990 para cerca de 831 milhões em 2025, cerca de uma pessoa em cada dez. Um relatório do Banco Mundial de 2026, com base em novos dados, ainda conta cerca de 811 milhões de pessoas, uma em cada dez, e afirma que o progresso estagnou.",
      "leads": "Transferências diretas de dinheiro, crescimento econômico, dados melhores sobre quem é pobre.",
      "s": "Pobreza extrema",
      "t": "É possível acabar com a pobreza extrema?",
@@ -8686,7 +8721,7 @@
     },
     "zh": {
      "block": "剩下的贫困集中在脆弱和受冲突影响的国家。",
-     "known": "极端贫困人口已从1990年的约23亿降至2025年的约8.31亿，约为每十人中有一人。",
+     "known": "极端贫困人口已从1990年的约23亿降至2025年的约8.31亿，约为每十人中有一人。世界银行2026年的一份报告根据新数据，仍统计约有8.11亿人处于极端贫困，即每十人中有一人，并指出减贫进展已陷入停滞。",
      "leads": "直接现金转移支付、经济增长、更准确的贫困人口数据。",
      "s": "极端贫困",
      "t": "极端贫困能被消除吗?",
@@ -8709,6 +8744,11 @@
      "t": "General equilibrium effects of cash transfers: experimental evidence from Kenya",
      "ty": "study",
      "u": "https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya"
+    },
+    {
+     "t": "More and Better Jobs Key to Putting Poverty Reduction Back on Track",
+     "ty": "official",
+     "u": "https://www.worldbank.org/en/news/press-release/2026/10/26/more-and-better-jobs-key-to-putting-poverty-reduction-back-on-track"
     }
    ],
    "sub": [
@@ -8966,7 +9006,7 @@
      "leads": "تحسينات على طرائق الغربال.",
      "s": "الأعداد الأولية التوأم",
      "t": "هل يوجد عدد لا نهائي من الأعداد الأولية التوأم؟",
-     "why": "تؤدي الأعداد الأولية دورًا مهمًا في الرياضيات البحتة وتطبيقاتها. ومعرفة ما إذا كانت أزواج الأعداد الأولية المتقاربة تستمر إلى ما لا نهاية ستخبرنا بمدى قدرة الأعداد الأولية على البقاء متقاربة؛ وقد أثمر العمل على ذلك بالفعل طرقًا جديدة وتعاونًا عبر الإنترنت بين علماء الرياضيات."
+     "why": "معرفة ما إذا كانت أزواج الأعداد الأولية المتقاربة تستمر إلى ما لا نهاية ستخبرنا بمدى قدرة الأعداد الأولية على البقاء متقاربة؛ وقد أثمر العمل على ذلك بالفعل طرقًا جديدة وتعاونًا عبر الإنترنت بين علماء الرياضيات."
     },
     "en": {
      "block": "Bringing the gap down to 2 seems to need fundamentally new ideas.",
@@ -8974,7 +9014,7 @@
      "leads": "Refinements of sieve methods.",
      "s": "Twin primes",
      "t": "Are there infinitely many twin primes?",
-     "why": "Prime numbers play an important role in pure mathematics and its applications. Knowing whether close pairs of primes go on forever would tell us how tightly primes can keep clustering; work on this has already produced new methods and an online collaboration among mathematicians."
+     "why": "Knowing whether close pairs of primes go on forever would tell us how tightly primes can keep clustering; work on this has already produced new methods and an online collaboration among mathematicians."
     },
     "es": {
      "block": "Reducir la distancia a 2 parece requerir ideas radicalmente nuevas.",
@@ -8982,7 +9022,7 @@
      "leads": "Refinamientos de los métodos de criba.",
      "s": "Primos gemelos",
      "t": "¿Hay infinitos primos gemelos?",
-     "why": "Los números primos desempeñan un papel importante en las matemáticas puras y sus aplicaciones. Saber si los pares de primos cercanos siguen para siempre nos diría hasta qué punto los primos pueden seguir agrupándose; el trabajo sobre esto ya ha producido nuevos métodos y una colaboración en línea entre matemáticos."
+     "why": "Saber si los pares de primos cercanos siguen para siempre nos diría hasta qué punto los primos pueden seguir agrupándose; el trabajo sobre esto ya ha producido nuevos métodos y una colaboración en línea entre matemáticos."
     },
     "fr": {
      "block": "Descendre l'écart jusqu'à 2 semble demander des idées fondamentalement nouvelles.",
@@ -8990,7 +9030,7 @@
      "leads": "Raffinements des méthodes de crible.",
      "s": "Premiers jumeaux",
      "t": "Existe-t-il une infinité de nombres premiers jumeaux ?",
-     "why": "Les nombres premiers jouent un rôle important en mathématiques pures et dans leurs applications. Savoir si les paires de nombres premiers proches se poursuivent sans fin indiquerait à quel point les nombres premiers peuvent rester serrés ; les travaux sur ce sujet ont déjà produit de nouvelles méthodes et une collaboration en ligne entre mathématiciens."
+     "why": "Savoir si les paires de nombres premiers proches se poursuivent sans fin indiquerait à quel point les nombres premiers peuvent rester serrés ; les travaux sur ce sujet ont déjà produit de nouvelles méthodes et une collaboration en ligne entre mathématiciens."
     },
     "hi": {
      "block": "अंतर को 2 तक लाने के लिए मूलभूत रूप से नए विचार चाहिए लगते हैं।",
@@ -8998,7 +9038,7 @@
      "leads": "छलनी विधियों का परिष्कार।",
      "s": "जुड़वाँ अभाज्य",
      "t": "क्या जुड़वाँ अभाज्य संख्याएँ अनंत हैं?",
-     "why": "अभाज्य संख्याएँ शुद्ध गणित और उसके अनुप्रयोगों में महत्वपूर्ण भूमिका निभाती हैं। यह जानना कि क्या पास-पास के अभाज्य जोड़े हमेशा चलते रहते हैं, बताएगा कि अभाज्य संख्याएँ कितनी नज़दीकी से बार-बार इकट्ठा हो सकती हैं; इस पर हुए काम से पहले ही नई विधियाँ और गणितज्ञों के बीच एक ऑनलाइन सहयोग निकल चुका है।"
+     "why": "यह जानना कि क्या पास-पास के अभाज्य जोड़े हमेशा चलते रहते हैं, बताएगा कि अभाज्य संख्याएँ कितनी नज़दीकी से बार-बार इकट्ठा हो सकती हैं; इस पर हुए काम से पहले ही नई विधियाँ और गणितज्ञों के बीच एक ऑनलाइन सहयोग निकल चुका है।"
     },
     "pt": {
      "block": "Reduzir essa distância para 2 parece exigir ideias fundamentalmente novas.",
@@ -9006,7 +9046,7 @@
      "leads": "Refinamentos dos métodos de crivo.",
      "s": "Primos gêmeos",
      "t": "Existem infinitos primos gêmeos?",
-     "why": "Os números primos têm um papel importante na matemática pura e nas suas aplicações. Saber se os pares de primos próximos continuam para sempre diria até que ponto os primos podem continuar agrupados; o trabalho sobre isto já produziu novos métodos e uma colaboração online entre matemáticos."
+     "why": "Saber se os pares de primos próximos continuam para sempre diria até que ponto os primos podem continuar agrupados; o trabalho sobre isto já produziu novos métodos e uma colaboração online entre matemáticos."
     },
     "zh": {
      "block": "要把间距降到2,似乎需要全新的思想。",
@@ -9014,7 +9054,7 @@
      "leads": "筛法的改进。",
      "s": "孪生素数",
      "t": "孪生素数有无穷多对吗?",
-     "why": "素数在纯数学及其应用中都扮演着重要角色。知道相邻很近的素数对是否无穷无尽，将告诉我们素数能多么紧密地持续聚集；这方面的研究已经催生了新的方法，以及数学家之间的一次在线协作。"
+     "why": "知道相邻很近的素数对是否无穷无尽，将告诉我们素数能多么紧密地持续聚集；这方面的研究已经催生了新的方法，以及数学家之间的一次在线协作。"
     }
    },
    "links": [
@@ -9143,9 +9183,9 @@
      "u": "https://pubmed.ncbi.nlm.nih.gov/39633054/"
     },
     {
-     "t": "GenCast predicts weather and the risks of extreme conditions (Google DeepMind, Nature 2024)",
+     "t": "GenCast predicts weather and the risks of extreme conditions with state-of-the-art accuracy (Google DeepMind, 2024)",
      "ty": "company",
-     "u": "https://deepmind.google/discover/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/"
+     "u": "https://deepmind.google/blog/gencast-predicts-weather-and-the-risks-of-extreme-conditions-with-sota-accuracy/"
     },
     {
      "t": "What Is the Predictability Limit of Midlatitude Weather?",
@@ -9483,7 +9523,7 @@
   },
   {
    "id": "reves",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
@@ -9553,7 +9593,17 @@
     {
      "t": "Konkoly et al., Real-time dialogue between experimenters and dreamers during REM sleep (Current Biology, 2021)",
      "ty": "study",
-     "u": "https://hal.sorbonne-universite.fr/hal-03154112"
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/"
+    },
+    {
+     "t": "Dreaming conundrum",
+     "ty": "reference",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11911046/"
+    },
+    {
+     "t": "Sleep Disturbances and Suicidality in Posttraumatic Stress Disorder: An Overview of the Literature",
+     "ty": "reference",
+     "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076084/"
     }
    ],
    "sub": [
@@ -9574,6 +9624,15 @@
      "hi": "क्या सोते हुए व्यक्ति के साथ दोतरफ़ा संवाद केवल स्पष्ट (ल्यूसिड) सपनों के दौरान संभव है, या साधारण सपनों में भी?",
      "pt": "A comunicação nos dois sentidos com uma pessoa adormecida só é possível durante os sonhos lúcidos, ou também nos sonhos comuns?",
      "zh": "与睡梦中的人进行双向交流，是只在清醒梦中才可能，还是在普通梦中也可以？"
+    },
+    {
+     "ar": "هل يؤدي الحلم دورًا سببيًا في تثبيت الذكريات؟",
+     "en": "Does dreaming play a causal role in consolidating memories?",
+     "es": "¿Desempeña el acto de soñar un papel causal en la consolidación de los recuerdos?",
+     "fr": "Le rêve joue-t-il un rôle causal dans la consolidation des souvenirs ?",
+     "hi": "क्या सपने देखना यादों को पक्का करने में कारण की भूमिका निभाता है?",
+     "pt": "Sonhar desempenha um papel causal na consolidação das memórias?",
+     "zh": "做梦在巩固记忆的过程中是否起因果作用？"
     }
    ]
   },
@@ -9894,7 +9953,7 @@
   },
   {
    "id": "schizophrenie",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "E",
    "i18n": {
     "ar": {
@@ -9969,6 +10028,11 @@
      "t": "Rethinking the First Episode of Schizophrenia: Identifying Convergent Mechanisms During Development and Moving Toward Prediction",
      "ty": "reference",
      "u": "https://psychiatryonline.org/doi/10.1176/appi.ajp.20230736"
+    },
+    {
+     "t": "Drug Trials Snapshot: COBENFY",
+     "ty": "official",
+     "u": "https://www.fda.gov/drugs/drug-trials-snapshots/drug-trials-snapshot-cobenfy"
     }
    ],
    "sub": [
@@ -10327,7 +10391,7 @@
   },
   {
    "id": "supraconducteur",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "P",
    "i18n": {
     "ar": {
@@ -10395,7 +10459,7 @@
    "src": [
     {
      "t": "Superconductivity at 250 K in lanthanum hydride under high pressures (Nature, 2019)",
-     "ty": "institution",
+     "ty": "study",
      "u": "https://www.osti.gov/biblio/1594454-superconductivity-lanthanum-hydride-under-high-pressures"
     },
     {
@@ -10658,7 +10722,7 @@
   },
   {
    "id": "vaccin-vih",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "V",
    "i18n": {
     "ar": {
@@ -10725,14 +10789,14 @@
    "n": 1,
    "src": [
     {
-     "t": "Bekker et al., Twice-yearly lenacapavir or daily F/TAF for HIV prevention in cisgender women (NEJM, 2024)",
+     "t": "Twice-yearly Lenacapavir or daily F/TAF for HIV prevention in cisgender women",
      "ty": "study",
-     "u": "https://doi.org/10.1056/NEJMoa2407001"
+     "u": "https://repository.up.ac.za/items/ea42cc12-766e-4bd2-ad7b-0982b8298db1"
     },
     {
-     "t": "HIV prevention drug lenacapavir gets FDA approval (NPR, 2025)",
+     "t": "HIV prevention drug hailed as a 'breakthrough' gets FDA approval",
      "ty": "press",
-     "u": "https://www.npr.org/sections/goats-and-soda/2025/06/18/g-s1-73130/hiv-prevention-drug-lenacapavir-fda-breakthrough"
+     "u": "https://www.nhpr.org/2025-06-18/hiv-prevention-drug-hailed-as-a-breakthrough-gets-fda-approval"
     }
    ],
    "sub": [
@@ -10767,7 +10831,7 @@
   },
   {
    "id": "vie-ailleurs",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "P",
    "i18n": {
     "ar": {
@@ -10839,7 +10903,7 @@
      "u": "https://www.jpl.nasa.gov/news/nasas-tally-of-planets-outside-our-solar-system-reaches-6000/"
     },
     {
-     "t": "NASA records more than 6,000 exoplanets (Scientific American)",
+     "t": "Astronomers' Exoplanet Haul Tops 6,000 Alien Worlds (Scientific American)",
      "ty": "press",
      "u": "https://www.scientificamerican.com/article/nasa-records-more-than-6-000-exoplanets-and-counting/"
     },
@@ -11101,57 +11165,57 @@
    "d": "H",
    "i18n": {
     "ar": {
-     "block": "الإشعاع، والجاذبية المنخفضة، وأنظمة دعم الحياة المغلقة تمامًا.",
+     "block": "الإشعاع، والجاذبية المنخفضة، والعيش في بيئات مغلقة بعيدًا عن الأرض.",
      "known": "يعيش البشر في محطة الفضاء الدولية باستمرار منذ عام 2000، وقد خفّضت الصواريخ التجارية كثيرًا كلفة الوصول إلى المدار الأرضي المنخفض.",
-     "leads": "قواعد قمرية، واستخدام المواد المحلية على القمر والمريخ.",
+     "leads": "عودة دائمة إلى القمر، مع موقع متقدّم في مداره.",
      "s": "العيش في الفضاء",
      "t": "هل يمكن للبشر العيش الدائم خارج الأرض؟",
      "why": "الإجابة عنه ستساعد على تحديد ما إذا كان بإمكان البشر السفر بأمان إلى المريخ والعيش بعيدًا عن الأرض لفترات طويلة. ويتطلب ذلك السيطرة على مخاطر صحية جسيمة، منها السرطان وأمراض القلب والأوعية الدموية وتراجع القدرات الذهنية الناجمة عن الإشعاع الفضائي."
     },
     "en": {
-     "block": "Radiation, low gravity and fully closed life-support systems.",
+     "block": "Radiation, low gravity, and living in closed environments far from Earth.",
      "known": "People have lived on the International Space Station continuously since 2000, and commercial rockets have sharply cut the cost of reaching low Earth orbit.",
-     "leads": "Lunar bases, using local materials on the Moon and Mars.",
+     "leads": "A lasting return to the Moon, with an outpost in orbit around it.",
      "s": "Living in space",
      "t": "Can humans live permanently beyond Earth?",
      "why": "Answering it would help decide whether people can safely travel to Mars and live away from Earth for long periods. That requires controlling serious health risks, including cancer, heart and blood vessel disease, and loss of mental abilities caused by space radiation."
     },
     "es": {
-     "block": "Radiación, gravedad baja y sistemas de soporte vital totalmente cerrados.",
+     "block": "La radiación, la baja gravedad y la vida en entornos cerrados lejos de la Tierra.",
      "known": "Hay personas viviendo de forma continua en la Estación Espacial Internacional desde 2000, y los cohetes comerciales han reducido drásticamente el coste de llegar a la órbita baja terrestre.",
-     "leads": "Bases lunares, uso de materiales locales en la Luna y Marte.",
+     "leads": "Un regreso duradero a la Luna, con un puesto avanzado en órbita lunar.",
      "s": "Vivir en el espacio",
      "t": "¿Pueden los humanos vivir de forma permanente fuera de la Tierra?",
      "why": "Responderla ayudaría a decidir si las personas pueden viajar con seguridad a Marte y vivir lejos de la Tierra durante largos periodos. Para ello hay que controlar graves riesgos para la salud, entre ellos el cáncer, las enfermedades cardiovasculares y la pérdida de capacidades mentales causados por la radiación espacial."
     },
     "fr": {
-     "block": "Radiations, faible gravité, systèmes de survie entièrement fermés.",
+     "block": "Les radiations, la faible gravité, et la vie dans des environnements clos loin de la Terre.",
      "known": "Des humains vivent en continu à bord de la Station spatiale internationale depuis 2000, et les fusées commerciales ont fortement réduit le coût de l'accès à l'orbite basse.",
-     "leads": "Bases lunaires, utilisation des matériaux locaux sur la Lune et Mars.",
+     "leads": "Un retour durable sur la Lune, avec un avant-poste en orbite lunaire.",
      "s": "Vivre dans l'espace",
      "t": "L'humain peut-il vivre durablement hors de la Terre ?",
      "why": "Y répondre aiderait à déterminer si des humains peuvent se rendre sans danger sur Mars et vivre longtemps loin de la Terre. Cela exige de maîtriser de graves risques pour la santé, dont le cancer, les maladies cardiovasculaires et la perte de capacités mentales causés par les radiations spatiales."
     },
     "hi": {
-     "block": "विकिरण, कम गुरुत्व और पूरी तरह बंद जीवन-रक्षक प्रणालियाँ।",
+     "block": "विकिरण, कम गुरुत्वाकर्षण, और पृथ्वी से दूर बंद वातावरण में रहना।",
      "known": "2000 से अंतर्राष्ट्रीय अंतरिक्ष स्टेशन पर लोग लगातार रह रहे हैं, और व्यावसायिक रॉकेटों ने पृथ्वी की निचली कक्षा तक पहुँचने की लागत में भारी कटौती की है।",
-     "leads": "चंद्र अड्डे, चंद्रमा और मंगल पर स्थानीय सामग्री का उपयोग।",
+     "leads": "चंद्रमा पर स्थायी वापसी, चंद्रमा की कक्षा में एक चौकी के साथ।",
      "s": "अंतरिक्ष में जीवन",
      "t": "क्या मनुष्य पृथ्वी से परे स्थायी रूप से रह सकते हैं?",
      "why": "इसका जवाब यह तय करने में मदद करेगा कि क्या लोग सुरक्षित रूप से मंगल तक जा सकते हैं और लंबे समय तक पृथ्वी से दूर रह सकते हैं। इसके लिए गंभीर स्वास्थ्य जोखिमों पर काबू पाना ज़रूरी है, जिनमें अंतरिक्ष विकिरण से होने वाला कैंसर, हृदय और रक्त वाहिकाओं के रोग, और मानसिक क्षमताओं में कमी शामिल हैं।"
     },
     "pt": {
-     "block": "Radiação, gravidade baixa e sistemas de suporte à vida totalmente fechados.",
+     "block": "A radiação, a baixa gravidade e a vida em ambientes fechados longe da Terra.",
      "known": "Pessoas vivem continuamente na Estação Espacial Internacional desde 2000, e os foguetes comerciais reduziram drasticamente o custo de chegar à órbita baixa da Terra.",
-     "leads": "Bases lunares, uso de materiais locais na Lua e em Marte.",
+     "leads": "Um retorno duradouro à Lua, com um posto avançado em órbita lunar.",
      "s": "Viver no espaço",
      "t": "Os humanos podem viver permanentemente fora da Terra?",
      "why": "Responder-lhe ajudaria a decidir se as pessoas podem viajar em segurança até Marte e viver longe da Terra durante longos períodos. Isso exige controlar riscos graves para a saúde, incluindo cancro, doenças cardiovasculares e perda de capacidades mentais causados pela radiação espacial."
     },
     "zh": {
-     "block": "辐射、低重力,以及完全封闭的生命保障系统。",
+     "block": "辐射、低重力,以及在远离地球的封闭环境中生活。",
      "known": "自2000年以来，国际空间站上一直有人居住，商业火箭大幅降低了进入近地轨道的成本。",
-     "leads": "月球基地,利用月球和火星上的当地材料。",
+     "leads": "长期重返月球，并在绕月轨道上建立前哨站。",
      "s": "太空生活",
      "t": "人类能在地球之外长期生活吗?",
      "why": "回答这个问题，将有助于判断人类能否安全前往火星并长期远离地球生活。这需要控制严重的健康风险，包括太空辐射引起的癌症、心血管疾病和认知能力下降。"
@@ -11212,7 +11276,7 @@
   },
   {
    "id": "volcans",
-   "checked": "2026-11-18",
+   "checked": "2026-12-07",
    "d": "T",
    "i18n": {
     "ar": {
@@ -12489,7 +12553,171 @@
      "text": "Weekly check of the week-49 quarter: 20 of 25 questions checked, plus riemann because of the proof announced on 2026-11-20 (status raised to 'close', not solved: no peer-reviewed publication found). Not marked as checked: alzheimer, dispersion-humaine, neuromorphique, obesite, vaccin-vih (at least one listed source could not be opened). Arabic text fixed in collatz, neuromorphique and origine-univers (two fields were swapped in the last two). Independent verifier: no change rejected, corrections to riemann, premiers-jumeaux, biodiversite and origine-univers applied and approved. No 'In depth' section added this session."
     }
    ]
+  },
+  {
+   "date": "2026-12-07",
+   "items": [
+    {
+     "q": "ia-energie",
+     "f": "known"
+    },
+    {
+     "q": "ia-energie",
+     "f": "src"
+    },
+    {
+     "q": "pauvrete-extreme",
+     "f": "known"
+    },
+    {
+     "q": "pauvrete-extreme",
+     "f": "src"
+    },
+    {
+     "q": "interface-cerveau",
+     "f": "leads"
+    },
+    {
+     "q": "interface-cerveau",
+     "f": "src"
+    },
+    {
+     "q": "moralite",
+     "f": "known"
+    },
+    {
+     "q": "moralite",
+     "f": "src"
+    },
+    {
+     "q": "vivre-espace",
+     "f": "block"
+    },
+    {
+     "q": "vivre-espace",
+     "f": "leads"
+    },
+    {
+     "q": "biodiversite",
+     "f": "leads"
+    },
+    {
+     "q": "biodiversite",
+     "f": "src"
+    },
+    {
+     "q": "premiers-jumeaux",
+     "f": "why"
+    },
+    {
+     "q": "reves",
+     "f": "src"
+    },
+    {
+     "q": "reves",
+     "f": "sub"
+    },
+    {
+     "q": "origine-vie",
+     "f": "src"
+    },
+    {
+     "q": "origine-univers",
+     "f": "src"
+    },
+    {
+     "q": "communication-animale",
+     "f": "src"
+    },
+    {
+     "q": "libre-arbitre",
+     "f": "src"
+    },
+    {
+     "q": "ocean-profond",
+     "f": "src"
+    },
+    {
+     "q": "guerres",
+     "f": "src"
+    },
+    {
+     "q": "ia-science",
+     "f": "src"
+    },
+    {
+     "q": "schizophrenie",
+     "f": "src"
+    },
+    {
+     "q": "neuromorphique",
+     "f": "src"
+    },
+    {
+     "q": "alzheimer",
+     "f": "src"
+    },
+    {
+     "q": "vaccin-vih",
+     "f": "src"
+    },
+    {
+     "q": "obesite",
+     "f": "src"
+    },
+    {
+     "q": "memoire",
+     "f": "src"
+    },
+    {
+     "q": "supraconducteur",
+     "f": "src"
+    },
+    {
+     "q": "vie-ailleurs",
+     "f": "src"
+    },
+    {
+     "q": "previsions-meteo",
+     "f": "src"
+    },
+    {
+     "k": "sources",
+     "n": 14
+    },
+    {
+     "k": "note",
+     "text": "Weekly check of the week-50 quarter (index % 4 == 2): 23 of 25 questions checked and marked; not marked: fusion (PRL DOI page could not be opened) and previsions-meteo (PubMed page could not be opened). Open issues settled: moralite (2025 multi-lab replication found no infant preference for helpers; unsupported infant-fairness claim removed), origine-univers (13.8 billion years sourced to ESA), vivre-espace, biodiversite, premiers-jumeaux (unsupported sentence of 'why' removed), and the unreadable sources of alzheimer, obesite, vaccin-vih and neuromorphique (replaced by readable copies of the same papers). origine-vie: '3.5 billion years' was unsourced, now sourced (Schopf 2006 review). Independent verifier: nothing rejected; two wording fixes applied (pauvrete-extreme: figures from different World Bank data vintages no longer read as a decline; vivre-espace: the outpost is in lunar orbit). No 'In depth' section and no new question added this session."
+    }
+   ]
   }
  ],
- "digests": []
+ "digests": [
+  {
+   "month": "2026-11",
+   "i18n": {
+    "en": {
+     "body": "Terra Incognita went online on 18 November 2026 with 100 open questions in 7 languages. The same day, every question received a 'Why it matters' section; in the following days, 10 questions received an 'In depth' section with a source for every sentence, and claims that could not be sourced were corrected or removed. Riemann hypothesis: on 20 November 2026, Levent Alpöge of Anthropic announced a proof written as computer code in the Lean language; its status moved to 'breakthrough in sight', not solved, because no peer-reviewed publication has appeared yet. Navier–Stokes: a computer-checked proof announced by OpenAI in September 2026, showing that a smooth flow pushed by an outside force can blow up in finite time, is still being studied. Cancer: a large melanoma trial presented in October 2026 found that adding a personalized mRNA vaccine to immunotherapy cut the risk of the cancer returning or of death by 42%."
+    },
+    "fr": {
+     "body": "Terra Incognita a été mise en ligne le 18 novembre 2026 avec 100 questions ouvertes en 7 langues. Le jour même, chaque question a reçu une rubrique « Pourquoi c'est important » ; dans les jours suivants, 10 questions ont reçu une section « En détail » où chaque phrase est sourcée, et les affirmations qui n'ont pas pu être sourcées ont été corrigées ou retirées. Hypothèse de Riemann : le 20 novembre 2026, Levent Alpöge, d'Anthropic, a annoncé une démonstration écrite sous forme de code informatique dans le langage Lean ; son statut est passé à « percée en vue », pas « résolue », car aucune publication revue par les pairs n'a encore paru. Navier-Stokes : une démonstration vérifiée par ordinateur, annoncée par OpenAI en septembre 2026, selon laquelle un écoulement régulier poussé par une force extérieure peut exploser en un temps fini, est toujours à l'étude. Cancer : un grand essai sur le mélanome, présenté en octobre 2026, a montré qu'ajouter un vaccin à ARNm personnalisé à l'immunothérapie réduisait de 42 % le risque de récidive ou de décès."
+    },
+    "es": {
+     "body": "Terra Incognita se publicó el 18 de noviembre de 2026 con 100 preguntas abiertas en 7 idiomas. Ese mismo día, cada pregunta recibió una sección «Por qué importa»; en los días siguientes, 10 preguntas recibieron una sección «En detalle» con una fuente para cada frase, y las afirmaciones que no pudieron respaldarse con fuentes se corrigieron o se eliminaron. Hipótesis de Riemann: el 20 de noviembre de 2026, Levent Alpöge, de Anthropic, anunció una demostración escrita como código informático en el lenguaje Lean; su estado pasó a «avance a la vista», no resuelta, porque aún no ha aparecido ninguna publicación revisada por pares. Navier-Stokes: una demostración verificada por ordenador, anunciada por OpenAI en septiembre de 2026, según la cual un flujo suave empujado por una fuerza exterior puede estallar en un tiempo finito, sigue en estudio. Cáncer: un gran ensayo sobre melanoma presentado en octubre de 2026 halló que añadir una vacuna de ARNm personalizada a la inmunoterapia reducía en un 42 % el riesgo de que el cáncer reapareciera o de muerte."
+    },
+    "pt": {
+     "body": "A Terra Incognita entrou no ar em 18 de novembro de 2026 com 100 perguntas em aberto em 7 idiomas. No mesmo dia, cada pergunta recebeu uma seção «Por que importa»; nos dias seguintes, 10 perguntas receberam uma seção «Em detalhe» com uma fonte para cada frase, e as afirmações que não puderam ser sustentadas por fontes foram corrigidas ou removidas. Hipótese de Riemann: em 20 de novembro de 2026, Levent Alpöge, da Anthropic, anunciou uma demonstração escrita como código de computador na linguagem Lean; seu status passou a «avanço à vista», não resolvida, porque ainda não saiu nenhuma publicação revisada por pares. Navier-Stokes: uma demonstração verificada por computador, anunciada pela OpenAI em setembro de 2026, segundo a qual um escoamento suave empurrado por uma força externa pode explodir em tempo finito, ainda está em estudo. Câncer: um grande ensaio sobre melanoma apresentado em outubro de 2026 constatou que acrescentar uma vacina de mRNA personalizada à imunoterapia reduziu em 42% o risco de o câncer voltar ou de morte."
+    },
+    "zh": {
+     "body": "Terra Incognita于2026年11月18日上线，以7种语言收录100个悬而未决的问题。当天，每个问题都增加了“为什么重要”栏目；随后几天里，10个问题增加了“深入了解”部分，其中每句话都注明来源；无法找到来源的说法已被更正或删除。黎曼猜想：2026年11月20日，Anthropic的Levent Alpöge宣布了一项用Lean语言写成计算机代码的证明；其状态改为“突破在望”，而非“已解决”，因为尚无经同行评审的论文发表。纳维-斯托克斯方程：OpenAI于2026年9月宣布了一项经计算机检验的证明，表明在外力推动下，光滑流动可能在有限时间内爆破；该证明仍在研究中。癌症：2026年10月公布的一项大型黑色素瘤试验发现，在免疫疗法基础上加用个性化mRNA疫苗，可使癌症复发或死亡的风险降低42%。"
+    },
+    "hi": {
+     "body": "Terra Incognita 18 नवंबर 2026 को 7 भाषाओं में 100 खुले प्रश्नों के साथ ऑनलाइन हुई। उसी दिन हर प्रश्न को 'यह क्यों मायने रखता है' खंड मिला; अगले दिनों में 10 प्रश्नों को 'विस्तार से' खंड मिला जिसमें हर वाक्य का स्रोत दिया गया है, और जिन दावों का स्रोत नहीं मिल सका उन्हें सुधारा या हटाया गया। रीमान परिकल्पना: 20 नवंबर 2026 को Anthropic के Levent Alpöge ने Lean भाषा में कंप्यूटर कोड के रूप में लिखे एक प्रमाण की घोषणा की; इसकी स्थिति 'सफलता निकट' कर दी गई, 'हल' नहीं, क्योंकि अभी तक कोई सहकर्मी-समीक्षित प्रकाशन नहीं आया है। नेवियर-स्टोक्स: OpenAI ने सितंबर 2026 में कंप्यूटर से जाँचे गए एक प्रमाण की घोषणा की, जिसके अनुसार बाहरी बल से धकेला गया एक सुचारु प्रवाह सीमित समय में विस्फोटित हो सकता है; इसका अध्ययन अभी जारी है। कैंसर: अक्टूबर 2026 में प्रस्तुत मेलेनोमा के एक बड़े परीक्षण में पाया गया कि इम्यूनोथेरेपी में व्यक्तिगत mRNA टीका जोड़ने से कैंसर लौटने या मृत्यु का जोखिम 42% कम हुआ।"
+    },
+    "ar": {
+     "body": "أُطلق موقع Terra Incognita في 18 نوفمبر 2026 بمئة سؤال مفتوح بسبع لغات. وفي اليوم نفسه، حصل كل سؤال على قسم «لماذا يهم»، وفي الأيام التالية حصلت 10 أسئلة على قسم «بالتفصيل» تُذكر فيه مصادر كل جملة، وصُحّحت أو حُذفت الادعاءات التي تعذّر توثيقها بمصدر. فرضية ريمان: في 20 نوفمبر 2026، أعلن Levent Alpöge من Anthropic برهانًا مكتوبًا كشيفرة حاسوبية بلغة Lean؛ وتغيّرت حالتها إلى «اختراق في الأفق» وليس «محلولة»، لأنه لم يُنشر بعد أي بحث محكَّم. نافييه-ستوكس: برهانٌ تحقّق منه الحاسوب أعلنته OpenAI في سبتمبر 2026، يُظهر أن جريانًا أملس تدفعه قوة خارجية قد ينفجر في زمن محدود، لا يزال قيد الدراسة. السرطان: وجدت تجربة كبيرة على الورم الميلانيني عُرضت في أكتوبر 2026 أن إضافة لقاح mRNA مخصّص إلى العلاج المناعي خفّضت خطر عودة السرطان أو الوفاة بنسبة 42%."
+    }
+   }
+  }
+ ]
 }

@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "H",
  "i18n": {
   "ar": {
    "block": "يتركز الفقر المتبقي في البلدان الهشة والمتضررة من النزاعات.",
-   "known": "انخفض عدد الأشخاص الذين يعيشون في فقر مدقع من نحو 2.3 مليار عام 1990 إلى نحو 831 مليونًا عام 2025، أي نحو شخص واحد من كل عشرة.",
+   "known": "انخفض عدد الأشخاص الذين يعيشون في فقر مدقع من نحو 2.3 مليار عام 1990 إلى نحو 831 مليونًا عام 2025، أي نحو شخص واحد من كل عشرة. ولا يزال تقرير للبنك الدولي صدر عام 2026، استنادًا إلى بيانات جديدة، يُحصي نحو 811 مليون شخص، أي شخصًا واحدًا من كل عشرة، ويقول إن التقدم قد توقف.",
    "leads": "التحويلات النقدية المباشرة، والنمو، وبيانات أفضل عن هوية الفقراء.",
    "s": "الفقر المدقع",
    "t": "هل يمكن القضاء على الفقر المدقع؟",
@@ -12,7 +12,7 @@
   },
   "en": {
    "block": "The remaining poverty is concentrated in fragile and conflict-hit countries.",
-   "known": "The number of people in extreme poverty fell from about 2.3 billion in 1990 to about 831 million in 2025, about one person in ten.",
+   "known": "The number of people in extreme poverty fell from about 2.3 billion in 1990 to about 831 million in 2025, about one person in ten. A 2026 World Bank report, using new data, still counts about 811 million people, one in ten, and says progress has come to a standstill.",
    "leads": "Direct cash transfers, growth, better data on who is poor.",
    "s": "Extreme poverty",
    "t": "Can extreme poverty be ended?",
@@ -20,7 +20,7 @@
   },
   "es": {
    "block": "La pobreza restante se concentra en países frágiles y afectados por conflictos.",
-   "known": "El número de personas en pobreza extrema bajó de unos 2.300 millones en 1990 a unos 831 millones en 2025, alrededor de una de cada diez personas.",
+   "known": "El número de personas en pobreza extrema bajó de unos 2.300 millones en 1990 a unos 831 millones en 2025, alrededor de una de cada diez personas. Un informe del Banco Mundial de 2026, basado en nuevos datos, sigue contando unos 811 millones de personas, una de cada diez, y afirma que el progreso se ha estancado.",
    "leads": "Transferencias directas de dinero, crecimiento, mejores datos sobre quién es pobre.",
    "s": "Pobreza extrema",
    "t": "¿Se puede acabar con la pobreza extrema?",
@@ -28,7 +28,7 @@
   },
   "fr": {
    "block": "La pauvreté restante se concentre dans des pays fragiles ou en conflit.",
-   "known": "Le nombre de personnes en extrême pauvreté est passé d'environ 2,3 milliards en 1990 à environ 831 millions en 2025, soit environ une personne sur dix.",
+   "known": "Le nombre de personnes en extrême pauvreté est passé d'environ 2,3 milliards en 1990 à environ 831 millions en 2025, soit environ une personne sur dix. Un rapport de la Banque mondiale de 2026, fondé sur de nouvelles données, compte toujours environ 811 millions de personnes, une sur dix, et indique que les progrès sont au point mort.",
    "leads": "Transferts d'argent directs, croissance, meilleures données sur qui est pauvre.",
    "s": "Extrême pauvreté",
    "t": "Peut-on mettre fin à l'extrême pauvreté ?",
@@ -36,7 +36,7 @@
   },
   "hi": {
    "block": "बची हुई गरीबी नाज़ुक और संघर्ष-ग्रस्त देशों में केंद्रित है।",
-   "known": "अत्यधिक गरीबी में रहने वाले लोगों की संख्या 1990 में लगभग 2.3 अरब से घटकर 2025 में लगभग 83.1 करोड़ रह गई, यानी लगभग हर दस में से एक व्यक्ति।",
+   "known": "अत्यधिक गरीबी में रहने वाले लोगों की संख्या 1990 में लगभग 2.3 अरब से घटकर 2025 में लगभग 83.1 करोड़ रह गई, यानी लगभग हर दस में से एक व्यक्ति। विश्व बैंक की 2026 की एक रिपोर्ट, नए आँकड़ों के आधार पर, अब भी लगभग 81.1 करोड़ लोगों को अत्यधिक गरीबी में गिनती है, यानी हर दस में से एक, और कहती है कि प्रगति रुक गई है।",
    "leads": "सीधे नकद हस्तांतरण, आर्थिक वृद्धि, यह जानने के लिए बेहतर आँकड़े कि कौन गरीब है।",
    "s": "अत्यधिक गरीबी",
    "t": "क्या अत्यधिक गरीबी खत्म की जा सकती है?",
@@ -44,7 +44,7 @@
   },
   "pt": {
    "block": "A pobreza restante se concentra em países frágeis e atingidos por conflitos.",
-   "known": "O número de pessoas em pobreza extrema caiu de cerca de 2,3 bilhões em 1990 para cerca de 831 milhões em 2025, cerca de uma pessoa em cada dez.",
+   "known": "O número de pessoas em pobreza extrema caiu de cerca de 2,3 bilhões em 1990 para cerca de 831 milhões em 2025, cerca de uma pessoa em cada dez. Um relatório do Banco Mundial de 2026, com base em novos dados, ainda conta cerca de 811 milhões de pessoas, uma em cada dez, e afirma que o progresso estagnou.",
    "leads": "Transferências diretas de dinheiro, crescimento econômico, dados melhores sobre quem é pobre.",
    "s": "Pobreza extrema",
    "t": "É possível acabar com a pobreza extrema?",
@@ -52,7 +52,7 @@
   },
   "zh": {
    "block": "剩下的贫困集中在脆弱和受冲突影响的国家。",
-   "known": "极端贫困人口已从1990年的约23亿降至2025年的约8.31亿，约为每十人中有一人。",
+   "known": "极端贫困人口已从1990年的约23亿降至2025年的约8.31亿，约为每十人中有一人。世界银行2026年的一份报告根据新数据，仍统计约有8.11亿人处于极端贫困，即每十人中有一人，并指出减贫进展已陷入停滞。",
    "leads": "直接现金转移支付、经济增长、更准确的贫困人口数据。",
    "s": "极端贫困",
    "t": "极端贫困能被消除吗?",
@@ -75,6 +75,11 @@
    "t": "General equilibrium effects of cash transfers: experimental evidence from Kenya",
    "ty": "study",
    "u": "https://www.econometricsociety.org/publications/econometrica/2022/11/01/General-Equilibrium-Effects-of-Cash-Transfers-Experimental-Evidence-from-Kenya"
+  },
+  {
+   "t": "More and Better Jobs Key to Putting Poverty Reduction Back on Track",
+   "ty": "official",
+   "u": "https://www.worldbank.org/en/news/press-release/2026/10/26/more-and-better-jobs-key-to-putting-poverty-reduction-back-on-track"
   }
  ],
  "sub": [

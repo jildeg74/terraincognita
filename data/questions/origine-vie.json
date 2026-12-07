@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "V",
  "dsrc": [
   {
@@ -126,14 +126,14 @@
  "n": 0,
  "src": [
   {
-   "t": "Harrison et al., Life as a guide to its own origins (Annual Review of Ecology, Evolution, and Systematics, 2023)",
-   "ty": "study",
+   "t": "Life as a Guide to its Own Origins (Annual Review of Ecology, Evolution, and Systematics, 2023)",
+   "ty": "reference",
    "u": "https://discovery.ucl.ac.uk/10177411/1/Harrison%20et%20al%20Annu%20Rev%20Ecol%20Evol%20System%202023.pdf"
   },
   {
-   "t": "The ocean vents where life on Earth likely began (JSTOR Daily)",
-   "ty": "press",
-   "u": "https://daily.jstor.org/the-ocean-vents-where-life-on-earth-likely-began"
+   "t": "Fossil evidence of Archaean life",
+   "ty": "reference",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1578735"
   }
  ],
  "sub": [

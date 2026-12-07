@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "I",
  "i18n": {
   "ar": {
@@ -69,12 +69,17 @@
   {
    "t": "Stokes et al., A deep learning approach to antibiotic discovery (Cell, 2020)",
    "ty": "study",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/32084340/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8349178"
   },
   {
    "t": "Autoscience builds automated research lab (SiliconANGLE, 2026)",
    "ty": "press",
    "u": "https://siliconangle.com/2026/03/19/autoscience-builds-automated-research-lab-machine-learning-models-14m/"
+  },
+  {
+   "t": "Lu et al., Towards end-to-end automation of AI research (Nature, 2026)",
+   "ty": "study",
+   "u": "https://ora.ox.ac.uk/objects/uuid:92d16200-fbe1-4564-b4d4-694e96223b39"
   }
  ],
  "sub": [

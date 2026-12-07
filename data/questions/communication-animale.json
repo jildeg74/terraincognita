@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "H",
  "i18n": {
   "ar": {
@@ -69,6 +69,11 @@
    "t": "Sperm whale phonetic alphabet proposed for the first time (Project CETI, 2024)",
    "ty": "institution",
    "u": "https://www.projectceti.org/blog-posts/sperm-whale-phonetic-alphabet-proposed-for-the-first-time"
+  },
+  {
+   "t": "Contextual and combinatorial structure in sperm whale vocalisations",
+   "ty": "study",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11076547"
   },
   {
    "t": "Toward understanding the communication in sperm whales",

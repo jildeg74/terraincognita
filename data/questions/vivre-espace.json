@@ -3,57 +3,57 @@
  "d": "H",
  "i18n": {
   "ar": {
-   "block": "الإشعاع، والجاذبية المنخفضة، وأنظمة دعم الحياة المغلقة تمامًا.",
+   "block": "الإشعاع، والجاذبية المنخفضة، والعيش في بيئات مغلقة بعيدًا عن الأرض.",
    "known": "يعيش البشر في محطة الفضاء الدولية باستمرار منذ عام 2000، وقد خفّضت الصواريخ التجارية كثيرًا كلفة الوصول إلى المدار الأرضي المنخفض.",
-   "leads": "قواعد قمرية، واستخدام المواد المحلية على القمر والمريخ.",
+   "leads": "عودة دائمة إلى القمر، مع موقع متقدّم في مداره.",
    "s": "العيش في الفضاء",
    "t": "هل يمكن للبشر العيش الدائم خارج الأرض؟",
    "why": "الإجابة عنه ستساعد على تحديد ما إذا كان بإمكان البشر السفر بأمان إلى المريخ والعيش بعيدًا عن الأرض لفترات طويلة. ويتطلب ذلك السيطرة على مخاطر صحية جسيمة، منها السرطان وأمراض القلب والأوعية الدموية وتراجع القدرات الذهنية الناجمة عن الإشعاع الفضائي."
   },
   "en": {
-   "block": "Radiation, low gravity and fully closed life-support systems.",
+   "block": "Radiation, low gravity, and living in closed environments far from Earth.",
    "known": "People have lived on the International Space Station continuously since 2000, and commercial rockets have sharply cut the cost of reaching low Earth orbit.",
-   "leads": "Lunar bases, using local materials on the Moon and Mars.",
+   "leads": "A lasting return to the Moon, with an outpost in orbit around it.",
    "s": "Living in space",
    "t": "Can humans live permanently beyond Earth?",
    "why": "Answering it would help decide whether people can safely travel to Mars and live away from Earth for long periods. That requires controlling serious health risks, including cancer, heart and blood vessel disease, and loss of mental abilities caused by space radiation."
   },
   "es": {
-   "block": "Radiación, gravedad baja y sistemas de soporte vital totalmente cerrados.",
+   "block": "La radiación, la baja gravedad y la vida en entornos cerrados lejos de la Tierra.",
    "known": "Hay personas viviendo de forma continua en la Estación Espacial Internacional desde 2000, y los cohetes comerciales han reducido drásticamente el coste de llegar a la órbita baja terrestre.",
-   "leads": "Bases lunares, uso de materiales locales en la Luna y Marte.",
+   "leads": "Un regreso duradero a la Luna, con un puesto avanzado en órbita lunar.",
    "s": "Vivir en el espacio",
    "t": "¿Pueden los humanos vivir de forma permanente fuera de la Tierra?",
    "why": "Responderla ayudaría a decidir si las personas pueden viajar con seguridad a Marte y vivir lejos de la Tierra durante largos periodos. Para ello hay que controlar graves riesgos para la salud, entre ellos el cáncer, las enfermedades cardiovasculares y la pérdida de capacidades mentales causados por la radiación espacial."
   },
   "fr": {
-   "block": "Radiations, faible gravité, systèmes de survie entièrement fermés.",
+   "block": "Les radiations, la faible gravité, et la vie dans des environnements clos loin de la Terre.",
    "known": "Des humains vivent en continu à bord de la Station spatiale internationale depuis 2000, et les fusées commerciales ont fortement réduit le coût de l'accès à l'orbite basse.",
-   "leads": "Bases lunaires, utilisation des matériaux locaux sur la Lune et Mars.",
+   "leads": "Un retour durable sur la Lune, avec un avant-poste en orbite lunaire.",
    "s": "Vivre dans l'espace",
    "t": "L'humain peut-il vivre durablement hors de la Terre ?",
    "why": "Y répondre aiderait à déterminer si des humains peuvent se rendre sans danger sur Mars et vivre longtemps loin de la Terre. Cela exige de maîtriser de graves risques pour la santé, dont le cancer, les maladies cardiovasculaires et la perte de capacités mentales causés par les radiations spatiales."
   },
   "hi": {
-   "block": "विकिरण, कम गुरुत्व और पूरी तरह बंद जीवन-रक्षक प्रणालियाँ।",
+   "block": "विकिरण, कम गुरुत्वाकर्षण, और पृथ्वी से दूर बंद वातावरण में रहना।",
    "known": "2000 से अंतर्राष्ट्रीय अंतरिक्ष स्टेशन पर लोग लगातार रह रहे हैं, और व्यावसायिक रॉकेटों ने पृथ्वी की निचली कक्षा तक पहुँचने की लागत में भारी कटौती की है।",
-   "leads": "चंद्र अड्डे, चंद्रमा और मंगल पर स्थानीय सामग्री का उपयोग।",
+   "leads": "चंद्रमा पर स्थायी वापसी, चंद्रमा की कक्षा में एक चौकी के साथ।",
    "s": "अंतरिक्ष में जीवन",
    "t": "क्या मनुष्य पृथ्वी से परे स्थायी रूप से रह सकते हैं?",
    "why": "इसका जवाब यह तय करने में मदद करेगा कि क्या लोग सुरक्षित रूप से मंगल तक जा सकते हैं और लंबे समय तक पृथ्वी से दूर रह सकते हैं। इसके लिए गंभीर स्वास्थ्य जोखिमों पर काबू पाना ज़रूरी है, जिनमें अंतरिक्ष विकिरण से होने वाला कैंसर, हृदय और रक्त वाहिकाओं के रोग, और मानसिक क्षमताओं में कमी शामिल हैं।"
   },
   "pt": {
-   "block": "Radiação, gravidade baixa e sistemas de suporte à vida totalmente fechados.",
+   "block": "A radiação, a baixa gravidade e a vida em ambientes fechados longe da Terra.",
    "known": "Pessoas vivem continuamente na Estação Espacial Internacional desde 2000, e os foguetes comerciais reduziram drasticamente o custo de chegar à órbita baixa da Terra.",
-   "leads": "Bases lunares, uso de materiais locais na Lua e em Marte.",
+   "leads": "Um retorno duradouro à Lua, com um posto avançado em órbita lunar.",
    "s": "Viver no espaço",
    "t": "Os humanos podem viver permanentemente fora da Terra?",
    "why": "Responder-lhe ajudaria a decidir se as pessoas podem viajar em segurança até Marte e viver longe da Terra durante longos períodos. Isso exige controlar riscos graves para a saúde, incluindo cancro, doenças cardiovasculares e perda de capacidades mentais causados pela radiação espacial."
   },
   "zh": {
-   "block": "辐射、低重力,以及完全封闭的生命保障系统。",
+   "block": "辐射、低重力,以及在远离地球的封闭环境中生活。",
    "known": "自2000年以来，国际空间站上一直有人居住，商业火箭大幅降低了进入近地轨道的成本。",
-   "leads": "月球基地,利用月球和火星上的当地材料。",
+   "leads": "长期重返月球，并在绕月轨道上建立前哨站。",
    "s": "太空生活",
    "t": "人类能在地球之外长期生活吗?",
    "why": "回答这个问题，将有助于判断人类能否安全前往火星并长期远离地球生活。这需要控制严重的健康风险，包括太空辐射引起的癌症、心血管疾病和认知能力下降。"

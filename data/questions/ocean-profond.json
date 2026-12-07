@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "T",
  "i18n": {
   "ar": {
@@ -67,14 +67,14 @@
  "n": 1,
  "src": [
   {
-   "t": "Ocean Census reveals more than 1,100 new species (Scientific American)",
+   "t": "Ocean census reveals more than 1,100 new species",
    "ty": "press",
    "u": "https://www.scientificamerican.com/article/ocean-census-reveals-more-than-1-100-new-species/"
   },
   {
-   "t": "Bell et al., study of how much of the deep seafloor has been visually observed (Science Advances, 2025): repository record",
-   "ty": "institution",
-   "u": "https://marineinfo.org/doc/publication/408357"
+   "t": "Framing Cutting-Edge Integrative Deep-Sea Biodiversity Monitoring via Environmental DNA and Optoacoustic Augmented Infrastructures",
+   "ty": "study",
+   "u": "https://www.frontiersin.org/journals/marine-science/articles/10.3389/fmars.2021.797140/full"
   },
   {
    "t": "How little we've seen: A visual coverage estimate of the deep seafloor",

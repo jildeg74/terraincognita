@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "P",
  "i18n": {
   "ar": {
@@ -67,7 +67,7 @@
  "src": [
   {
    "t": "Superconductivity at 250 K in lanthanum hydride under high pressures (Nature, 2019)",
-   "ty": "institution",
+   "ty": "study",
    "u": "https://www.osti.gov/biblio/1594454-superconductivity-lanthanum-hydride-under-high-pressures"
   },
   {

@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "E",
  "i18n": {
   "ar": {
@@ -65,7 +65,7 @@
  "n": 0,
  "src": [
   {
-   "t": "Libet and free will revisited (Discover)",
+   "t": "Libet and Free Will Revisited",
    "ty": "press",
    "u": "https://www.discovermagazine.com/mind/libet-and-free-will-revisited"
   },
@@ -73,6 +73,11 @@
    "t": "Free Will (Stanford Encyclopedia of Philosophy)",
    "ty": "reference",
    "u": "https://plato.stanford.edu/entries/freewill/"
+  },
+  {
+   "t": "What Is the Readiness Potential?",
+   "ty": "reference",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8192467"
   }
  ],
  "sub": [

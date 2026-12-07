@@ -1,11 +1,11 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "E",
  "i18n": {
   "ar": {
    "block": "سلامة الزرعات على المدى الطويل وكمية المعلومات التي يمكن قراءتها لا تزالان محدودتين.",
    "known": "أتاحت الزرعات لأشخاص مشلولين تحريك مؤشر وإنتاج الكلام من إشارات أدمغتهم.",
-   "leads": "أقطاب عالية الكثافة، وتصاميم أقل تدخلًا.",
+   "leads": "أقطاب عالية الكثافة، وتصاميم أقل تدخلًا. في عام 2026، أجازت إدارة الغذاء والدواء الأمريكية تجربة محورية (يُراد منها دعم طلب الموافقة) لغرسة دماغية لمرضى التصلب الجانبي الضموري.",
    "s": "واجهات الدماغ والحاسوب",
    "t": "هل يمكن لواجهات الدماغ والحاسوب أن تعيد القدرات المفقودة؟",
    "why": "تهدف الغرسات الدماغية إلى إعادة الحركة أو الإحساس أو الكلام للمصابين بالشلل أو بأمراض مثل التصلب الجانبي الضموري. وإذا عملت بشكل موثوق، فقد تتيح لهؤلاء الأشخاص التواصل من جديد واكتساب مزيد من الاستقلالية."
@@ -13,7 +13,7 @@
   "en": {
    "block": "Long-term implant safety and the amount of information that can be read remain limited.",
    "known": "Implants have let paralyzed people move a cursor and produce speech from their brain signals.",
-   "leads": "High-density electrodes, less invasive designs.",
+   "leads": "High-density electrodes, less invasive designs. In 2026, the US FDA cleared a pivotal trial (one meant to support approval) of a brain implant for people with ALS.",
    "s": "Brain–computer interfaces",
    "t": "Can brain–computer interfaces restore lost abilities?",
    "why": "Brain implants aim to restore movement, sensation or speech to people with paralysis or diseases such as ALS. If they work reliably, they could let these people communicate again and gain more independence."
@@ -21,7 +21,7 @@
   "es": {
    "block": "La seguridad de los implantes a largo plazo y la cantidad de información que se puede leer siguen siendo limitadas.",
    "known": "Los implantes han permitido a personas paralizadas mover un cursor y producir habla a partir de sus señales cerebrales.",
-   "leads": "Electrodos de alta densidad, diseños menos invasivos.",
+   "leads": "Electrodos de alta densidad, diseños menos invasivos. En 2026, la FDA de Estados Unidos autorizó un ensayo pivotal (destinado a respaldar una aprobación) de un implante cerebral para personas con ELA.",
    "s": "Interfaces cerebro-computadora",
    "t": "¿Pueden las interfaces cerebro-computadora devolver capacidades perdidas?",
    "why": "Los implantes cerebrales buscan devolver el movimiento, la sensibilidad o el habla a personas con parálisis o con enfermedades como la ELA. Si funcionan de forma fiable, podrían permitir a estas personas volver a comunicarse y ganar más independencia."
@@ -29,7 +29,7 @@
   "fr": {
    "block": "La sécurité à long terme des implants et la quantité d'information lisible restent limitées.",
    "known": "Des implants ont permis à des personnes paralysées de déplacer un curseur et de parler à partir de leurs signaux cérébraux.",
-   "leads": "Électrodes à haute densité, dispositifs moins invasifs.",
+   "leads": "Électrodes à haute densité, dispositifs moins invasifs. En 2026, la FDA américaine a autorisé un essai pivot (destiné à appuyer une autorisation de mise sur le marché) d'un implant cérébral pour des personnes atteintes de SLA.",
    "s": "Interfaces cerveau-machine",
    "t": "Les interfaces cerveau-machine peuvent-elles rendre des capacités perdues ?",
    "why": "Les implants cérébraux visent à rendre le mouvement, les sensations ou la parole aux personnes paralysées ou atteintes de maladies comme la SLA. S'ils fonctionnent de façon fiable, ils pourraient permettre à ces personnes de communiquer à nouveau et de gagner en autonomie."
@@ -37,7 +37,7 @@
   "hi": {
    "block": "इम्प्लांट की दीर्घकालिक सुरक्षा और पढ़ी जा सकने वाली जानकारी की मात्रा अब भी सीमित है।",
    "known": "इम्प्लांट ने लकवाग्रस्त लोगों को कर्सर हिलाने और अपने मस्तिष्क संकेतों से बोली उत्पन्न करने में सक्षम बनाया है।",
-   "leads": "उच्च-घनत्व इलेक्ट्रोड, कम आक्रामक डिज़ाइन।",
+   "leads": "उच्च-घनत्व इलेक्ट्रोड, कम आक्रामक डिज़ाइन। 2026 में अमेरिकी FDA ने ALS से पीड़ित लोगों के लिए एक मस्तिष्क इम्प्लांट के पिवटल परीक्षण (जिसका उद्देश्य मंज़ूरी के लिए आधार देना है) को अनुमति दी।",
    "s": "ब्रेन–कंप्यूटर इंटरफ़ेस",
    "t": "क्या ब्रेन–कंप्यूटर इंटरफ़ेस खोई हुई क्षमताएँ लौटा सकते हैं?",
    "why": "मस्तिष्क प्रत्यारोपण का लक्ष्य लकवे या एएलएस जैसी बीमारियों से पीड़ित लोगों की गति, संवेदना या बोलने की क्षमता लौटाना है। अगर ये भरोसेमंद ढंग से काम करें, तो ये इन लोगों को फिर से संवाद करने और अधिक आत्मनिर्भर बनने में सक्षम बना सकते हैं।"
@@ -45,7 +45,7 @@
   "pt": {
    "block": "A segurança dos implantes a longo prazo e a quantidade de informação que pode ser lida continuam limitadas.",
    "known": "Implantes permitiram que pessoas paralisadas movessem um cursor e produzissem fala a partir de seus sinais cerebrais.",
-   "leads": "Eletrodos de alta densidade, projetos menos invasivos.",
+   "leads": "Eletrodos de alta densidade, projetos menos invasivos. Em 2026, a FDA dos EUA autorizou um ensaio pivotal (destinado a apoiar uma aprovação) de um implante cerebral para pessoas com ELA.",
    "s": "Interfaces cérebro–computador",
    "t": "As interfaces cérebro–computador podem restaurar capacidades perdidas?",
    "why": "Os implantes cerebrais buscam devolver movimento, sensibilidade ou fala a pessoas com paralisia ou com doenças como a ELA. Se funcionarem de forma confiável, poderiam permitir que essas pessoas voltem a se comunicar e ganhem mais independência."
@@ -53,7 +53,7 @@
   "zh": {
    "block": "植入物的长期安全性以及可读取的信息量,仍然有限。",
    "known": "植入物已使瘫痪者能够移动光标,并根据脑信号发出语音。",
-   "leads": "高密度电极,侵入性更小的设计。",
+   "leads": "高密度电极,侵入性更小的设计。2026年,美国食品药品监督管理局批准了一项针对渐冻症(ALS)患者的脑植入物关键性试验(旨在支持产品获批)。",
    "s": "脑机接口",
    "t": "脑机接口能恢复失去的能力吗?",
    "why": "脑植入设备旨在为瘫痪者或渐冻症（ALS）等疾病患者恢复运动、感觉或语言能力。如果能可靠地工作，它们可能让这些人重新与人交流，并获得更多独立生活的能力。"
@@ -68,12 +68,17 @@
   {
    "t": "An accurate and rapidly calibrating speech neuroprosthesis (NEJM, 2024)",
    "ty": "study",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/39141853/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11328962/"
   },
   {
    "t": "The state of clinical trials of implantable brain–computer interfaces",
    "ty": "reference",
    "u": "https://par.nsf.gov/servlets/purl/10617413"
+  },
+  {
+   "t": "FDA clears pivotal trial of Neuralink’s brain-computer interface for ALS",
+   "ty": "press",
+   "u": "https://alsnewstoday.com/news/fda-clears-pivotal-trial-brain-computer-interface-als/"
   }
  ],
  "sub": [

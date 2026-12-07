@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "V",
  "i18n": {
   "ar": {
@@ -66,14 +66,14 @@
  "n": 1,
  "src": [
   {
-   "t": "Bekker et al., Twice-yearly lenacapavir or daily F/TAF for HIV prevention in cisgender women (NEJM, 2024)",
+   "t": "Twice-yearly Lenacapavir or daily F/TAF for HIV prevention in cisgender women",
    "ty": "study",
-   "u": "https://doi.org/10.1056/NEJMoa2407001"
+   "u": "https://repository.up.ac.za/items/ea42cc12-766e-4bd2-ad7b-0982b8298db1"
   },
   {
-   "t": "HIV prevention drug lenacapavir gets FDA approval (NPR, 2025)",
+   "t": "HIV prevention drug hailed as a 'breakthrough' gets FDA approval",
    "ty": "press",
-   "u": "https://www.npr.org/sections/goats-and-soda/2025/06/18/g-s1-73130/hiv-prevention-drug-lenacapavir-fda-breakthrough"
+   "u": "https://www.nhpr.org/2025-06-18/hiv-prevention-drug-hailed-as-a-breakthrough-gets-fda-approval"
   }
  ],
  "sub": [

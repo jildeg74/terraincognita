@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-07",
  "d": "E",
  "i18n": {
   "ar": {
@@ -69,7 +69,17 @@
   {
    "t": "Konkoly et al., Real-time dialogue between experimenters and dreamers during REM sleep (Current Biology, 2021)",
    "ty": "study",
-   "u": "https://hal.sorbonne-universite.fr/hal-03154112"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8162929/"
+  },
+  {
+   "t": "Dreaming conundrum",
+   "ty": "reference",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11911046/"
+  },
+  {
+   "t": "Sleep Disturbances and Suicidality in Posttraumatic Stress Disorder: An Overview of the Literature",
+   "ty": "reference",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076084/"
   }
  ],
  "sub": [
@@ -90,6 +100,15 @@
    "hi": "क्या सोते हुए व्यक्ति के साथ दोतरफ़ा संवाद केवल स्पष्ट (ल्यूसिड) सपनों के दौरान संभव है, या साधारण सपनों में भी?",
    "pt": "A comunicação nos dois sentidos com uma pessoa adormecida só é possível durante os sonhos lúcidos, ou também nos sonhos comuns?",
    "zh": "与睡梦中的人进行双向交流，是只在清醒梦中才可能，还是在普通梦中也可以？"
+  },
+  {
+   "ar": "هل يؤدي الحلم دورًا سببيًا في تثبيت الذكريات؟",
+   "en": "Does dreaming play a causal role in consolidating memories?",
+   "es": "¿Desempeña el acto de soñar un papel causal en la consolidación de los recuerdos?",
+   "fr": "Le rêve joue-t-il un rôle causal dans la consolidation des souvenirs ?",
+   "hi": "क्या सपने देखना यादों को पक्का करने में कारण की भूमिका निभाता है?",
+   "pt": "Sonhar desempenha um papel causal na consolidação das memórias?",
+   "zh": "做梦在巩固记忆的过程中是否起因果作用？"
   }
  ]
 }

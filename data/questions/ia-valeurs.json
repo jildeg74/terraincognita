@@ -1,5 +1,47 @@
 {
- "checked": "2026-11-18",
+ "dsrc": [
+  {
+   "t": "Claude's new constitution",
+   "u": "https://anthropic.com/news/claude-new-constitution",
+   "ty": "company"
+  },
+  {
+   "t": "A Roadmap to Impactful Pluralistic Alignment Research",
+   "u": "https://arxiv.org/html/2607.22305",
+   "ty": "preprint"
+  },
+  {
+   "t": "Position: A Roadmap to Pluralistic Alignment",
+   "u": "https://proceedings.mlr.press/v235/sorensen24a.html",
+   "ty": "study"
+  },
+  {
+   "t": "Social Choice Should Guide AI Alignment in Dealing with Diverse Human Feedback",
+   "u": "https://arxiv.org/pdf/2404.10271",
+   "ty": "preprint"
+  },
+  {
+   "t": "AI Alignment and Social Choice: Fundamental Limitations and Policy Implications",
+   "u": "https://arxiv.org/pdf/2310.16048",
+   "ty": "preprint"
+  },
+  {
+   "t": "Collective alignment: public input on our Model Spec",
+   "u": "https://openai.com/index/collective-alignment-aug-2025-updates",
+   "ty": "company"
+  },
+  {
+   "t": "The PRISM Alignment Dataset: What Participatory, Representative and Individualised Human Feedback Reveals About the Subjective and Multicultural Alignment of Large Language Models",
+   "u": "https://proceedings.neurips.cc/paper_files/paper/2024/hash/be2e1b68b44f2419e19f6c35a1b8cf35-Abstract.html",
+   "ty": "study"
+  },
+  {
+   "t": "AI can help humans find common ground in democratic deliberation",
+   "u": "https://deepmind.google/research/publications/ai-can-help-humans-find-common-ground-in-democratic-deliberation/",
+   "ty": "study"
+  }
+ ],
+ "checked": "2026-12-14",
  "d": "I",
  "i18n": {
   "ar": {
@@ -8,7 +50,13 @@
    "leads": "عمليات استطلاع آراء الجمهور، ودساتير منشورة لنماذج الذكاء الاصطناعي.",
    "s": "قيم الذكاء الاصطناعي",
    "t": "قيم من ينبغي أن يتبعها الذكاء الاصطناعي؟",
-   "why": "اليوم، يختار مطوّرو الذكاء الاصطناعي إلى حد كبير القيم التي يتبعها، وقد تتباين آراء الناس. وإيجاد طرق مشروعة لدمج آراء أعداد كبيرة من الناس في خيارات جماعية بشأن سلوك النموذج سيساعد على تحديد قيم مَن ستتبعها أنظمة الذكاء الاصطناعي في النهاية."
+   "why": "اليوم، يختار مطوّرو الذكاء الاصطناعي إلى حد كبير القيم التي يتبعها، وقد تتباين آراء الناس. وإيجاد طرق مشروعة لدمج آراء أعداد كبيرة من الناس في خيارات جماعية بشأن سلوك النموذج سيساعد على تحديد قيم مَن ستتبعها أنظمة الذكاء الاصطناعي في النهاية.",
+   "detail": {
+    "state": "صار مطوّرو الذكاء الاصطناعي يدوّنون القيم التي يريدونها لنماذجهم، وفي يناير 2026 نشرت Anthropic «دستورًا» جديدًا تقول إنه يشكّل مباشرةً سلوك نماذج Claude التابعة لها [1][6]. وتذكر مسودة علمية غير محكّمة من 2026 اعتراضًا مفاده أن تقرير متى وكيف تعكس النماذج آراء متنوعة يعود إلى المطوّرين لا إلى الباحثين [2]. ويشكك الباحثون أيضًا في المناهج، إذ ترى ورقة موقف من 2024 أن تقنيات المواءمة الحالية قد تكون محدودة جوهريًا في خدمة القيم المتنوعة [3].",
+    "ideas": "تقترح الورقة نفسها ثلاثة أشكال للتعددية: تقديم طيف من الإجابات المعقولة، أو توجيه النموذج نحو منظور مختار، أو مطابقة توزّع الآراء لدى جماعة سكانية [3]. ويستعير منهج آخر من نظرية الاختيار الاجتماعي، أي دراسة القرارات الجماعية، لتحديد مَن يقدّم التقييمات وكيف تُجمع أحكامهم المتباينة [4]. وترى مسودة علمية تستند إلى هذه النظرية أنه لا يوجد بروتوكول تصويت وحيد قادر على مواءمة أنظمة الذكاء الاصطناعي مواءمة شاملة باستخدام التعلّم المعزَّز من التقييم البشري عبر عمليات ديمقراطية [5]. واستطلعت OpenAI آراء أكثر من 1000 شخص في 19 بلدًا فوجدت أنهم اتفقوا في نحو 80% من الحالات مع نموذج يطبّق قواعدها المكتوبة لترتيب الإجابات [6].",
+    "settle": "يتطلب التقدم اختبارات موثوقة، لكن مسودة علمية من 2026 ترى أن تقييمات التعددية وأساليبها الحالية غير جاهزة للنشر العملي [2]. ويتطلب أيضًا حسم مَن يُستشار، وقد استُخدمت مجموعة بيانات بُنيت مع 1500 مشارك من 75 بلدًا لبيان أن هذا الاختيار يحتاج إلى تفكير متأنٍّ [7]. ولجمع الأحكام حدود أيضًا، إذ تبيّن مبرهنة أرو أن بعض الشروط المعقولة على قاعدة الترتيب لا يمكن استيفاؤها كلها إلا إذا قرر شخص واحد [4].",
+    "recent": "اختبرت دراسة نُشرت في مجلة Science عام 2024 وسيطًا بالذكاء الاصطناعي مع 5734 مشاركًا، ففضّلوا البيانات الجماعية التي صاغها على التي كتبها وسطاء بشر [8]. وقالت OpenAI إنها ستحدّث قواعدها المكتوبة ببعض أفكار استطلاعها، ووصفت العمل بأنه تجربة أولية بعيّنة صغيرة قياسًا إلى سكان العالم [6]. ولم تجد المسودة العلمية لعام 2026 دليلًا علنيًا على أن المواءمة التعددية وصلت إلى النماذج المتقدمة المنشورة [2]."
+   }
   },
   "en": {
    "block": "People and cultures disagree, and there is no accepted way to combine their views.",
@@ -16,7 +64,13 @@
    "leads": "Public input processes, published constitutions for AI models.",
    "s": "AI values",
    "t": "Whose values should AI follow?",
-   "why": "Today the developers of an AI largely choose the values it follows, and people's views can diverge. Finding legitimate ways to combine many people's input into collective choices about a model's behaviour would help decide whose values AI systems end up following."
+   "why": "Today the developers of an AI largely choose the values it follows, and people's views can diverge. Finding legitimate ways to combine many people's input into collective choices about a model's behaviour would help decide whose values AI systems end up following.",
+   "detail": {
+    "state": "AI developers now write down values for their models, and in January 2026 Anthropic published a new constitution that it says directly shapes how its Claude models behave [1][6]. A 2026 preprint mentions the objection that deciding when and how models should reflect diverse views is a choice for developers rather than researchers [2]. Researchers also question the methods, and a 2024 position paper argues that current alignment techniques may be fundamentally limited for serving diverse values [3].",
+    "ideas": "The same paper proposes three forms of pluralism: offering a range of reasonable answers, steering toward a chosen perspective, or matching how views are spread in a population [3]. Another approach borrows from social choice theory, the study of collective decisions, to settle which people give feedback and how to combine their disagreeing judgments [4]. A preprint using that theory argues that no unique voting protocol can universally align AI systems using reinforcement learning from human feedback through democratic processes [5]. OpenAI surveyed more than 1,000 people in 19 countries and found that they agreed about 80% of the time with a model applying its written rules to rank answers [6].",
+    "settle": "Progress would need reliable tests, but a 2026 preprint finds existing pluralism evaluations and methods not ready for deployment [2]. It would also need to settle who is asked, and a dataset built with 1,500 participants from 75 countries was used to show that this choice needs careful thought [7]. Combining judgments has limits too, since Arrow's theorem shows that certain reasonable demands on a ranking rule can only all be met if one person decides [4].",
+    "recent": "A study published in Science in 2024 tested an AI mediator with 5,734 participants, who preferred its group statements to those written by human mediators [8]. OpenAI said it would update its written rules with some ideas from its survey, while calling the work an early experiment with a small sample compared with the world population [6]. The 2026 preprint found no public evidence that pluralistic alignment has reached deployed frontier models [2]."
+   }
   },
   "es": {
    "block": "Las personas y las culturas discrepan, y no hay una forma aceptada de combinar sus puntos de vista.",
@@ -24,7 +78,13 @@
    "leads": "Procesos de consulta pública, constituciones publicadas para modelos de IA.",
    "s": "Valores de la IA",
    "t": "¿Qué valores debería seguir la IA?",
-   "why": "Hoy son en gran medida los desarrolladores de una IA quienes eligen los valores que sigue, y las opiniones de la gente pueden divergir. Encontrar formas legítimas de combinar las aportaciones de muchas personas en decisiones colectivas sobre el comportamiento de un modelo ayudaría a decidir de quién son los valores que acaban siguiendo los sistemas de IA."
+   "why": "Hoy son en gran medida los desarrolladores de una IA quienes eligen los valores que sigue, y las opiniones de la gente pueden divergir. Encontrar formas legítimas de combinar las aportaciones de muchas personas en decisiones colectivas sobre el comportamiento de un modelo ayudaría a decidir de quién son los valores que acaban siguiendo los sistemas de IA.",
+   "detail": {
+    "state": "Los desarrolladores de IA ponen ahora por escrito los valores de sus modelos, y en enero de 2026 Anthropic publicó una nueva constitución que, según la empresa, moldea directamente el comportamiento de sus modelos Claude [1][6]. Un preprint de 2026 menciona la objeción de que decidir cuándo y cómo los modelos deben reflejar puntos de vista diversos corresponde a los desarrolladores y no a los investigadores [2]. Los investigadores también cuestionan los métodos, y un artículo de posición de 2024 sostiene que las técnicas de alineación actuales podrían estar fundamentalmente limitadas para servir a valores diversos [3].",
+    "ideas": "El mismo artículo propone tres formas de pluralismo: ofrecer un abanico de respuestas razonables, orientar el modelo hacia una perspectiva elegida o reproducir cómo se reparten las opiniones en una población [3]. Otro enfoque recurre a la teoría de la elección social, el estudio de las decisiones colectivas, para determinar qué personas opinan y cómo combinar sus juicios discrepantes [4]. Un preprint basado en esa teoría sostiene que ningún protocolo de voto único puede alinear universalmente los sistemas de IA usando aprendizaje por refuerzo a partir de la opinión humana mediante procesos democráticos [5]. OpenAI encuestó a más de 1000 personas de 19 países y halló que coincidían alrededor del 80 % de las veces con un modelo que aplicaba sus reglas escritas para ordenar respuestas [6].",
+    "settle": "Avanzar exigiría pruebas fiables, pero un preprint de 2026 considera que las evaluaciones y los métodos de pluralismo existentes no están listos para su despliegue [2]. También habría que resolver a quién se pregunta, y un conjunto de datos creado con 1500 participantes de 75 países sirvió para mostrar que esa elección requiere una reflexión cuidadosa [7]. Combinar juicios también tiene límites, pues el teorema de Arrow muestra que ciertas exigencias razonables para una regla de ordenación solo pueden cumplirse todas si decide una sola persona [4].",
+    "recent": "Un estudio publicado en Science en 2024 puso a prueba un mediador de IA con 5734 participantes, que prefirieron sus declaraciones de grupo a las escritas por mediadores humanos [8]. OpenAI dijo que actualizaría sus reglas escritas con algunas ideas de su encuesta, aunque calificó el trabajo de experimento inicial con una muestra pequeña frente a la población mundial [6]. El preprint de 2026 no halló pruebas públicas de que la alineación pluralista haya llegado a los modelos punteros desplegados [2]."
+   }
   },
   "fr": {
    "block": "Les personnes et les cultures divergent, et aucune méthode reconnue ne combine leurs points de vue.",
@@ -32,7 +92,13 @@
    "leads": "Processus de consultation publique, constitutions publiées pour les modèles.",
    "s": "Valeurs de l'IA",
    "t": "Les valeurs de qui l'IA doit-elle suivre ?",
-   "why": "Aujourd'hui, ce sont surtout les développeurs d'une IA qui choisissent les valeurs qu'elle suit, et les avis des gens peuvent diverger. Trouver des moyens légitimes de combiner l'avis de nombreuses personnes en choix collectifs sur le comportement d'un modèle aiderait à décider à qui appartiennent les valeurs que les systèmes d'IA finissent par suivre."
+   "why": "Aujourd'hui, ce sont surtout les développeurs d'une IA qui choisissent les valeurs qu'elle suit, et les avis des gens peuvent diverger. Trouver des moyens légitimes de combiner l'avis de nombreuses personnes en choix collectifs sur le comportement d'un modèle aiderait à décider à qui appartiennent les valeurs que les systèmes d'IA finissent par suivre.",
+   "detail": {
+    "state": "Les développeurs d'IA mettent désormais par écrit les valeurs de leurs modèles, et en janvier 2026 Anthropic a publié une nouvelle constitution qui, selon l'entreprise, façonne directement le comportement de ses modèles Claude [1][6]. Une prépublication de 2026 mentionne l'objection selon laquelle décider quand et comment les modèles doivent refléter des points de vue divers revient aux développeurs et non aux chercheurs [2]. Les chercheurs s'interrogent aussi sur les méthodes, et un article de position de 2024 soutient que les techniques d'alignement actuelles pourraient être fondamentalement limitées pour servir des valeurs diverses [3].",
+    "ideas": "Le même article propose trois formes de pluralisme : offrir un éventail de réponses raisonnables, orienter le modèle vers un point de vue choisi, ou reproduire la répartition des opinions dans une population [3]. Une autre approche s'inspire de la théorie du choix social, l'étude des décisions collectives, pour déterminer quelles personnes donnent leur avis et comment combiner leurs jugements divergents [4]. Une prépublication fondée sur cette théorie soutient qu'aucun protocole de vote unique ne peut aligner universellement les systèmes d'IA au moyen de l'apprentissage par renforcement à partir de retours humains par des procédés démocratiques [5]. OpenAI a sondé plus de 1 000 personnes dans 19 pays et constaté qu'elles étaient d'accord environ 80 % du temps avec un modèle appliquant ses règles écrites pour classer des réponses [6].",
+    "settle": "Progresser demanderait des tests fiables, or une prépublication de 2026 juge que les évaluations et méthodes de pluralisme existantes ne sont pas prêtes à être déployées [2]. Il faudrait aussi trancher qui l'on consulte, et un jeu de données construit avec 1 500 participants de 75 pays a servi à montrer que ce choix mérite une réflexion attentive [7]. La combinaison des jugements a aussi ses limites, car le théorème d'Arrow montre que certaines exigences raisonnables envers une règle de classement ne peuvent être toutes satisfaites que si une seule personne décide [4].",
+    "recent": "Une étude publiée dans Science en 2024 a testé un médiateur artificiel auprès de 5 734 participants, qui ont préféré ses énoncés de groupe à ceux rédigés par des médiateurs humains [8]. OpenAI a annoncé mettre à jour ses règles écrites avec certaines idées issues de son enquête, tout en qualifiant ce travail d'expérience préliminaire sur un échantillon petit au regard de la population mondiale [6]. La prépublication de 2026 n'a trouvé aucune preuve publique que l'alignement pluraliste ait atteint les modèles de pointe déployés [2]."
+   }
   },
   "hi": {
    "block": "लोगों और संस्कृतियों में मतभेद है, और उनके विचारों को मिलाने का कोई स्वीकृत तरीका नहीं है।",
@@ -40,7 +106,13 @@
    "leads": "जन-सहभागिता की प्रक्रियाएँ, AI मॉडलों के लिए प्रकाशित संविधान।",
    "s": "AI के मूल्य",
    "t": "AI को किसके मूल्यों का पालन करना चाहिए?",
-   "why": "आज किसी AI के मूल्य मुख्य रूप से उसके डेवलपर तय करते हैं, और लोगों के विचार अलग-अलग हो सकते हैं। बहुत से लोगों की राय को किसी मॉडल के व्यवहार के बारे में सामूहिक निर्णयों में जोड़ने के वैध तरीके खोजना यह तय करने में मदद करेगा कि AI प्रणालियाँ आखिरकार किसके मूल्यों का पालन करेंगी।"
+   "why": "आज किसी AI के मूल्य मुख्य रूप से उसके डेवलपर तय करते हैं, और लोगों के विचार अलग-अलग हो सकते हैं। बहुत से लोगों की राय को किसी मॉडल के व्यवहार के बारे में सामूहिक निर्णयों में जोड़ने के वैध तरीके खोजना यह तय करने में मदद करेगा कि AI प्रणालियाँ आखिरकार किसके मूल्यों का पालन करेंगी।",
+   "detail": {
+    "state": "AI डेवलपर अब अपने मॉडलों के मूल्य लिखित रूप में तय करते हैं, और जनवरी 2026 में Anthropic ने एक नया 'संविधान' प्रकाशित किया जो, कंपनी के अनुसार, उसके Claude मॉडलों के व्यवहार को सीधे आकार देता है [1][6]। 2026 का एक प्रीप्रिंट इस आपत्ति का ज़िक्र करता है कि मॉडल कब और कैसे विविध दृष्टिकोण दर्शाएँ, यह तय करना शोधकर्ताओं का नहीं बल्कि डेवलपरों का काम है [2]। शोधकर्ता तरीक़ों पर भी सवाल उठाते हैं, और 2024 के एक पोज़िशन पेपर का तर्क है कि विविध मूल्यों की सेवा के लिए मौजूदा संरेखण तकनीकें बुनियादी रूप से सीमित हो सकती हैं [3]।",
+    "ideas": "वही पेपर बहुलवाद के तीन रूप सुझाता है: उचित उत्तरों का एक दायरा देना, मॉडल को किसी चुने हुए दृष्टिकोण की ओर मोड़ना, या किसी आबादी में विचारों के बँटवारे से मेल खाना [3]। एक और तरीक़ा सामूहिक निर्णयों के अध्ययन, यानी सामाजिक चयन सिद्धांत, से मदद लेता है ताकि तय हो कि प्रतिक्रिया कौन दे और उनके असहमत निर्णयों को कैसे जोड़ा जाए [4]। इसी सिद्धांत पर आधारित एक प्रीप्रिंट का तर्क है कि कोई एक अकेली मतदान-विधि लोकतांत्रिक प्रक्रियाओं के ज़रिए मानव प्रतिक्रिया से होने वाले सुदृढीकरण अधिगम (reinforcement learning) द्वारा AI प्रणालियों को सार्वभौमिक रूप से संरेखित नहीं कर सकती [5]। OpenAI ने 19 देशों के 1,000 से अधिक लोगों का सर्वेक्षण किया और पाया कि वे अपने लिखित नियम लागू करके उत्तरों को क्रम देने वाले उसके मॉडल से लगभग 80% बार सहमत थे [6]।",
+    "settle": "प्रगति के लिए भरोसेमंद परीक्षण चाहिए, पर 2026 के एक प्रीप्रिंट के अनुसार बहुलवाद के मौजूदा मूल्यांकन और तरीक़े अभी तैनाती के लिए तैयार नहीं हैं [2]। यह भी तय करना होगा कि किससे पूछा जाए, और 75 देशों के 1,500 प्रतिभागियों से बने एक डेटासेट से दिखाया गया कि यह चुनाव सोच-समझकर करना ज़रूरी है [7]। निर्णयों को जोड़ने की भी सीमाएँ हैं, क्योंकि ऐरो का प्रमेय दिखाता है कि क्रम तय करने वाले नियम से जुड़ी कुछ उचित माँगें एक साथ तभी पूरी हो सकती हैं जब एक ही व्यक्ति निर्णय करे [4]।",
+    "recent": "2024 में Science में छपे एक अध्ययन ने 5,734 प्रतिभागियों के साथ एक AI मध्यस्थ को परखा, और उन्होंने मानव मध्यस्थों के लिखे बयानों से उसके समूह-बयान अधिक पसंद किए [8]। OpenAI ने कहा कि वह अपने सर्वेक्षण के कुछ विचारों से अपने लिखित नियम बदलेगी, साथ ही इसे एक शुरुआती प्रयोग बताया जिसका नमूना विश्व आबादी की तुलना में छोटा था [6]। 2026 के प्रीप्रिंट को कोई सार्वजनिक साक्ष्य नहीं मिला कि बहुलवादी संरेखण तैनात अग्रणी मॉडलों तक पहुँचा है [2]।"
+   }
   },
   "pt": {
    "block": "As pessoas e as culturas divergem, e não há uma forma aceita de combinar seus pontos de vista.",
@@ -48,7 +120,13 @@
    "leads": "Processos de consulta pública, constituições publicadas para modelos de IA.",
    "s": "Valores da IA",
    "t": "Os valores de quem a IA deve seguir?",
-   "why": "Hoje são, em grande parte, os desenvolvedores de uma IA que escolhem os valores que ela segue, e as opiniões das pessoas podem divergir. Encontrar formas legítimas de combinar a contribuição de muitas pessoas em escolhas coletivas sobre o comportamento de um modelo ajudaria a decidir de quem são os valores que os sistemas de IA acabam seguindo."
+   "why": "Hoje são, em grande parte, os desenvolvedores de uma IA que escolhem os valores que ela segue, e as opiniões das pessoas podem divergir. Encontrar formas legítimas de combinar a contribuição de muitas pessoas em escolhas coletivas sobre o comportamento de um modelo ajudaria a decidir de quem são os valores que os sistemas de IA acabam seguindo.",
+   "detail": {
+    "state": "Os desenvolvedores de IA agora põem por escrito os valores de seus modelos, e em janeiro de 2026 a Anthropic publicou uma nova constituição que, segundo a empresa, molda diretamente o comportamento de seus modelos Claude [1][6]. Um preprint de 2026 menciona a objeção de que decidir quando e como os modelos devem refletir visões diversas cabe aos desenvolvedores, não aos pesquisadores [2]. Os pesquisadores também questionam os métodos, e um artigo de posição de 2024 argumenta que as técnicas de alinhamento atuais podem ser fundamentalmente limitadas para atender a valores diversos [3].",
+    "ideas": "O mesmo artigo propõe três formas de pluralismo: oferecer um leque de respostas razoáveis, direcionar o modelo para uma perspectiva escolhida ou reproduzir como as opiniões se distribuem em uma população [3]. Outra abordagem recorre à teoria da escolha social, o estudo das decisões coletivas, para definir quais pessoas opinam e como combinar seus julgamentos divergentes [4]. Um preprint baseado nessa teoria argumenta que nenhum protocolo de votação único pode alinhar universalmente sistemas de IA usando aprendizado por reforço com retorno humano por processos democráticos [5]. A OpenAI consultou mais de 1.000 pessoas em 19 países e constatou que elas concordaram cerca de 80% das vezes com um modelo que aplicava suas regras escritas para ordenar respostas [6].",
+    "settle": "Avançar exigiria testes confiáveis, mas um preprint de 2026 considera que as avaliações e os métodos de pluralismo existentes não estão prontos para implantação [2]. Também seria preciso resolver quem é consultado, e um conjunto de dados construído com 1.500 participantes de 75 países foi usado para mostrar que essa escolha exige reflexão cuidadosa [7]. Combinar julgamentos também tem limites, pois o teorema de Arrow mostra que certas exigências razoáveis para uma regra de ordenação só podem ser todas atendidas se uma única pessoa decidir [4].",
+    "recent": "Um estudo publicado na Science em 2024 testou um mediador de IA com 5.734 participantes, que preferiram suas declarações de grupo às escritas por mediadores humanos [8]. A OpenAI disse que atualizaria suas regras escritas com algumas ideias da consulta, ao mesmo tempo que chamou o trabalho de experimento inicial com uma amostra pequena diante da população mundial [6]. O preprint de 2026 não encontrou evidência pública de que o alinhamento pluralista tenha chegado aos modelos de ponta em uso [2]."
+   }
   },
   "zh": {
    "block": "人与文化之间存在分歧,也没有公认的方法来综合各方的观点。",
@@ -56,7 +134,13 @@
    "leads": "公众参与机制,为AI模型公布的行为准则(宪法)。",
    "s": "AI价值观",
    "t": "人工智能应该遵循谁的价值观?",
-   "why": "如今，人工智能遵循什么价值观在很大程度上由其开发者决定，而人们的看法可能存在分歧。找到正当的方法，把许多人的意见汇集成关于模型行为的集体选择，将有助于决定人工智能系统最终遵循谁的价值观。"
+   "why": "如今，人工智能遵循什么价值观在很大程度上由其开发者决定，而人们的看法可能存在分歧。找到正当的方法，把许多人的意见汇集成关于模型行为的集体选择，将有助于决定人工智能系统最终遵循谁的价值观。",
+   "detail": {
+    "state": "人工智能开发者现在把模型应遵循的价值观写成文字，2026年1月 Anthropic 发布了一部新的“宪章”，称它直接塑造其 Claude 模型的行为 [1][6]。一篇2026年的预印本提到一种反对意见：模型何时、如何反映多元观点，应由开发者而非研究者决定 [2]。研究者对现有方法也有疑问，2024年的一篇立场论文认为，当前的对齐技术在服务多元价值观方面可能存在根本性局限 [3]。",
+    "ideas": "同一篇论文提出三种多元形式：给出一系列合理的回答、引导模型采取选定的立场，或让回答分布与某一人群的观点分布相符 [3]。另一种思路借鉴研究集体决策的社会选择理论，来决定由哪些人提供反馈、如何综合彼此分歧的判断 [4]。一篇运用该理论的预印本认为，不存在唯一的投票规则，能通过民主程序、利用基于人类反馈的强化学习让人工智能系统普遍对齐 [5]。OpenAI 调查了19个国家的1000多人，发现他们的看法与一个依照其书面规范给回答排序的模型约有80%的时间一致 [6]。",
+    "settle": "要取得进展需要可靠的测试，但一篇2026年的预印本认为，现有的多元性评测和方法尚不适合投入部署 [2]。还需要解决征求谁的意见，一个由来自75个国家的1500名参与者构建的数据集被用来说明这一选择需要慎重考虑 [7]。综合判断本身也有限度，因为阿罗定理表明，对排序规则的某些合理要求只有在由一个人做决定时才能全部满足 [4]。",
+    "recent": "2024年发表于《科学》的一项研究让5734名参与者检验一个人工智能调解者，他们更喜欢它写出的群体声明，而不是人类调解者写的 [8]。OpenAI 表示将根据调查中的部分想法更新其书面规范，同时称这项工作只是早期试验，样本相对于世界人口很小 [6]。那篇2026年的预印本没有发现公开证据表明多元对齐已进入已部署的前沿模型 [2]。"
+   }
   }
  },
  "links": [

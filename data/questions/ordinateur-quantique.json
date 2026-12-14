@@ -1,62 +1,104 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "P",
  "i18n": {
   "ar": {
-   "block": "من المرجّح أن يلزم مئات الآلاف إلى ملايين الكيوبتات الفيزيائية الموثوقة.",
+   "block": "يجب أن تصبح الآلات أكبر بكثير مع إبقاء الأخطاء منخفضة جداً. ويقدّر عمل أولي (preprint) من عام 2026 أن كسر تشفير واسع الاستخدام قد لا يتطلب سوى 10,000 كيوبت ذري، لكن العمليات بالجودة المطلوبة لم تتحقق حتى الآن إلا على بضع مئات.",
    "known": "أُثبتت في المختبر كيوبتات منطقية محمية بتصحيح الأخطاء.",
    "leads": "الشفرات السطحية، والذرات المحايدة، والأيونات المحبوسة، والكيوبتات الطوبولوجية.",
    "s": "الحاسوب الكمومي",
    "t": "هل يمكننا بناء حاسوب كمومي مفيد ومقاوم للأعطال؟",
-   "why": "بحسب من يبنونها، يمكن للحواسيب الكمومية القادرة على تصحيح أخطائها أن تساعد في اكتشاف أدوية جديدة، وتصميم بطاريات أكثر كفاءة للسيارات الكهربائية، وتسريع التقدم في الاندماج النووي ومصادر الطاقة الجديدة الأخرى."
+   "why": "بحسب من يبنونها، يمكن للحواسيب الكمومية القادرة على تصحيح أخطائها أن تساعد في اكتشاف أدوية جديدة، وتصميم بطاريات أكثر كفاءة للسيارات الكهربائية، وتسريع التقدم في الاندماج النووي ومصادر الطاقة الجديدة الأخرى.",
+   "detail": {
+    "state": "يجمع تصحيح الأخطاء كيوبتات فيزيائية كثيرة في كيوبت منطقي ينخفض معدل خطئه كلما أضيف المزيد منها، لكن بشرط أن تكون الأخطاء الفيزيائية دون عتبة حرجة [1]. ففي تجربة عام 2024 دون تلك العتبة، عاش كيوبت منطقي مدة تعادل 2.4 مرة مدة أفضل كيوبت فيزيائي في الرقاقة، مع أن دفقات نادرة من الأخطاء المترابطة، نحو مرة في الساعة، ظلت تحد من الأداء في اختبار منفصل برموز التكرار [1]. واستخدم عمل أولي (preprint) من عام 2025 ما يصل إلى 448 ذرة متعادلة لدراسة لبنات آلة متحمّلة للأعطال، منها تصحيح الأخطاء دون العتبة والنقل الآني المنطقي [2].",
+    "ideas": "فقد قدّر كريغ غيدني (Craig Gidney) أن شبكة مربعة من الكيوبتات المشوشة، يرتبط كل منها بجيرانه، يمكنها كسر تشفير RSA-2048 في أقل من أسبوع بأقل من مليون كيوبت [4]. ويرى عمل أولي (preprint) من عام 2026 أن رموزاً أخرى، تُسمى رموز LDPC الكمومية، قد تخفض هذا العدد إلى ما دون 100,000 [5]. ونبّه سكوت آرونسون (Scott Aaronson) إلى أن هذه الرموز أصعب هندسياً من الرمز السطحي [10]. ويقترح باحثون من Oratomic وCaltech ذرات متعادلة قابلة لإعادة الترتيب، بنحو 102,000 كيوبت و97 يوماً لكسر RSA-2048، أو بكيوبتات أقل كثيراً وزمن تشغيل أطول بكثير [6]. وتعمل Microsoft على الكيوبتات الطوبولوجية، لكن الفيزيائي هنري ليغ (Henry Legg) يرى أنها لم تثبت وجودها، بينما تتمسك الشركة بنتائجها [9].",
+    "settle": "تختبر وكالة DARPA الأمريكية ما إذا كان أي نهج قادراً على بلوغ تشغيل على نطاق نافع بحلول 2033، أي أن تفوق قيمته الحسابية كلفته [8]. وتضم مرحلتها النهائية شركات تعمل على الذرات المتعادلة وكيوبتات السبين في السيليكون والمعالجات فائقة التوصيل والأيونات المحتجزة، إضافة إلى Microsoft وPsiQuantum [8]. ويشير باحثو الذرات المتعادلة إلى أن عمليات التشابك عالية الجودة لم تتحقق حتى الآن إلا في مناطق من بضع مئات من الكيوبتات [6]. ويذكر آرونسون أن أهم الاستخدامات المعروفة محاكاة الفيزياء والكيمياء الكموميتين وكسر قسم كبير من التشفير الحالي، على أن تأتي لاحقاً مكاسب متواضعة في التحسين والتعلم الآلي [7].",
+    "recent": "في 7 أكتوبر 2026 أعلنت DARPA أن أربعة فرق أخرى دخلت تلك المرحلة النهائية [8]. وفي 19 أكتوبر 2026 أعلنت شركة Quantinuum تحقيق دقة منطقية بنسبة 99.9995% على حاسوبها Helios [3]."
+   }
   },
   "en": {
-   "block": "It will likely take hundreds of thousands to millions of reliable physical qubits.",
+   "block": "The machines must become far larger while keeping errors very low. A 2026 preprint estimates that breaking widely used encryption could take as few as 10,000 atomic qubits, but operations of the needed quality have so far been achieved on only a few hundred.",
    "known": "Logical qubits protected by error correction have been demonstrated in the lab.",
    "leads": "Surface codes, neutral atoms, trapped ions, topological qubits.",
    "s": "Quantum computer",
    "t": "Can we build a useful, fault-tolerant quantum computer?",
-   "why": "According to those building them, quantum computers that correct their own errors could help discover new medicines, design more efficient batteries for electric cars and speed up progress in fusion and other new energy sources."
+   "why": "According to those building them, quantum computers that correct their own errors could help discover new medicines, design more efficient batteries for electric cars and speed up progress in fusion and other new energy sources.",
+   "detail": {
+    "state": "Error correction combines many physical qubits into a logical qubit whose error rate falls as more are added, but only if the physical errors are below a critical threshold [1]. In a 2024 experiment below that threshold, a logical qubit lived 2.4 times longer than the best physical qubit on the chip, though rare bursts of correlated errors, about once an hour, still limited performance in a separate repetition-code test [1]. A 2025 preprint used up to 448 neutral atoms to study the building blocks of a fault-tolerant machine, including error correction below threshold and logical teleportation [2].",
+    "ideas": "Craig Gidney estimated that a square grid of noisy qubits, each linked to its neighbours, could break RSA-2048 encryption in under a week with fewer than a million of them [4]. A 2026 preprint argues that other codes, called quantum LDPC codes, could cut this below 100,000 [5]. Scott Aaronson cautioned that such codes are harder to engineer than the surface code [10]. Researchers at Oratomic and Caltech propose rearrangeable neutral atoms, with about 102,000 qubits and 97 days for RSA-2048, or far fewer qubits and much longer runs [6]. Microsoft pursues topological qubits, but physicist Henry Legg argues it has not demonstrated them, while the company stands by its results [9].",
+    "settle": "The United States agency DARPA is testing whether any approach can reach utility-scale operation, meaning its computing value exceeds its cost, by 2033 [8]. Its final stage includes companies working with neutral atoms, silicon spin qubits, superconducting processors and trapped ions, as well as Microsoft and PsiQuantum [8]. The neutral-atom researchers note that high-quality entangling operations have so far been achieved only on regions of a few hundred qubits [6]. Aaronson names the main known uses as simulating quantum physics and chemistry and breaking much current cryptography, with modest gains in optimization and machine learning coming later [7].",
+    "recent": "On 7 October 2026, DARPA said that four more teams had entered that final stage [8]. On 19 October 2026, the company Quantinuum announced a logical fidelity of 99.9995% on its Helios computer [3]."
+   }
   },
   "es": {
-   "block": "Probablemente harán falta cientos de miles a millones de cúbits físicos fiables.",
+   "block": "Las máquinas deben ser mucho más grandes y mantener errores muy bajos. Un preprint de 2026 estima que romper cifrados de uso común podría requerir tan solo 10.000 cúbits atómicos, pero operaciones de la calidad necesaria solo se han logrado hasta ahora en unos pocos cientos.",
    "known": "En el laboratorio se han demostrado cúbits lógicos protegidos por corrección de errores.",
    "leads": "Códigos de superficie, átomos neutros, iones atrapados, cúbits topológicos.",
    "s": "Ordenador cuántico",
    "t": "¿Podemos construir un ordenador cuántico útil y tolerante a fallos?",
-   "why": "Según quienes los construyen, los ordenadores cuánticos capaces de corregir sus propios errores podrían ayudar a descubrir nuevos medicamentos, diseñar baterías más eficientes para coches eléctricos y acelerar el progreso en la fusión y otras nuevas fuentes de energía."
+   "why": "Según quienes los construyen, los ordenadores cuánticos capaces de corregir sus propios errores podrían ayudar a descubrir nuevos medicamentos, diseñar baterías más eficientes para coches eléctricos y acelerar el progreso en la fusión y otras nuevas fuentes de energía.",
+   "detail": {
+    "state": "La corrección de errores combina muchos cúbits físicos en un cúbit lógico cuya tasa de error baja al añadir más, pero solo si los errores físicos están por debajo de un umbral crítico [1]. En un experimento de 2024 por debajo de ese umbral, un cúbit lógico vivió 2,4 veces más que el mejor cúbit físico del chip, aunque raras ráfagas de errores correlacionados, alrededor de una por hora, aún limitaban el rendimiento en una prueba aparte con códigos de repetición [1]. Un preprint de 2025 usó hasta 448 átomos neutros para estudiar los componentes de una máquina tolerante a fallos, incluidas la corrección de errores bajo el umbral y la teleportación lógica [2].",
+    "ideas": "Craig Gidney estimó que una malla cuadrada de cúbits ruidosos, cada uno unido a sus vecinos, podría romper el cifrado RSA-2048 en menos de una semana con menos de un millón de ellos [4]. Un preprint de 2026 sostiene que otros códigos, llamados códigos cuánticos LDPC, podrían reducir esa cifra por debajo de 100.000 [5]. Scott Aaronson advirtió que esos códigos son más difíciles de construir que el código de superficie [10]. Investigadores de Oratomic y Caltech proponen átomos neutros reorganizables, con unos 102.000 cúbits y 97 días para RSA-2048, o muchos menos cúbits y cálculos mucho más largos [6]. Microsoft apuesta por los cúbits topológicos, pero el físico Henry Legg sostiene que no los ha demostrado, mientras la empresa mantiene sus resultados [9].",
+    "settle": "La agencia estadounidense DARPA está comprobando si algún enfoque puede alcanzar antes de 2033 un funcionamiento a escala útil, es decir, cuyo valor de cómputo supere su coste [8]. Su fase final incluye empresas que trabajan con átomos neutros, cúbits de espín en silicio, procesadores superconductores e iones atrapados, además de Microsoft y PsiQuantum [8]. Los investigadores de átomos neutros señalan que las operaciones de entrelazamiento de alta calidad solo se han logrado hasta ahora en regiones de unos pocos cientos de cúbits [6]. Aaronson cita como principales usos conocidos simular la física y la química cuánticas y romper gran parte de la criptografía actual, con ganancias modestas en optimización y aprendizaje automático que llegarían más tarde [7].",
+    "recent": "El 7 de octubre de 2026, DARPA anunció que cuatro equipos más habían entrado en esa fase final [8]. El 19 de octubre de 2026, la empresa Quantinuum anunció una fidelidad lógica del 99,9995 % en su ordenador Helios [3]."
+   }
   },
   "fr": {
-   "block": "Il faudra probablement des centaines de milliers à des millions de qubits physiques fiables.",
+   "block": "Les machines doivent devenir beaucoup plus grandes tout en gardant des erreurs très faibles. Une prépublication de 2026 estime que casser des chiffrements très utilisés pourrait ne demander que 10 000 qubits atomiques, mais des opérations de la qualité requise n'ont été réalisées jusqu'ici que sur quelques centaines.",
    "known": "Des qubits logiques protégés par correction d'erreurs ont été démontrés en laboratoire.",
    "leads": "Codes de surface, atomes neutres, ions piégés, qubits topologiques.",
    "s": "Ordinateur quantique",
    "t": "Peut-on construire un ordinateur quantique utile et tolérant aux erreurs ?",
-   "why": "Selon ceux qui les construisent, des ordinateurs quantiques capables de corriger leurs propres erreurs pourraient aider à découvrir de nouveaux médicaments, à concevoir des batteries plus efficaces pour les voitures électriques et à accélérer les progrès de la fusion et d'autres nouvelles sources d'énergie."
+   "why": "Selon ceux qui les construisent, des ordinateurs quantiques capables de corriger leurs propres erreurs pourraient aider à découvrir de nouveaux médicaments, à concevoir des batteries plus efficaces pour les voitures électriques et à accélérer les progrès de la fusion et d'autres nouvelles sources d'énergie.",
+   "detail": {
+    "state": "La correction d'erreurs combine de nombreux qubits physiques en un qubit logique dont le taux d'erreur diminue quand on en ajoute, mais seulement si les erreurs physiques sont sous un seuil critique [1]. Dans une expérience de 2024 sous ce seuil, un qubit logique a vécu 2,4 fois plus longtemps que le meilleur qubit physique de la puce, mais de rares rafales d'erreurs corrélées, environ une par heure, limitaient encore les performances dans un test séparé avec des codes à répétition [1]. Une prépublication de 2025 a utilisé jusqu'à 448 atomes neutres pour étudier les briques d'une machine tolérante aux fautes, dont la correction d'erreurs sous le seuil et la téléportation logique [2].",
+    "ideas": "Craig Gidney a estimé qu'une grille carrée de qubits bruités, chacun relié à ses voisins, pourrait casser le chiffrement RSA-2048 en moins d'une semaine avec moins d'un million d'entre eux [4]. Une prépublication de 2026 soutient que d'autres codes, dits codes quantiques LDPC, pourraient ramener ce nombre sous 100 000 [5]. Scott Aaronson a prévenu que ces codes sont plus difficiles à réaliser que le code de surface [10]. Des chercheurs d'Oratomic et de Caltech proposent des atomes neutres réarrangeables, avec environ 102 000 qubits et 97 jours pour RSA-2048, ou bien moins de qubits et des calculs beaucoup plus longs [6]. Microsoft mise sur les qubits topologiques, mais le physicien Henry Legg soutient que l'entreprise ne les a pas démontrés, tandis qu'elle maintient ses résultats [9].",
+    "settle": "L'agence américaine DARPA cherche à savoir si une approche peut atteindre d'ici 2033 un fonctionnement à l'échelle utile, c'est-à-dire dont la valeur de calcul dépasse le coût [8]. Sa phase finale réunit des entreprises travaillant sur les atomes neutres, les qubits de spin en silicium, les processeurs supraconducteurs et les ions piégés, ainsi que Microsoft et PsiQuantum [8]. Les chercheurs sur les atomes neutres notent que des opérations d'intrication de haute qualité n'ont été réalisées jusqu'ici que sur des zones de quelques centaines de qubits [6]. Aaronson cite comme principaux usages connus la simulation de la physique et de la chimie quantiques et le cassage d'une grande partie de la cryptographie actuelle, des gains modestes en optimisation et en apprentissage automatique venant plus tard [7].",
+    "recent": "Le 7 octobre 2026, la DARPA a annoncé que quatre équipes de plus étaient entrées dans cette phase finale [8]. Le 19 octobre 2026, l'entreprise Quantinuum a annoncé une fidélité logique de 99,9995 % sur son ordinateur Helios [3]."
+   }
   },
   "hi": {
-   "block": "इसके लिए संभवतः सैकड़ों हज़ार से लेकर लाखों भरोसेमंद भौतिक क्यूबिट चाहिए होंगे।",
+   "block": "मशीनों को कहीं अधिक बड़ा होना होगा और त्रुटियाँ बहुत कम रखनी होंगी। 2026 के एक प्रीप्रिंट का अनुमान है कि व्यापक रूप से इस्तेमाल होने वाले एन्क्रिप्शन को तोड़ने के लिए केवल 10,000 परमाणु क्यूबिट भी काफ़ी हो सकते हैं, पर ज़रूरी गुणवत्ता की संक्रियाएँ अब तक कुछ सौ क्यूबिट पर ही हो पाई हैं।",
    "known": "त्रुटि सुधार से सुरक्षित लॉजिकल क्यूबिट प्रयोगशाला में दिखाए जा चुके हैं।",
    "leads": "सरफ़ेस कोड, न्यूट्रल परमाणु, फंसे हुए आयन, टोपोलॉजिकल क्यूबिट।",
    "s": "क्वांटम कंप्यूटर",
    "t": "क्या हम एक उपयोगी, दोष-सहिष्णु क्वांटम कंप्यूटर बना सकते हैं?",
-   "why": "इन्हें बनाने वालों के अनुसार, अपनी त्रुटियाँ खुद सुधारने वाले क्वांटम कंप्यूटर नई दवाएँ खोजने, इलेक्ट्रिक कारों के लिए अधिक कुशल बैटरियाँ डिज़ाइन करने, और फ़्यूज़न तथा अन्य नए ऊर्जा स्रोतों में प्रगति तेज़ करने में मदद कर सकते हैं।"
+   "why": "इन्हें बनाने वालों के अनुसार, अपनी त्रुटियाँ खुद सुधारने वाले क्वांटम कंप्यूटर नई दवाएँ खोजने, इलेक्ट्रिक कारों के लिए अधिक कुशल बैटरियाँ डिज़ाइन करने, और फ़्यूज़न तथा अन्य नए ऊर्जा स्रोतों में प्रगति तेज़ करने में मदद कर सकते हैं।",
+   "detail": {
+    "state": "त्रुटि सुधार कई भौतिक क्यूबिट को मिलाकर एक तार्किक क्यूबिट बनाता है, जिसकी त्रुटि दर और क्यूबिट जोड़ने पर घटती है, पर तभी जब भौतिक त्रुटियाँ एक क्रांतिक सीमा से नीचे हों [1]। उस सीमा से नीचे 2024 के एक प्रयोग में एक तार्किक क्यूबिट चिप के सबसे अच्छे भौतिक क्यूबिट से 2.4 गुना अधिक समय तक टिका, हालाँकि एक अलग रिपीटिशन-कोड परीक्षण में लगभग हर घंटे एक बार आने वाले सहसंबद्ध त्रुटियों के दुर्लभ झटके अब भी प्रदर्शन को सीमित करते थे [1]। 2025 के एक प्रीप्रिंट ने दोष-सह मशीन के निर्माण खंडों के अध्ययन के लिए 448 तक उदासीन परमाणुओं का उपयोग किया, जिनमें सीमा से नीचे त्रुटि सुधार और तार्किक टेलीपोर्टेशन शामिल हैं [2]।",
+    "ideas": "क्रेग गिडनी (Craig Gidney) का अनुमान था कि शोरयुक्त क्यूबिट का एक वर्गाकार जाल, जिसमें हर क्यूबिट अपने पड़ोसियों से जुड़ा हो, दस लाख से कम क्यूबिट से एक सप्ताह के भीतर RSA-2048 एन्क्रिप्शन तोड़ सकता है [4]। 2026 के एक प्रीप्रिंट का तर्क है कि क्वांटम LDPC कोड कहलाने वाले दूसरे कोड यह संख्या 100,000 से नीचे ला सकते हैं [5]। स्कॉट आरोनसन (Scott Aaronson) ने आगाह किया कि ऐसे कोड सरफ़ेस कोड से बनाने में कठिन हैं [10]। Oratomic और Caltech के शोधकर्ता पुनर्व्यवस्थित किए जा सकने वाले उदासीन परमाणुओं का प्रस्ताव रखते हैं, जिसमें RSA-2048 के लिए लगभग 102,000 क्यूबिट और 97 दिन लगेंगे, या बहुत कम क्यूबिट और कहीं लंबा संचालन [6]। Microsoft टोपोलॉजिकल क्यूबिट पर काम कर रही है, पर भौतिकविद हेनरी लेग (Henry Legg) का तर्क है कि उसने इन्हें प्रदर्शित नहीं किया है, जबकि कंपनी अपने नतीजों पर कायम है [9]।",
+    "settle": "अमेरिकी एजेंसी DARPA यह परख रही है कि क्या कोई तरीका 2033 तक उपयोगी पैमाने का संचालन हासिल कर सकता है, यानी जिसका गणना-मूल्य उसकी लागत से अधिक हो [8]। इसके अंतिम चरण में उदासीन परमाणु, सिलिकॉन स्पिन क्यूबिट, अतिचालक प्रोसेसर और फँसे हुए आयनों पर काम करने वाली कंपनियों के साथ Microsoft और PsiQuantum भी शामिल हैं [8]। उदासीन परमाणु वाले शोधकर्ता बताते हैं कि उच्च गुणवत्ता की उलझाव (entangling) संक्रियाएँ अब तक केवल कुछ सौ क्यूबिट के क्षेत्रों पर ही हो पाई हैं [6]। आरोनसन के अनुसार मुख्य ज्ञात उपयोग क्वांटम भौतिकी व रसायन का अनुकरण और आज की बहुत-सी क्रिप्टोग्राफ़ी को तोड़ना हैं, जबकि अनुकूलन और मशीन लर्निंग में सीमित लाभ बाद में आएँगे [7]।",
+    "recent": "7 अक्टूबर 2026 को DARPA ने बताया कि चार और टीमें उस अंतिम चरण में पहुँची हैं [8]। 19 अक्टूबर 2026 को Quantinuum कंपनी ने अपने Helios कंप्यूटर पर 99.9995% तार्किक विश्वस्तता (fidelity) की घोषणा की [3]।"
+   }
   },
   "pt": {
-   "block": "Provavelmente serão necessários de centenas de milhares a milhões de qubits físicos confiáveis.",
+   "block": "As máquinas precisam ficar muito maiores e manter erros muito baixos. Um preprint de 2026 estima que quebrar criptografia amplamente usada poderia exigir apenas 10.000 qubits atômicos, mas operações com a qualidade necessária só foram alcançadas até agora em algumas centenas.",
    "known": "Qubits lógicos protegidos por correção de erros já foram demonstrados em laboratório.",
    "leads": "Códigos de superfície, átomos neutros, íons aprisionados, qubits topológicos.",
    "s": "Computador quântico",
    "t": "Podemos construir um computador quântico útil e tolerante a falhas?",
-   "why": "Segundo quem os constrói, computadores quânticos capazes de corrigir os próprios erros poderiam ajudar a descobrir novos medicamentos, a projetar baterias mais eficientes para carros elétricos e a acelerar o progresso na fusão e noutras novas fontes de energia."
+   "why": "Segundo quem os constrói, computadores quânticos capazes de corrigir os próprios erros poderiam ajudar a descobrir novos medicamentos, a projetar baterias mais eficientes para carros elétricos e a acelerar o progresso na fusão e noutras novas fontes de energia.",
+   "detail": {
+    "state": "A correção de erros combina muitos qubits físicos num qubit lógico cuja taxa de erro cai quando se acrescentam mais, mas só se os erros físicos ficarem abaixo de um limiar crítico [1]. Num experimento de 2024 abaixo desse limiar, um qubit lógico durou 2,4 vezes mais que o melhor qubit físico do chip, embora raras rajadas de erros correlacionados, cerca de uma por hora, ainda limitassem o desempenho num teste separado com códigos de repetição [1]. Um preprint de 2025 usou até 448 átomos neutros para estudar os blocos de construção de uma máquina tolerante a falhas, incluindo correção de erros abaixo do limiar e teletransporte lógico [2].",
+    "ideas": "Craig Gidney estimou que uma grade quadrada de qubits ruidosos, cada um ligado aos vizinhos, poderia quebrar a criptografia RSA-2048 em menos de uma semana com menos de um milhão deles [4]. Um preprint de 2026 argumenta que outros códigos, chamados códigos quânticos LDPC, poderiam reduzir esse número para menos de 100.000 [5]. Scott Aaronson alertou que esses códigos são mais difíceis de construir que o código de superfície [10]. Pesquisadores da Oratomic e do Caltech propõem átomos neutros rearranjáveis, com cerca de 102.000 qubits e 97 dias para o RSA-2048, ou muito menos qubits e execuções bem mais longas [6]. A Microsoft aposta nos qubits topológicos, mas o físico Henry Legg argumenta que ela não os demonstrou, enquanto a empresa mantém seus resultados [9].",
+    "settle": "A agência americana DARPA está testando se alguma abordagem pode alcançar até 2033 uma operação em escala útil, isto é, cujo valor computacional supere o custo [8]. Sua fase final inclui empresas que trabalham com átomos neutros, qubits de spin em silício, processadores supercondutores e íons aprisionados, além da Microsoft e da PsiQuantum [8]. Os pesquisadores de átomos neutros observam que operações de emaranhamento de alta qualidade só foram alcançadas até agora em regiões de algumas centenas de qubits [6]. Aaronson aponta como principais usos conhecidos simular a física e a química quânticas e quebrar boa parte da criptografia atual, com ganhos modestos em otimização e aprendizado de máquina vindo mais tarde [7].",
+    "recent": "Em 7 de outubro de 2026, a DARPA informou que mais quatro equipes tinham entrado nessa fase final [8]. Em 19 de outubro de 2026, a empresa Quantinuum anunciou uma fidelidade lógica de 99,9995% no seu computador Helios [3]."
+   }
   },
   "zh": {
-   "block": "很可能需要数十万到数百万个可靠的物理量子比特。",
+   "block": "机器必须变得大得多，同时保持极低的错误率。2026年的一篇预印本估计，破解广泛使用的加密可能只需约1万个原子量子比特，但达到所需质量的操作迄今只在几百个量子比特上实现过。",
    "known": "受纠错保护的逻辑量子比特已在实验室中得到演示。",
    "leads": "表面码,中性原子,囚禁离子,拓扑量子比特。",
    "s": "量子计算机",
    "t": "我们能造出有用的容错量子计算机吗?",
-   "why": "据研制者称，能够纠正自身错误的量子计算机可能有助于发现新药、设计更高效的电动汽车电池，并加快核聚变和其他新能源的进展。"
+   "why": "据研制者称，能够纠正自身错误的量子计算机可能有助于发现新药、设计更高效的电动汽车电池，并加快核聚变和其他新能源的进展。",
+   "detail": {
+    "state": "纠错把许多物理量子比特组合成一个逻辑量子比特，加入的物理比特越多，其错误率越低，但前提是物理错误率低于某个临界阈值 [1]。在2024年一项低于该阈值的实验中，一个逻辑量子比特的寿命是芯片上最好的物理量子比特的2.4倍，不过在另一项重复码测试中，大约每小时一次的罕见关联错误爆发仍限制着性能 [1]。2025年的一篇预印本使用多达448个中性原子研究容错机器的基本构件，包括阈值以下的纠错和逻辑隐形传态 [2]。",
+    "ideas": "克雷格·吉德尼（Craig Gidney）估计，一个各比特与近邻相连的含噪方形阵列，用不到一百万个量子比特就能在一周内破解 RSA-2048 加密 [4]。2026年的一篇预印本认为，另一类称为量子 LDPC 码的编码可将这一数字降到10万以下 [5]。斯科特·阿伦森（Scott Aaronson）提醒说，这类编码比表面码更难工程实现 [10]。Oratomic 和加州理工学院的研究者提出使用可重排的中性原子：破解 RSA-2048 约需10.2万个量子比特和97天，或者用少得多的比特、但运行时间长得多 [6]。微软押注拓扑量子比特，但物理学家亨利·莱格（Henry Legg）认为该公司并未证明其存在，而微软坚持自己的结果 [9]。",
+    "settle": "美国国防高级研究计划局（DARPA）正在检验是否有任何技术路线能在2033年前达到“实用规模”运行，即其计算价值超过成本 [8]。其最后阶段包括研究中性原子、硅自旋量子比特、超导处理器和囚禁离子的公司，以及微软和 PsiQuantum [8]。中性原子研究者指出，高质量的纠缠操作迄今只在几百个量子比特的区域上实现过 [6]。阿伦森认为，已知的主要用途是模拟量子物理与化学以及破解当前的许多密码系统，优化和机器学习方面的有限收益会来得更晚 [7]。",
+    "recent": "2026年10月7日，DARPA 表示又有四个团队进入了这一最后阶段 [8]。2026年10月19日，Quantinuum 公司宣布在其 Helios 计算机上实现了99.9995%的逻辑保真度 [3]。"
+   }
   }
  },
  "links": [
@@ -75,6 +117,11 @@
    "t": "Meet Willow, our state-of-the-art quantum chip (Google)",
    "ty": "company",
    "u": "https://blog.google/technology/research/google-willow-quantum-chip/"
+  },
+  {
+   "t": "Shor’s algorithm is possible with as few as 10,000 reconfigurable atomic qubits",
+   "u": "https://arxiv.org/html/2603.28627v1",
+   "ty": "preprint"
   }
  ],
  "sub": [
@@ -104,6 +151,58 @@
    "hi": "‘लीकेज’, यानी जब क्यूबिट अपनी दो कार्यशील अवस्थाओं से बाहर निकल जाते हैं, को कैसे नियंत्रित किया जाए?",
    "pt": "Como controlar o «vazamento», quando os qubits escapam de seus dois estados de trabalho?",
    "zh": "如何控制“泄漏”，即量子比特跑出其两个工作状态的现象？"
+  }
+ ],
+ "dsrc": [
+  {
+   "t": "Quantum error correction below the surface code threshold",
+   "u": "https://arxiv.org/abs/2408.13687",
+   "ty": "preprint"
+  },
+  {
+   "t": "Architectural mechanisms of a universal fault-tolerant quantum computer",
+   "u": "https://arxiv.org/abs/2506.20661",
+   "ty": "preprint"
+  },
+  {
+   "t": "Quantinuum Breaks Error-Correction World Record by 10x, Validating its Leading Path to Fault-Tolerant Quantum Computing by 2029",
+   "u": "https://www.quantinuum.com/press-releases/quantinuum-breaks-error-correction-world-record-by-10x-validating-its-leading-path-to-fault-tolerant-quantum-computing-by-2029",
+   "ty": "company"
+  },
+  {
+   "t": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+   "u": "https://arxiv.org/abs/2505.15917",
+   "ty": "preprint"
+  },
+  {
+   "t": "The Pinnacle Architecture: Reducing the cost of breaking RSA-2048 to 100 000 physical qubits using quantum LDPC codes",
+   "u": "https://arxiv.org/html/2602.11457v2",
+   "ty": "preprint"
+  },
+  {
+   "t": "Shor’s algorithm is possible with as few as 10,000 reconfigurable atomic qubits",
+   "u": "https://arxiv.org/html/2603.28627v1",
+   "ty": "preprint"
+  },
+  {
+   "t": "More on whether useful quantum computing is “imminent” (Scott Aaronson, Shtetl-Optimized, 2025)",
+   "u": "https://scottaaronson.blog/?p=9425",
+   "ty": "press"
+  },
+  {
+   "t": "Four more teams enter Quantum Benchmarking Initiative's final stage (DARPA, 2026)",
+   "u": "https://www.darpa.mil/news/2026/four-more-teams-enter-quantum-benchmarking-initiative-final-stage",
+   "ty": "official"
+  },
+  {
+   "t": "Top quantum computer expert claims Microsoft's ‘topological qubit’ doesn't hold up (Scientific American)",
+   "u": "https://www.scientificamerican.com/article/top-quantum-computer-expert-claims-microsofts-topological-qubit-doesnt-hold-up/",
+   "ty": "press"
+  },
+  {
+   "t": "On reducing the cost of breaking RSA-2048 to 100,000 physical qubits (Scott Aaronson, Shtetl-Optimized, 2026)",
+   "u": "https://scottaaronson.blog/?p=9564",
+   "ty": "press"
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "I",
  "dsrc": [
   {
@@ -120,9 +120,9 @@
  "n": 1,
  "src": [
   {
-   "t": "Cunningham et al., Sparse autoencoders find highly interpretable features in language models (arXiv, 2023)",
-   "ty": "preprint",
-   "u": "https://arxiv.org/abs/2309.08600v3"
+   "t": "Sparse Autoencoders Find Highly Interpretable Features in Language Models",
+   "u": "https://proceedings.iclr.cc/paper_files/paper/2024/hash/1fa1ab11f4bd5f94b2ec20e794dbfa3b-Abstract-Conference.html",
+   "ty": "study"
   },
   {
    "t": "Open-sourcing circuit tracing tools (Anthropic)",

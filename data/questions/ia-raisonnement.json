@@ -8,7 +8,7 @@
    "leads": "التحقق الآلي من الإجابات، والتدريب على نتائج مدققة، وثقة معايَرة.",
    "s": "استدلال موثوق",
    "t": "هل يمكن للذكاء الاصطناعي أن يستدل بموثوقية ويعرف متى يخطئ؟",
-   "why": "تخمّن نماذج الذكاء الاصطناعي أحيانًا عندما لا تكون متأكدة، فتنتج عبارات معقولة الظاهر لكنها خاطئة تُضعف الثقة. والذكاء الاصطناعي الذي يستدل بشكل موثوق ويعترف عندما لا يعرف سيكون أكثر فائدة وأجدر بالثقة لمن يعتمدون عليه."
+   "why": "تخمّن نماذج الذكاء الاصطناعي أحيانًا عندما لا تكون متأكدة، فتنتج عبارات معقولة الظاهر لكنها خاطئة تحدّ من فائدتها حيث تكون الموثوقية مهمة. والذكاء الاصطناعي الذي يستدل بشكل موثوق ويعترف عندما لا يعرف سيكون أكثر فائدة وأجدر بالثقة لمن يعتمدون عليه."
   },
   "en": {
    "block": "They still state false things confidently and misjudge their own uncertainty.",
@@ -16,7 +16,7 @@
    "leads": "Automatic verification of answers, training on checked results, calibrated confidence.",
    "s": "Reliable reasoning",
    "t": "Can AI reason reliably and know when it is wrong?",
-   "why": "AI models sometimes guess when unsure, producing plausible but false statements that undermine trust. AI that reasons reliably and admits when it does not know would be more useful and more trustworthy for the people who rely on it."
+   "why": "AI models sometimes guess when unsure, producing plausible but false statements that limit their use where reliability matters. AI that reasons reliably and admits when it does not know would be more useful and more trustworthy for the people who rely on it."
   },
   "es": {
    "block": "Todavía afirman cosas falsas con seguridad y juzgan mal su propia incertidumbre.",
@@ -24,7 +24,7 @@
    "leads": "Verificación automática de respuestas, entrenamiento con resultados comprobados, confianza calibrada.",
    "s": "Razonamiento fiable",
    "t": "¿Puede la IA razonar de forma fiable y saber cuándo se equivoca?",
-   "why": "Los modelos de IA a veces adivinan cuando no están seguros y producen afirmaciones plausibles pero falsas que socavan la confianza. Una IA que razone de forma fiable y admita cuando no sabe sería más útil y más confiable para las personas que dependen de ella."
+   "why": "Los modelos de IA a veces adivinan cuando no están seguros y producen afirmaciones plausibles pero falsas que limitan su uso allí donde la fiabilidad importa. Una IA que razone de forma fiable y admita cuando no sabe sería más útil y más confiable para las personas que dependen de ella."
   },
   "fr": {
    "block": "Ils affirment encore des faussetés avec assurance et évaluent mal leur propre incertitude.",
@@ -32,7 +32,7 @@
    "leads": "Vérification automatique des réponses, entraînement sur des résultats vérifiés, confiance calibrée.",
    "s": "Raisonnement fiable",
    "t": "L'IA peut-elle raisonner de façon fiable et savoir quand elle se trompe ?",
-   "why": "Les modèles d'IA devinent parfois lorsqu'ils ne sont pas sûrs, produisant des affirmations plausibles mais fausses qui sapent la confiance. Une IA qui raisonne de façon fiable et reconnaît quand elle ne sait pas serait plus utile et plus digne de confiance pour ceux qui s'y fient."
+   "why": "Les modèles d'IA devinent parfois lorsqu'ils ne sont pas sûrs, produisant des affirmations plausibles mais fausses qui limitent leur usage là où la fiabilité compte. Une IA qui raisonne de façon fiable et reconnaît quand elle ne sait pas serait plus utile et plus digne de confiance pour ceux qui s'y fient."
   },
   "hi": {
    "block": "वे अब भी गलत बातें पूरे विश्वास से कहते हैं और अपनी अनिश्चितता का गलत आकलन करते हैं।",
@@ -40,7 +40,7 @@
    "leads": "उत्तरों का स्वचालित सत्यापन, जाँचे हुए परिणामों पर प्रशिक्षण, अंशांकित आत्मविश्वास।",
    "s": "भरोसेमंद तर्क",
    "t": "क्या AI भरोसेमंद ढंग से तर्क कर सकता है और जान सकता है कि वह कब गलत है?",
-   "why": "AI मॉडल अनिश्चित होने पर कभी-कभी अनुमान लगा लेते हैं और ऐसे कथन देते हैं जो विश्वसनीय लगते हैं पर गलत होते हैं, जिससे भरोसा कमज़ोर होता है। जो AI भरोसेमंद ढंग से तर्क करे और न जानने पर यह स्वीकार करे, वह उस पर निर्भर लोगों के लिए अधिक उपयोगी और अधिक विश्वसनीय होगा।"
+   "why": "AI मॉडल अनिश्चित होने पर कभी-कभी अनुमान लगा लेते हैं और ऐसे कथन देते हैं जो विश्वसनीय लगते हैं पर गलत होते हैं, जिससे उन कामों में उनकी उपयोगिता घटती है जहाँ विश्वसनीयता ज़रूरी है। जो AI भरोसेमंद ढंग से तर्क करे और न जानने पर यह स्वीकार करे, वह उस पर निर्भर लोगों के लिए अधिक उपयोगी और अधिक विश्वसनीय होगा।"
   },
   "pt": {
    "block": "Eles ainda afirmam coisas falsas com confiança e avaliam mal a própria incerteza.",
@@ -48,7 +48,7 @@
    "leads": "Verificação automática das respostas, treinamento com resultados checados, confiança calibrada.",
    "s": "Raciocínio confiável",
    "t": "A IA pode raciocinar de forma confiável e saber quando está errada?",
-   "why": "Os modelos de IA às vezes chutam quando não têm certeza, produzindo afirmações plausíveis, mas falsas, que minam a confiança. Uma IA que raciocine de forma confiável e admita quando não sabe seria mais útil e mais confiável para as pessoas que dependem dela."
+   "why": "Os modelos de IA às vezes chutam quando não têm certeza, produzindo afirmações plausíveis, mas falsas, que limitam seu uso onde a confiabilidade importa. Uma IA que raciocine de forma confiável e admita quando não sabe seria mais útil e mais confiável para as pessoas que dependem dela."
   },
   "zh": {
    "block": "它们仍会信心十足地陈述错误内容,并错误判断自己的不确定性。",
@@ -56,7 +56,7 @@
    "leads": "答案的自动验证,用经过核对的结果训练,校准置信度。",
    "s": "可靠推理",
    "t": "人工智能能可靠地推理并知道自己何时出错吗?",
-   "why": "人工智能模型在不确定时有时会猜测，给出看似合理却错误的说法，从而削弱人们的信任。能够可靠推理、并在不知道时坦承的人工智能，对依赖它的人来说会更有用，也更值得信赖。"
+   "why": "人工智能模型在不确定时有时会猜测，给出看似合理却错误的说法，从而限制了它们在看重可靠性的场合中的用处。能够可靠推理、并在不知道时坦承的人工智能，对依赖它的人来说会更有用，也更值得信赖。"
   }
  },
  "links": [
@@ -66,9 +66,9 @@
  "n": 2,
  "src": [
   {
-   "t": "Kalai et al., Why language models hallucinate (arXiv, 2025)",
-   "ty": "preprint",
-   "u": "https://arxiv.org/html/2509.04664v1"
+   "t": "Evaluating large language models for accuracy incentivizes hallucinations",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216060/",
+   "ty": "study"
   },
   {
    "t": "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions",
@@ -94,15 +94,6 @@
    "hi": "अगर परीक्षाएँ ‘मुझे नहीं पता’ कहने के बजाय अनुमान लगाने को इनाम देना बंद कर दें, तो क्या AI कम गलत जवाब गढ़ेंगे?",
    "pt": "As IAs inventariam menos respostas falsas se os testes parassem de recompensar o chute em vez de dizer 'não sei'?",
    "zh": "如果测试不再奖励猜测而惩罚“我不知道”，人工智能编造的错误答案会不会减少？"
-  },
-  {
-   "ar": "لماذا قد يجعل التدريب الإضافي النموذجَ أسوأ في تقدير مدى الثقة التي ينبغي أن تكون لديه؟",
-   "en": "Why can extra training make a model worse at judging how confident it should be?",
-   "es": "¿Por qué un entrenamiento adicional puede hacer que un modelo juzgue peor cuánta confianza debería tener?",
-   "fr": "Pourquoi un entraînement supplémentaire peut-il rendre un modèle moins bon pour juger de la confiance qu'il devrait avoir ?",
-   "hi": "अतिरिक्त प्रशिक्षण किसी मॉडल को यह आँकने में बदतर क्यों बना सकता है कि उसे कितना आश्वस्त होना चाहिए?",
-   "pt": "Por que um treinamento extra pode tornar um modelo pior em avaliar quanta confiança ele deveria ter?",
-   "zh": "为什么额外的训练会让模型更难判断自己应有多大把握？"
   }
  ]
 }

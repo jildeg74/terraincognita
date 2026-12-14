@@ -74,6 +74,11 @@
    "t": "Friends make us happy: evidence from three European panel studies",
    "ty": "study",
    "u": "https://www.iser.essex.ac.uk/research/publications/publication-588570"
+  },
+  {
+   "t": "Longitudinal analyses in the Global Flourishing Study: predictors of flourishing across three waves",
+   "u": "https://link.springer.com/article/10.1186/s44263-026-00351-1",
+   "ty": "study"
   }
  ],
  "sub": [
@@ -94,6 +99,15 @@
    "hi": "सामाजिक संबंध महिलाओं और पुरुषों के जीवन-संतोष पर अलग-अलग असर क्यों डालते दिखते हैं?",
    "pt": "Por que os laços sociais parecem afetar de forma diferente a satisfação com a vida de mulheres e homens?",
    "zh": "为什么社会关系对女性和男性生活满意度的影响似乎有所不同？"
+  },
+  {
+   "en": "Why do the things that predict flourishing differ in strength from one country to another?",
+   "fr": "Pourquoi le poids des facteurs qui annoncent l'épanouissement varie-t-il d'un pays à l'autre ?",
+   "zh": "为什么预示人生丰盛的各种因素，其影响强弱因国家而异？",
+   "es": "¿Por qué el peso de los factores que predicen una vida plena varía de un país a otro?",
+   "hi": "फलने-फूलने का पूर्वानुमान देने वाले कारकों का असर अलग-अलग देशों में कम-ज़्यादा क्यों होता है?",
+   "ar": "لماذا تختلف قوة العوامل التي تتنبأ بازدهار الإنسان من بلد إلى آخر؟",
+   "pt": "Por que o peso dos fatores que preveem o florescimento varia de um país para outro?"
   }
  ]
 }

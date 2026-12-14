@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "H",
  "i18n": {
   "ar": {
@@ -8,7 +8,13 @@
    "leads": "دراسات تكاليف السكن، والعمل والحياة الأسرية، وتغير الأعراف.",
    "s": "انخفاض المواليد",
    "t": "لماذا تنخفض معدلات المواليد في كل مكان تقريبًا؟",
-   "why": "تُسرّع معدلات المواليد المنخفضة جدًا شيخوخة السكان، مما يضغط على المالية العامة والمعاشات وقد يقلّص القوى العاملة. وفهم لماذا ينتهي الأمر بكثير من الأسر إلى حجم أصغر مما أراده أصحابها سيساعد على تصميم سياسات أكثر فعالية."
+   "why": "تُسرّع معدلات المواليد المنخفضة جدًا شيخوخة السكان، مما يضغط على المالية العامة والمعاشات وقد يقلّص القوى العاملة. وفهم لماذا ينتهي الأمر بكثير من الأسر إلى حجم أصغر مما أراده أصحابها سيساعد على تصميم سياسات أكثر فعالية.",
+   "detail": {
+    "state": "يبلغ معدل الخصوبة في العالم 2.25 مولود حي لكل امرأة، بعد أن كان 3.31 في عام 1990 [1]. وأكثر من نصف البلدان والمناطق دون مستوى الإحلال البالغ 2.1 [1]. وفي جميع البلدان المرتفعة الدخل تقريبًا انخفضت الخصوبة في العقود الأخيرة، ويزداد جيلًا بعد جيل عدد من يبقون بلا أطفال [2].",
+    "ideas": "كانت النظريات الاقتصادية القديمة تتوقع أن تنخفض الخصوبة مع ارتفاع الدخل ومع دخول مزيد من النساء سوق العمل المأجور [3]. أما بين البلدان المرتفعة الدخل، فقد تسطّحت العلاقة مع الدخل بل انعكست في بعض الحالات، وصارت البلدان التي تعمل فيها نساء أكثر تميل إلى خصوبة أعلى [3]. ويرى رأي أحدث أن الخصوبة تتوقف على مدى قدرة النساء على الجمع بين المهنة والأسرة، بمساعدة السياسة الأسرية ومشاركة الآباء والأعراف الداعمة والوظائف المرنة [3]. ويرى رأي آخر أن أولويات البالغين تبدّلت وصار للأبوة والأمومة دور أصغر، مع تغيّر الأعراف المتعلقة بالعمل وتربية الأبناء وأدوار الجنسين ووقت الفراغ [2]. والجانب البيولوجي محل نقاش أيضًا: يقول مختصون في الخصوبة إن القدرة على الإنجاب قد تكون في تراجع أيضًا، لكنهم يشيرون إلى أن الأدلة تقوم كليًا على قياسات غير مباشرة [4].",
+    "settle": "من القطع الناقصة أدلة مباشرة على القدرة على الإنجاب، إذ تتبّعتها دراسات قليلة على مدى فترات طويلة [4]. كما يهمّ إحصاء الولادات جيلًا بعد جيل، ويرى Kearney وLevine أنه أكثر دلالة من المعدلات السنوية [2]. ويمكن للتجارب الطبيعية أن تختبر سببًا مشتبهًا به واحدًا في كل مرة، مثلًا بمقارنة مناطق في الولايات المتحدة أمكن أو لم يمكن فيها استخدام أجهزة iPhone الأولى [6]. وعلى صعيد السياسات، كان أثر تدابير تشجيع الإنجاب محدودًا تاريخيًا، ويميل أثر الحوافز المالية إلى أن يكون قصير الأمد [4]. ويبدو أن رعاية الأطفال دون الثالثة بتكلفة ميسورة هي الأقوى ارتباطًا إيجابيًا بخصوبة مستدامة [4].",
+    "recent": "ترى ورقة عمل من عام 2026، نقلتها إذاعة NPR، أن انتشار الهواتف الذكية قد يفسّر ما بين ثلث ونصف التراجع في معدلات المواليد في الولايات المتحدة منذ ظهور iPhone في 2007 [6]. وفي استطلاع أُجري عام 2025 في 14 بلدًا، قال أكثر من نصف المشاركين إن مسائل اقتصادية تحول دون إنجابهم العدد الذي يريدونه من الأطفال [5]."
+   }
   },
   "en": {
    "block": "Family policies can raise births for a while, but their long-term effect on fertility is often limited.",
@@ -16,7 +22,13 @@
    "leads": "Studies of housing costs, work and family life, and changing norms.",
    "s": "Falling birth rates",
    "t": "Why are birth rates falling almost everywhere?",
-   "why": "Very low birth rates speed up population aging, which puts pressure on public finances and pensions and can shrink the workforce. Understanding why many families end up smaller than people wanted would help design more effective policies."
+   "why": "Very low birth rates speed up population aging, which puts pressure on public finances and pensions and can shrink the workforce. Understanding why many families end up smaller than people wanted would help design more effective policies.",
+   "detail": {
+    "state": "Worldwide, the fertility rate stands at 2.25 live births per woman, down from 3.31 in 1990 [1]. More than half of all countries and areas are below the replacement level of 2.1 [1]. In almost all high-income countries, fertility has fallen in recent decades, and more people in successive generations remain childless [2].",
+    "ideas": "Older economic theories expected fertility to fall as incomes rose and as more women took paid work [3]. Among high-income countries, the link with income has now flattened or in some cases reversed, and countries where more women work now tend to have higher fertility [3]. One newer view is that fertility depends on how well women can combine a career and a family, helped by family policy, involved fathers, supportive norms and flexible jobs [3]. Another view is that adult priorities have shifted, with parenthood playing a smaller part, as norms about work, parenting, gender roles and leisure changed [2]. Biology is debated too: fertility specialists say the ability to conceive may also be declining, but note that the evidence rests entirely on indirect measures [4].",
+    "settle": "Direct evidence on the ability to conceive is one missing piece, since few studies have followed it over long periods [4]. Counting births generation by generation also matters, and Kearney and Levine argue that it tells more than yearly rates [2]. Natural experiments can test one suspected cause at a time, for example by comparing US areas where early iPhones could or could not be used [6]. On policy, pro-natal measures have historically had limited impact, and the effect of financial incentives tends to be short-lived [4]. Affordable childcare for children under three appears to have the strongest positive link with sustained fertility [4].",
+    "recent": "A 2026 working paper, reported by NPR, argues that the spread of smartphones could explain between a third and a half of the fall in US birth rates since the iPhone appeared in 2007 [6]. In a 2025 survey of 14 countries, more than half of people said economic issues were a barrier to having as many children as they wanted [5]."
+   }
   },
   "es": {
    "block": "Las políticas familiares pueden aumentar los nacimientos durante un tiempo, pero su efecto a largo plazo sobre la fecundidad suele ser limitado.",
@@ -24,7 +36,13 @@
    "leads": "Estudios sobre el coste de la vivienda, el trabajo y la vida familiar, y el cambio de normas.",
    "s": "Caída de la natalidad",
    "t": "¿Por qué baja la natalidad casi en todas partes?",
-   "why": "Las tasas de natalidad muy bajas aceleran el envejecimiento de la población, lo que presiona las finanzas públicas y las pensiones y puede reducir la fuerza laboral. Entender por qué muchas familias acaban siendo más pequeñas de lo que la gente deseaba ayudaría a diseñar políticas más eficaces."
+   "why": "Las tasas de natalidad muy bajas aceleran el envejecimiento de la población, lo que presiona las finanzas públicas y las pensiones y puede reducir la fuerza laboral. Entender por qué muchas familias acaban siendo más pequeñas de lo que la gente deseaba ayudaría a diseñar políticas más eficaces.",
+   "detail": {
+    "state": "En el mundo, la fecundidad es de 2,25 nacidos vivos por mujer, frente a 3,31 en 1990 [1]. Más de la mitad de los países y territorios están por debajo del nivel de reemplazo de 2,1 [1]. En casi todos los países de ingresos altos, la fecundidad ha caído en las últimas décadas, y de una generación a otra más personas se quedan sin hijos [2].",
+    "ideas": "Las teorías económicas antiguas preveían que la fecundidad caería al subir los ingresos y al haber más mujeres con empleo remunerado [3]. Entre los países de ingresos altos, la relación con el ingreso se ha aplanado o en algunos casos invertido, y los países donde trabajan más mujeres tienden ahora a tener una fecundidad más alta [3]. Una visión más reciente es que la fecundidad depende de lo bien que las mujeres puedan combinar carrera y familia, con ayuda de la política familiar, padres implicados, normas favorables y empleos flexibles [3]. Otra es que las prioridades adultas han cambiado, con la paternidad y la maternidad ocupando un lugar menor, al cambiar las normas sobre trabajo, crianza, roles de género y ocio [2]. La biología también se debate: especialistas en fertilidad señalan que la capacidad de concebir quizá también esté disminuyendo, pero advierten que las pruebas se basan por completo en medidas indirectas [4].",
+    "settle": "Una pieza que falta son pruebas directas sobre la capacidad de concebir, pues pocos estudios la han seguido durante largos periodos [4]. Contar los nacimientos generación por generación también importa, y Kearney y Levine sostienen que dice más que las tasas anuales [2]. Los experimentos naturales pueden poner a prueba una causa sospechosa cada vez, por ejemplo comparando zonas de Estados Unidos donde los primeros iPhone podían o no usarse [6]. En cuanto a políticas, las medidas pronatalistas han tenido históricamente un impacto limitado, y el efecto de los incentivos económicos suele ser pasajero [4]. El cuidado infantil asequible para menores de tres años parece tener el vínculo positivo más fuerte con una fecundidad sostenida [4].",
+    "recent": "Un documento de trabajo de 2026, del que informó la radio NPR, sostiene que la difusión de los teléfonos inteligentes podría explicar entre un tercio y la mitad de la caída de la natalidad en Estados Unidos desde la aparición del iPhone en 2007 [6]. En una encuesta de 2025 en 14 países, más de la mitad de las personas dijo que las cuestiones económicas les impedían tener tantos hijos como querían [5]."
+   }
   },
   "fr": {
    "block": "Les politiques familiales peuvent augmenter les naissances pendant un temps, mais leur effet à long terme sur la fécondité est souvent limité.",
@@ -32,7 +50,13 @@
    "leads": "Études sur le coût du logement, la conciliation travail-famille et l'évolution des normes.",
    "s": "Baisse de la natalité",
    "t": "Pourquoi la natalité baisse-t-elle presque partout ?",
-   "why": "Des taux de natalité très bas accélèrent le vieillissement de la population, ce qui pèse sur les finances publiques et les retraites et peut réduire la population active. Comprendre pourquoi beaucoup de familles finissent plus petites que souhaité aiderait à concevoir des politiques plus efficaces."
+   "why": "Des taux de natalité très bas accélèrent le vieillissement de la population, ce qui pèse sur les finances publiques et les retraites et peut réduire la population active. Comprendre pourquoi beaucoup de familles finissent plus petites que souhaité aiderait à concevoir des politiques plus efficaces.",
+   "detail": {
+    "state": "Dans le monde, la fécondité est de 2,25 naissances vivantes par femme, contre 3,31 en 1990 [1]. Plus de la moitié des pays et territoires sont sous le seuil de renouvellement de 2,1 [1]. Dans presque tous les pays à haut revenu, la fécondité a baissé ces dernières décennies, et de génération en génération davantage de personnes restent sans enfant [2].",
+    "ideas": "Les anciennes théories économiques prévoyaient que la fécondité baisserait quand les revenus augmenteraient et quand davantage de femmes auraient un emploi rémunéré [3]. Parmi les pays à haut revenu, le lien avec le revenu s'est aplati, voire parfois inversé, et les pays où plus de femmes travaillent tendent désormais à avoir une fécondité plus élevée [3]. Une vision plus récente est que la fécondité dépend de la possibilité pour les femmes de concilier carrière et famille, aidée par la politique familiale, des pères impliqués, des normes favorables et des emplois flexibles [3]. Une autre est que les priorités des adultes ont changé, la parentalité y tenant une moindre place, avec l'évolution des normes sur le travail, l'éducation des enfants, les rôles de genre et les loisirs [2]. La biologie est aussi débattue : des spécialistes de la fertilité jugent que la capacité à concevoir pourrait également diminuer, mais notent que les indices reposent entièrement sur des mesures indirectes [4].",
+    "settle": "Il manque notamment des preuves directes sur la capacité à concevoir, car peu d'études l'ont suivie sur de longues périodes [4]. Compter les naissances génération par génération importe aussi, et Kearney et Levine soutiennent que c'est plus instructif que les taux annuels [2]. Des expériences naturelles peuvent tester une cause soupçonnée à la fois, par exemple en comparant des zones des États-Unis où les premiers iPhone pouvaient ou non être utilisés [6]. Côté politiques, les mesures natalistes ont historiquement eu un effet limité, et celui des incitations financières tend à être de courte durée [4]. Des modes de garde abordables pour les enfants de moins de trois ans semblent présenter le lien positif le plus fort avec une fécondité durable [4].",
+    "recent": "Un document de travail de 2026, rapporté par la radio NPR, soutient que la diffusion des smartphones pourrait expliquer entre un tiers et la moitié de la baisse de la natalité aux États-Unis depuis l'apparition de l'iPhone en 2007 [6]. Dans une enquête menée en 2025 dans 14 pays, plus de la moitié des personnes ont dit que des raisons économiques les empêchaient d'avoir autant d'enfants qu'elles le voulaient [5]."
+   }
   },
   "hi": {
    "block": "परिवार संबंधी नीतियाँ कुछ समय के लिए जन्म बढ़ा सकती हैं, लेकिन प्रजनन दर पर उनका दीर्घकालिक प्रभाव अक्सर सीमित रहता है।",
@@ -40,7 +64,13 @@
    "leads": "आवास की लागत, काम और पारिवारिक जीवन, और बदलते मानदंडों के अध्ययन।",
    "s": "घटती जन्म दर",
    "t": "लगभग हर जगह जन्म दर क्यों गिर रही है?",
-   "why": "बहुत कम जन्म दर जनसंख्या के बुढ़ापे को तेज़ करती है, जिससे सार्वजनिक वित्त और पेंशन पर दबाव पड़ता है और कामकाजी आबादी घट सकती है। यह समझना कि कई परिवार लोगों की चाहत से छोटे क्यों रह जाते हैं, ज़्यादा असरदार नीतियाँ बनाने में मदद करेगा।"
+   "why": "बहुत कम जन्म दर जनसंख्या के बुढ़ापे को तेज़ करती है, जिससे सार्वजनिक वित्त और पेंशन पर दबाव पड़ता है और कामकाजी आबादी घट सकती है। यह समझना कि कई परिवार लोगों की चाहत से छोटे क्यों रह जाते हैं, ज़्यादा असरदार नीतियाँ बनाने में मदद करेगा।",
+   "detail": {
+    "state": "दुनिया भर में प्रजनन दर प्रति महिला 2.25 जीवित जन्म है, जो 1990 के 3.31 से कम है [1]। आधे से अधिक देश और क्षेत्र 2.1 के प्रतिस्थापन स्तर से नीचे हैं [1]। लगभग सभी उच्च-आय वाले देशों में हाल के दशकों में प्रजनन दर गिरी है, और पीढ़ी-दर-पीढ़ी अधिक लोग निःसंतान रह रहे हैं [2]।",
+    "ideas": "पुराने आर्थिक सिद्धांतों का अनुमान था कि आय बढ़ने और अधिक महिलाओं के वेतन वाले काम करने पर प्रजनन दर गिरेगी [3]। उच्च-आय वाले देशों के बीच आय से यह संबंध अब सपाट हो गया है या कुछ मामलों में उलट गया है, और जिन देशों में अधिक महिलाएँ काम करती हैं वहाँ अब प्रजनन दर अधिक होने की प्रवृत्ति है [3]। एक नया मत यह है कि प्रजनन दर इस पर निर्भर करती है कि महिलाएँ करियर और परिवार को कितनी अच्छी तरह साथ निभा सकती हैं, जिसमें पारिवारिक नीति, सहयोगी पिता, अनुकूल सामाजिक मानदंड और लचीली नौकरियाँ मदद करती हैं [3]। दूसरा मत यह है कि काम, पालन-पोषण, लैंगिक भूमिकाओं और फुर्सत से जुड़े मानदंड बदलने से वयस्कों की प्राथमिकताएँ बदल गई हैं और माता-पिता बनने की जगह छोटी हो गई है [2]। जीव-विज्ञान पर भी बहस है: प्रजनन विशेषज्ञ कहते हैं कि गर्भधारण की क्षमता भी घट रही हो सकती है, पर वे यह भी बताते हैं कि इसके सबूत पूरी तरह अप्रत्यक्ष मापों पर टिके हैं [4]।",
+    "settle": "एक कमी गर्भधारण की क्षमता के प्रत्यक्ष सबूतों की है, क्योंकि बहुत कम अध्ययनों ने इसे लंबे समय तक देखा है [4]। पीढ़ी-दर-पीढ़ी जन्म गिनना भी महत्वपूर्ण है, और Kearney तथा Levine का तर्क है कि यह सालाना दरों से अधिक बताता है [2]। प्राकृतिक प्रयोग एक बार में एक संदिग्ध कारण को परख सकते हैं, जैसे अमेरिका के उन इलाकों की तुलना करना जहाँ शुरुआती iPhone इस्तेमाल हो सकते थे या नहीं हो सकते थे [6]। नीति के स्तर पर, जन्म बढ़ाने वाले उपायों का असर ऐतिहासिक रूप से सीमित रहा है, और आर्थिक प्रोत्साहनों का प्रभाव आम तौर पर थोड़े समय तक रहता है [4]। तीन साल से छोटे बच्चों के लिए किफ़ायती बाल-देखभाल का टिकाऊ प्रजनन दर से सबसे मज़बूत सकारात्मक संबंध दिखाई देता है [4]।",
+    "recent": "NPR द्वारा बताए गए 2026 के एक कार्य-पत्र का तर्क है कि 2007 में iPhone आने के बाद से अमेरिका की जन्म दर में आई गिरावट का एक-तिहाई से आधा हिस्सा स्मार्टफ़ोन के प्रसार से समझाया जा सकता है [6]। 2025 में 14 देशों के एक सर्वेक्षण में आधे से अधिक लोगों ने कहा कि आर्थिक कारण उन्हें मनचाही संख्या में बच्चे पैदा करने से रोकते हैं [5]।"
+   }
   },
   "pt": {
    "block": "As políticas familiares podem aumentar os nascimentos por um tempo, mas seu efeito de longo prazo sobre a fecundidade costuma ser limitado.",
@@ -48,7 +78,13 @@
    "leads": "Estudos sobre custo de moradia, trabalho e vida familiar, e mudança de normas.",
    "s": "Queda da natalidade",
    "t": "Por que as taxas de natalidade estão caindo quase em toda parte?",
-   "why": "Taxas de natalidade muito baixas aceleram o envelhecimento da população, o que pressiona as finanças públicas e as pensões e pode reduzir a força de trabalho. Compreender por que muitas famílias acabam por ser mais pequenas do que as pessoas desejavam ajudaria a conceber políticas mais eficazes."
+   "why": "Taxas de natalidade muito baixas aceleram o envelhecimento da população, o que pressiona as finanças públicas e as pensões e pode reduzir a força de trabalho. Compreender por que muitas famílias acabam por ser mais pequenas do que as pessoas desejavam ajudaria a conceber políticas mais eficazes.",
+   "detail": {
+    "state": "No mundo, a fecundidade é de 2,25 nascidos vivos por mulher, contra 3,31 em 1990 [1]. Mais da metade dos países e territórios está abaixo do nível de reposição de 2,1 [1]. Em quase todos os países de alta renda, a fecundidade caiu nas últimas décadas, e de geração em geração mais pessoas ficam sem filhos [2].",
+    "ideas": "Teorias econômicas mais antigas esperavam que a fecundidade caísse com o aumento da renda e com mais mulheres em trabalho remunerado [3]. Entre os países de alta renda, a relação com a renda se achatou ou, em alguns casos, se inverteu, e os países onde mais mulheres trabalham tendem hoje a ter fecundidade mais alta [3]. Uma visão mais recente é que a fecundidade depende de quão bem as mulheres conseguem conciliar carreira e família, com a ajuda de políticas familiares, pais participativos, normas favoráveis e empregos flexíveis [3]. Outra é que as prioridades dos adultos mudaram, com a parentalidade ocupando um lugar menor, à medida que mudaram as normas sobre trabalho, criação dos filhos, papéis de gênero e lazer [2]. A biologia também é debatida: especialistas em fertilidade dizem que a capacidade de conceber talvez também esteja diminuindo, mas observam que as evidências se baseiam inteiramente em medidas indiretas [4].",
+    "settle": "Uma peça que falta são evidências diretas sobre a capacidade de conceber, pois poucos estudos a acompanharam por longos períodos [4]. Contar os nascimentos geração por geração também importa, e Kearney e Levine argumentam que isso diz mais do que as taxas anuais [2]. Experimentos naturais podem testar uma causa suspeita de cada vez, por exemplo comparando áreas dos Estados Unidos onde os primeiros iPhones podiam ou não ser usados [6]. Quanto às políticas, as medidas pró-natalidade tiveram historicamente impacto limitado, e o efeito dos incentivos financeiros tende a ser passageiro [4]. Creches a preço acessível para crianças com menos de três anos parecem ter a ligação positiva mais forte com uma fecundidade sustentada [4].",
+    "recent": "Um artigo preliminar de 2026, noticiado pela rádio NPR, argumenta que a difusão dos smartphones poderia explicar entre um terço e metade da queda da natalidade nos Estados Unidos desde o surgimento do iPhone em 2007 [6]. Numa pesquisa de 2025 em 14 países, mais da metade das pessoas disse que questões econômicas as impediam de ter tantos filhos quanto queriam [5]."
+   }
   },
   "zh": {
    "block": "家庭政策可以在一段时间内提高出生数，但其对生育率的长期影响往往有限。",
@@ -56,7 +92,13 @@
    "leads": "对住房成本、工作与家庭生活以及观念变化的研究。",
    "s": "生育率下降",
    "t": "为什么几乎所有地方的生育率都在下降?",
-   "why": "极低的出生率会加速人口老龄化，给公共财政和养老金带来压力，并可能使劳动力减少。了解为什么许多家庭最终比人们期望的规模要小，将有助于制定更有效的政策。"
+   "why": "极低的出生率会加速人口老龄化，给公共财政和养老金带来压力，并可能使劳动力减少。了解为什么许多家庭最终比人们期望的规模要小，将有助于制定更有效的政策。",
+   "detail": {
+    "state": "全球生育率为每名妇女2.25个活产，低于1990年的3.31 [1]。一半以上的国家和地区低于2.1的更替水平 [1]。几乎所有高收入国家的生育率在近几十年都有所下降，而且一代代人中无子女者越来越多 [2]。",
+    "ideas": "较早的经济学理论预期，随着收入提高、更多女性从事有偿工作，生育率会下降 [3]。在高收入国家之间，生育率与收入的关系如今已经趋平，有些情况下甚至逆转，而女性就业较多的国家现在往往生育率更高 [3]。一种较新的观点认为，生育率取决于女性能否很好地兼顾事业与家庭，家庭政策、积极参与的父亲、支持性的社会规范和灵活的工作都有助于此 [3]。另一种观点认为，随着关于工作、育儿、性别角色和休闲的规范发生变化，成年人的优先事项已经转移，为人父母的分量变轻了 [2]。生物学因素也有争论：生殖医学专家认为受孕能力可能也在下降，但指出相关证据完全依赖间接指标 [4]。",
+    "settle": "缺失的一环是关于受孕能力的直接证据，因为很少有研究对它进行长期追踪 [4]。按世代统计生育也很重要，Kearney和Levine认为这比年度生育率更能说明问题 [2]。自然实验可以一次检验一个可疑原因，例如比较美国能够使用和不能使用早期iPhone的地区 [6]。在政策方面，鼓励生育的措施历来效果有限，经济激励的作用往往是短暂的 [4]。面向三岁以下儿童的可负担托育服务，似乎与持续的生育率有最强的正相关 [4]。",
+    "recent": "据NPR报道，一篇2026年的工作论文认为，自2007年iPhone问世以来美国出生率的下降，有三分之一到一半可能由智能手机的普及解释 [6]。在2025年一项覆盖14个国家的调查中，一半以上的人表示经济问题妨碍他们生育想要的子女数 [5]。"
+   }
   }
  },
  "links": [
@@ -71,9 +113,9 @@
    "u": "https://sdg.iisd.org/news/global-population-to-peak-this-century-world-population-prospects-2024/"
   },
   {
-   "t": "Fertility in High-Income Countries: Trends, Patterns, Determinants, and Consequences",
-   "ty": "reference",
-   "u": "https://www.iza.org/publications/dp/16500"
+   "t": "Why Is Fertility So Low in High Income Countries?",
+   "u": "https://nber.org/papers/w33989",
+   "ty": "reference"
   },
   {
    "t": "Policy responses to low fertility: How effective are they?",
@@ -90,6 +132,56 @@
    "hi": "जब लोग बताते हैं कि वे कितने बच्चे चाहते हैं, तो क्या यह एक सामान्य आदर्श होता है या अपने जीवन की असली योजना?",
    "pt": "Quando as pessoas dizem quantos filhos querem, isso é um ideal geral ou um plano real para a própria vida?",
    "zh": "当人们说出想要几个孩子时，这只是一种普遍的理想，还是对自己生活的真实计划？"
+  },
+  {
+   "en": "Is people's biological ability to have children also declining, or is the fall in births almost entirely due to choices and circumstances?",
+   "fr": "La capacité biologique à avoir des enfants diminue-t-elle aussi, ou la baisse des naissances tient-elle presque entièrement aux choix et aux circonstances ?",
+   "zh": "人类生育子女的生物学能力是否也在下降，还是出生减少几乎完全源于选择和处境？",
+   "es": "¿Está disminuyendo también la capacidad biológica de tener hijos, o la caída de los nacimientos se debe casi por completo a decisiones y circunstancias?",
+   "hi": "क्या बच्चे पैदा करने की जैविक क्षमता भी घट रही है, या जन्मों में गिरावट लगभग पूरी तरह चुनावों और परिस्थितियों के कारण है?",
+   "ar": "هل تتراجع أيضًا القدرة البيولوجية على الإنجاب، أم أن انخفاض الولادات يعود كله تقريبًا إلى الخيارات والظروف؟",
+   "pt": "A capacidade biológica de ter filhos também está diminuindo, ou a queda dos nascimentos se deve quase inteiramente a escolhas e circunstâncias?"
+  },
+  {
+   "en": "Which changes in norms about work, parenting, gender roles and leisure matter most for the fall in births?",
+   "fr": "Quels changements de normes sur le travail, l'éducation des enfants, les rôles de genre et les loisirs comptent le plus dans la baisse des naissances ?",
+   "zh": "在工作、育儿、性别角色和休闲方面，哪些规范变化对出生减少影响最大？",
+   "es": "¿Qué cambios en las normas sobre trabajo, crianza, roles de género y ocio pesan más en la caída de los nacimientos?",
+   "hi": "काम, पालन-पोषण, लैंगिक भूमिकाओं और फुर्सत से जुड़े मानदंडों के कौन-से बदलाव जन्मों में गिरावट के लिए सबसे अधिक मायने रखते हैं?",
+   "ar": "ما تغيّرات الأعراف المتعلقة بالعمل وتربية الأبناء وأدوار الجنسين ووقت الفراغ الأكثر أثرًا في انخفاض الولادات؟",
+   "pt": "Quais mudanças nas normas sobre trabalho, criação dos filhos, papéis de gênero e lazer pesam mais na queda dos nascimentos?"
+  }
+ ],
+ "dsrc": [
+  {
+   "t": "World Population Prospects 2024: Summary of Results",
+   "u": "https://population.un.org/wpp/assets/Files/WPP2024_Summary-of-Results.pdf",
+   "ty": "official"
+  },
+  {
+   "t": "Why Is Fertility So Low in High Income Countries?",
+   "u": "https://nber.org/papers/w33989",
+   "ty": "reference"
+  },
+  {
+   "t": "The Economics of Fertility: A New Era",
+   "u": "https://www.nber.org/papers/w29948",
+   "ty": "reference"
+  },
+  {
+   "t": "Addressing the biological and environmental dimensions of human reproductive decline",
+   "u": "https://www.frontiersin.org/journals/science/articles/10.3389/fsci.2026.1945383/full",
+   "ty": "study"
+  },
+  {
+   "t": "UNFPA report links falling birth rates to cost of living, sexist norms, fear of the future",
+   "u": "https://www.unfpa.org/press/unfpa-report-links-falling-birth-rates-cost-living-sexist-norms-fear-future",
+   "ty": "official"
+  },
+  {
+   "t": "Is the iPhone Birth Control?",
+   "u": "https://www.npr.org/2026/06/12/nx-s1-5851795/iphone-birth-rate-drop",
+   "ty": "press"
   }
  ]
 }

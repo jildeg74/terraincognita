@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "T",
  "i18n": {
   "ar": {
@@ -68,7 +68,7 @@
   {
    "t": "Price et al., Probabilistic weather forecasting with machine learning (Nature, 2024)",
    "ty": "study",
-   "u": "https://pubmed.ncbi.nlm.nih.gov/39633054/"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666454/"
   },
   {
    "t": "GenCast predicts weather and the risks of extreme conditions with state-of-the-art accuracy (Google DeepMind, 2024)",
@@ -99,6 +99,15 @@
    "hi": "कुछ दिनों के बाद तेज़ी से बढ़ने वाली अनिश्चितता को पूर्वानुमान सबसे अच्छी तरह कैसे बता सकते हैं?",
    "pt": "Como as previsões podem descrever melhor a incerteza que cresce rapidamente além de alguns dias?",
    "zh": "预报如何才能最好地描述几天之后迅速增大的不确定性？"
+  },
+  {
+   "en": "Is the limit of about two weeks fixed, or can much better starting conditions push useful forecasts further ahead?",
+   "fr": "La limite d'environ deux semaines est-elle fixe, ou de bien meilleures conditions initiales permettraient-elles des prévisions utiles plus lointaines ?",
+   "zh": "约两周的上限是固定不变的吗？还是说，好得多的初始条件能让有用的预报延伸得更远？",
+   "es": "¿Es fijo el límite de unas dos semanas, o unas condiciones iniciales mucho mejores permitirían pronósticos útiles más lejanos?",
+   "hi": "क्या लगभग दो सप्ताह की सीमा अटल है, या कहीं बेहतर प्रारंभिक स्थितियाँ उपयोगी पूर्वानुमानों को और आगे तक ले जा सकती हैं?",
+   "ar": "هل الحد البالغ نحو أسبوعين ثابت، أم يمكن لظروف ابتدائية أفضل بكثير أن تمدّ التنبؤات المفيدة إلى أبعد من ذلك؟",
+   "pt": "O limite de cerca de duas semanas é fixo, ou condições iniciais muito melhores podem levar previsões úteis mais longe?"
   }
  ]
 }

@@ -1,62 +1,104 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "M",
  "i18n": {
   "ar": {
-   "block": "لم يضع أحد لها أساسًا رياضيًا صارمًا.",
-   "known": "يستخدم الفيزيائيون هذه النظرية للقوة الشديدة بنجاح كبير، والتجارب تؤكدها.",
-   "leads": "الحسابات على الشبكة، ونظرية المجال الكمومي البنائية.",
+   "block": "لم تُبرهن فجوة الكتلة. ومن المرجح أن يتطلب برهانها فهماً أفضل لسلوك الحقل على المسافات الطويلة.",
+   "known": "يستخدم الفيزيائيون نظرية القوة الشديدة هذه بنجاح كبير، وتؤكدها التجارب. وفي أواخر 2026 أعلنت OpenAI برهاناً مدققاً بالحاسوب على أن النظرية موجودة رياضياً، ونشر عالما رياضيات استعانا بالذكاء الاصطناعي Claude بناءهما الخاص؛ أما فجوة الكتلة فلم تُبرهن بعد.",
+   "leads": "الحسابات على الشبكة، ونظرية الحقول الكمومية البنائية، والتحقق من البراهين الجديدة التي أنتجها الذكاء الاصطناعي وفهمها.",
    "s": "فجوة كتلة يانغ–ميلز",
    "t": "هل لنظرية يانغ–ميلز فجوة كتلة؟",
-   "why": "تقوم معظم فيزياء الجسيمات على نظرية يانغ–ميلز. ومن شأن البرهان أن يبيّن رياضيًا أن جسيماتها تمتلك كتلة رغم أن موجاتها الكلاسيكية تنتقل بسرعة الضوء، ويُتوقع أن يتطلب ذلك أفكارًا جديدة في الفيزياء والرياضيات معًا."
+   "why": "تقوم معظم فيزياء الجسيمات على نظرية يانغ–ميلز. ومن شأن البرهان أن يبيّن رياضيًا أن جسيماتها تمتلك كتلة رغم أن موجاتها الكلاسيكية تنتقل بسرعة الضوء، ويُتوقع أن يتطلب ذلك أفكارًا جديدة في الفيزياء والرياضيات معًا.",
+   "detail": {
+    "state": "تطلب المسألة الرسمية، التي صاغها آرثر جافي (Arthur Jaffe) وإدوارد ويتن (Edward Witten)، البرهنة على أنه لكل زمرة معايرة بسيطة متراصة توجد نظرية يانغ–ميلز كمومية في أربعة أبعاد ولها فجوة كتلة [1]. وتعني فجوة الكتلة أن كل حالة غير الفراغ لها على الأقل قدر ثابت موجب من الطاقة [1]. وتشجّع المحاكاة الحاسوبية الفيزيائيين بقوة على الاعتقاد بصحتها، لكن معهد كلاي للرياضيات لا يزال يعدّ المسألة غير محلولة [1][2].",
+    "ideas": "يضع أحد المسارات النظرية على شبكة ويدرس ما يحدث حين يتقلص تباعدها؛ وقد وسّع تاديوش بالابان (Tadeusz Balaban) هذا التحليل إلى أربعة أبعاد على طارة محدودة، لكن البناء لم يكتمل [1]. ويعمل مسار آخر مباشرة في نظام الاقتران القوي: فقد برهن Hao Shen وRongchan Zhu وXiangchan Zhu وجود فجوة كتلة على الشبكة للزمرتين SO(N) وSU(N) حين يكون وسيط الاقتران β صغيراً بما يكفي [3]. ويوسّع عمل أولي (preprint) لـ Shen من عام 2026 هذا المجال لنموذج شبكي متباين الخواص، في حين تبقى المسألة عند أي اقتران مفتوحة [4]. أما المسار الثالث، التكميم العشوائي، فيرى النظرية قياساً لامتغيراً لتطور عشوائي، وتغطي مراجعة لهذه الأعمال بعدين وثلاثة أبعاد، وهي حالات تُعد أبسط كثيراً من أربعة [5].",
+    "settle": "يجب على الحل الكامل أن يبني النظرية في أربعة أبعاد، وأن يبرهن الفجوة أيضاً [1]. فقد كتب جافي وويتن أن طرائق ذلك الوقت لم تكن توحي بكيفية الحصول على نهاية الحجم اللانهائي، وأنه يلزم أفكار جديدة لفجوة تصمد بانتظام مع ازدياد الحجم [1].",
+    "recent": "في 26 أكتوبر 2026 كتبت OpenAI أن عملها يتضمن برهاناً على وجود نظرية يانغ–ميلز البحتة، صيغ صورياً بمساعد البرهان Lean، وأن مجموعة يقودها الفيزيائي ديفيد غروس (David Gross) ستتولى رعايته [6]. واستخدم إيثان ساسمان (Ethan Sussman) وليفنت ألبوغه (Levent Alpöge) الذكاء الاصطناعي Claude لإنتاج بناء آخر نُشر في نوفمبر مع تدقيق بـ Lean [7]. وتذكر مجلة Quanta أن برهان OpenAI لم يحقق أي تقدم بشأن فجوة الكتلة، وأن البناء المنجز بمساعدة Claude لا يُثبت أن الحقل وحيد على المسافات الطويلة [7]."
+   }
   },
   "en": {
-   "block": "No one has given it a rigorous mathematical foundation.",
-   "known": "Physicists use this theory of the strong force with great success, and experiments confirm it.",
-   "leads": "Lattice computations, constructive quantum field theory.",
+   "block": "The mass gap has not been proved. Proving it will likely require a better understanding of how the field behaves over long distances.",
+   "known": "Physicists use this theory of the strong force with great success, and experiments confirm it. In late 2026, OpenAI announced a computer-checked proof that the theory exists mathematically, and two mathematicians using the AI Claude released their own construction; the mass gap is still unproved.",
+   "leads": "Lattice computations, constructive quantum field theory, checking and understanding the new AI-produced proofs.",
    "s": "Yang–Mills mass gap",
    "t": "Does Yang–Mills theory have a mass gap?",
-   "why": "Yang–Mills theory underpins most of particle physics. A proof would show mathematically that its particles have mass, even though its classical waves travel at light speed; this is expected to require new ideas in both physics and mathematics."
+   "why": "Yang–Mills theory underpins most of particle physics. A proof would show mathematically that its particles have mass, even though its classical waves travel at light speed; this is expected to require new ideas in both physics and mathematics.",
+   "detail": {
+    "state": "The official problem, written by Arthur Jaffe and Edward Witten, asks for a proof that for any compact simple gauge group, a quantum Yang–Mills theory exists in four dimensions and has a mass gap [1]. A mass gap means that every state other than the empty vacuum has at least some fixed positive amount of energy [1]. Computer simulations strongly encourage physicists to believe in it, but the Clay Mathematics Institute still lists the problem as unsolved [1][2].",
+    "ideas": "One route puts the theory on a lattice and studies what happens as the spacing shrinks; Tadeusz Balaban extended this analysis to four dimensions on a finite torus, but the construction was not completed [1]. Another works directly with strong coupling: Hao Shen, Rongchan Zhu and Xiangchan Zhu proved a mass gap on the lattice for the groups SO(N) and SU(N) when the coupling parameter β is small enough [3]. A 2026 preprint by Shen widens the range for an anisotropic lattice model, while the problem at arbitrary couplings remains open [4]. A third route, stochastic quantisation, views the theory as the invariant measure of a random evolution, and a review of this work covers two and three dimensions, which are considered substantially simpler than four [5].",
+    "settle": "A full solution must both construct the theory in four dimensions and prove the gap [1]. Jaffe and Witten wrote that the methods of the time did not suggest how to obtain the infinite-volume limit, and that new ideas were needed for a gap that holds uniformly as the volume grows [1].",
+    "recent": "On 26 October 2026, OpenAI wrote that its work includes a proof of the existence of pure Yang–Mills theory, formalised in the Lean proof assistant, and that a group led by physicist David Gross would shepherd it [6]. Ethan Sussman and Levent Alpöge used the AI Claude to produce another construction, posted in November with a Lean check [7]. Quanta Magazine reports that OpenAI's proof made no progress on the mass gap, and that the Claude-assisted one does not show the field is unique over long distances [7]."
+   }
   },
   "es": {
-   "block": "Nadie le ha dado una base matemática rigurosa.",
-   "known": "Los físicos usan con gran éxito esta teoría de la fuerza fuerte, y los experimentos la confirman.",
-   "leads": "Cálculos en red, teoría cuántica de campos constructiva.",
+   "block": "El salto de masa no se ha demostrado. Para demostrarlo probablemente habrá que entender mejor cómo se comporta el campo a grandes distancias.",
+   "known": "Los físicos usan con gran éxito esta teoría de la interacción fuerte, y los experimentos la confirman. A finales de 2026, OpenAI anunció una demostración verificada por ordenador de que la teoría existe matemáticamente, y dos matemáticos con ayuda de la IA Claude publicaron su propia construcción; el salto de masa sigue sin demostrarse.",
+   "leads": "Cálculos en retícula, teoría constructiva de campos cuánticos, revisión y comprensión de las nuevas demostraciones producidas por IA.",
    "s": "Salto de masa de Yang–Mills",
    "t": "¿Tiene la teoría de Yang–Mills un salto de masa?",
-   "why": "La teoría de Yang–Mills sustenta la mayor parte de la física de partículas. Una demostración mostraría matemáticamente que sus partículas tienen masa, aunque sus ondas clásicas viajen a la velocidad de la luz; se espera que esto requiera ideas nuevas tanto en física como en matemáticas."
+   "why": "La teoría de Yang–Mills sustenta la mayor parte de la física de partículas. Una demostración mostraría matemáticamente que sus partículas tienen masa, aunque sus ondas clásicas viajen a la velocidad de la luz; se espera que esto requiera ideas nuevas tanto en física como en matemáticas.",
+   "detail": {
+    "state": "El problema oficial, redactado por Arthur Jaffe y Edward Witten, pide demostrar que, para todo grupo gauge compacto simple, existe una teoría cuántica de Yang–Mills en cuatro dimensiones y que tiene un salto de masa [1]. Un salto de masa significa que todo estado distinto del vacío tiene al menos cierta cantidad fija y positiva de energía [1]. Las simulaciones por ordenador animan con fuerza a los físicos a creer en él, pero el Instituto Clay sigue considerando el problema sin resolver [1][2].",
+    "ideas": "Una vía coloca la teoría en una retícula y estudia qué ocurre cuando el espaciado se reduce; Tadeusz Balaban extendió este análisis a cuatro dimensiones en un toro finito, pero la construcción no se completó [1]. Otra trabaja directamente con acoplamiento fuerte: Hao Shen, Rongchan Zhu y Xiangchan Zhu demostraron un salto de masa en la retícula para los grupos SO(N) y SU(N) cuando el parámetro de acoplamiento β es suficientemente pequeño [3]. Un preprint de Shen de 2026 amplía ese rango para un modelo reticular anisótropo, mientras el problema con acoplamientos arbitrarios sigue abierto [4]. Una tercera vía, la cuantización estocástica, ve la teoría como la medida invariante de una evolución aleatoria, y una revisión de estos trabajos abarca dos y tres dimensiones, consideradas bastante más sencillas que cuatro [5].",
+    "settle": "Una solución completa debe a la vez construir la teoría en cuatro dimensiones y demostrar el salto [1]. Jaffe y Witten escribieron que los métodos de entonces no sugerían cómo obtener el límite de volumen infinito, y que se necesitaban ideas nuevas para un salto que se mantenga uniformemente al crecer el volumen [1].",
+    "recent": "El 26 de octubre de 2026, OpenAI escribió que su trabajo incluye una demostración de la existencia de la teoría de Yang–Mills pura, formalizada con el asistente de pruebas Lean, y que un grupo dirigido por el físico David Gross se encargaría de acompañarla [6]. Ethan Sussman y Levent Alpöge usaron la IA Claude para producir otra construcción, publicada en noviembre con verificación en Lean [7]. Según Quanta Magazine, la demostración de OpenAI no avanzó nada sobre el salto de masa, y la asistida por Claude no demuestra que el campo sea único a grandes distancias [7]."
+   }
   },
   "fr": {
-   "block": "Personne n'a pu lui donner un fondement mathématique rigoureux.",
-   "known": "Les physiciens utilisent cette théorie de l'interaction forte avec grand succès, et les expériences la confirment.",
-   "leads": "Calculs sur réseau, théorie quantique des champs constructive.",
+   "block": "Le « mass gap » n'est pas démontré. Le démontrer exigera sans doute de mieux comprendre le comportement du champ sur de grandes distances.",
+   "known": "Les physiciens utilisent cette théorie de l'interaction forte avec grand succès et les expériences la confirment. Fin 2026, OpenAI a annoncé une preuve vérifiée par ordinateur que la théorie existe mathématiquement, et deux mathématiciens aidés de l'IA Claude ont publié leur propre construction ; le « mass gap » n'est toujours pas démontré.",
+   "leads": "Calculs sur réseau, théorie constructive des champs quantiques, vérification et compréhension des nouvelles preuves produites par IA.",
    "s": "Yang-Mills",
    "t": "La théorie de Yang-Mills possède-t-elle un « trou de masse » ?",
-   "why": "La théorie de Yang–Mills sous-tend la majeure partie de la physique des particules. Une preuve montrerait mathématiquement que ses particules ont une masse, alors que ses ondes classiques voyagent à la vitesse de la lumière ; cela devrait exiger des idées nouvelles en physique comme en mathématiques."
+   "why": "La théorie de Yang–Mills sous-tend la majeure partie de la physique des particules. Une preuve montrerait mathématiquement que ses particules ont une masse, alors que ses ondes classiques voyagent à la vitesse de la lumière ; cela devrait exiger des idées nouvelles en physique comme en mathématiques.",
+   "detail": {
+    "state": "Le problème officiel, rédigé par Arthur Jaffe et Edward Witten, demande de prouver que, pour tout groupe de jauge compact simple, une théorie de Yang–Mills quantique existe en quatre dimensions et possède un « mass gap » [1]. Un « mass gap » signifie que tout état autre que le vide a au moins une certaine quantité d'énergie strictement positive, fixée [1]. Des simulations sur ordinateur encouragent fortement les physiciens à y croire, mais l'Institut Clay classe toujours le problème comme non résolu [1][2].",
+    "ideas": "Une voie place la théorie sur un réseau et étudie ce qui se passe quand le pas se réduit ; Tadeusz Balaban a étendu cette analyse à quatre dimensions sur un tore fini, mais la construction n'a pas été achevée [1]. Une autre travaille directement à couplage fort : Hao Shen, Rongchan Zhu et Xiangchan Zhu ont prouvé un « mass gap » sur réseau pour les groupes SO(N) et SU(N) quand le paramètre de couplage β est assez petit [3]. Une prépublication de Shen de 2026 élargit ce domaine pour un modèle sur réseau anisotrope, alors que le problème à couplage quelconque reste ouvert [4]. Une troisième voie, la quantification stochastique, voit la théorie comme la mesure invariante d'une évolution aléatoire, et une revue de ces travaux porte sur deux et trois dimensions, jugées nettement plus simples que quatre [5].",
+    "settle": "Une solution complète doit à la fois construire la théorie en quatre dimensions et prouver le « gap » [1]. Jaffe et Witten écrivaient que les méthodes d'alors ne suggéraient pas comment obtenir la limite de volume infini, et qu'il fallait des idées nouvelles pour un « gap » qui tienne uniformément quand le volume grandit [1].",
+    "recent": "Le 26 octobre 2026, OpenAI a écrit que ses travaux comprennent une preuve de l'existence de la théorie de Yang–Mills pure, formalisée avec l'assistant de preuve Lean, et qu'un groupe dirigé par le physicien David Gross en assurerait l'accompagnement [6]. Ethan Sussman et Levent Alpöge ont utilisé l'IA Claude pour produire une autre construction, mise en ligne en novembre avec une vérification Lean [7]. Selon Quanta Magazine, la preuve d'OpenAI n'a fait aucun progrès sur le « mass gap », et celle aidée par Claude ne montre pas que le champ est unique sur les grandes distances [7]."
+   }
   },
   "hi": {
-   "block": "किसी ने इसे कठोर गणितीय आधार नहीं दिया है।",
-   "known": "भौतिक विज्ञानी प्रबल बल के इस सिद्धांत का बड़ी सफलता से उपयोग करते हैं, और प्रयोग इसकी पुष्टि करते हैं।",
-   "leads": "लैटिस गणनाएँ, रचनात्मक क्वांटम क्षेत्र सिद्धांत।",
+   "block": "द्रव्यमान अंतराल सिद्ध नहीं हुआ है। इसे सिद्ध करने के लिए शायद यह बेहतर समझना होगा कि लंबी दूरियों पर क्षेत्र कैसा व्यवहार करता है।",
+   "known": "भौतिक विज्ञानी प्रबल बल के इस सिद्धांत का बड़ी सफलता से उपयोग करते हैं और प्रयोग इसकी पुष्टि करते हैं। 2026 के अंत में OpenAI ने कंप्यूटर से जाँची गई एक उपपत्ति की घोषणा की कि यह सिद्धांत गणितीय रूप से अस्तित्व में है, और AI Claude की मदद से दो गणितज्ञों ने अपनी अलग रचना जारी की; द्रव्यमान अंतराल अब भी सिद्ध नहीं हुआ है।",
+   "leads": "जालक (lattice) गणनाएँ, रचनात्मक क्वांटम क्षेत्र सिद्धांत, और AI से बनी नई उपपत्तियों की जाँच और समझ।",
    "s": "यांग-मिल्स मास गैप",
    "t": "क्या यांग-मिल्स सिद्धांत में मास गैप है?",
-   "why": "यांग–मिल्स सिद्धांत अधिकांश कण भौतिकी का आधार है। एक प्रमाण गणितीय रूप से दिखाएगा कि इसके कणों में द्रव्यमान होता है, भले ही इसकी शास्त्रीय तरंगें प्रकाश की गति से चलती हैं; इसके लिए भौतिकी और गणित दोनों में नए विचारों की ज़रूरत पड़ने की उम्मीद है।"
+   "why": "यांग–मिल्स सिद्धांत अधिकांश कण भौतिकी का आधार है। एक प्रमाण गणितीय रूप से दिखाएगा कि इसके कणों में द्रव्यमान होता है, भले ही इसकी शास्त्रीय तरंगें प्रकाश की गति से चलती हैं; इसके लिए भौतिकी और गणित दोनों में नए विचारों की ज़रूरत पड़ने की उम्मीद है।",
+   "detail": {
+    "state": "आर्थर जैफ़े (Arthur Jaffe) और एडवर्ड विटेन (Edward Witten) द्वारा लिखी आधिकारिक समस्या यह सिद्ध करने को कहती है कि हर सघन सरल गेज समूह के लिए चार आयामों में क्वांटम यांग–मिल्स सिद्धांत मौजूद है और उसमें द्रव्यमान अंतराल है [1]। द्रव्यमान अंतराल का अर्थ है कि निर्वात के अलावा हर अवस्था में कम से कम एक निश्चित धनात्मक ऊर्जा होती है [1]। कंप्यूटर सिमुलेशन भौतिकविदों को इस पर विश्वास करने का मज़बूत आधार देते हैं, पर क्ले गणित संस्थान अब भी इस समस्या को अनसुलझा मानता है [1][2]।",
+    "ideas": "एक रास्ता सिद्धांत को जालक पर रखकर देखता है कि जालक की दूरी घटने पर क्या होता है; ताडेउश बलाबान (Tadeusz Balaban) ने इस विश्लेषण को परिमित टोरस पर चार आयामों तक बढ़ाया, पर रचना पूरी नहीं हुई थी [1]। दूसरा रास्ता सीधे प्रबल युग्मन पर काम करता है: Hao Shen, Rongchan Zhu और Xiangchan Zhu ने सिद्ध किया कि युग्मन प्राचल β काफ़ी छोटा हो तो SO(N) और SU(N) समूहों के जालक सिद्धांत में द्रव्यमान अंतराल होता है [3]। Shen का 2026 का एक प्रीप्रिंट एक विषमदैशिक जालक मॉडल के लिए इस सीमा को बढ़ाता है, जबकि मनमाने युग्मन पर समस्या अब भी खुली है [4]। तीसरा रास्ता, स्टोकैस्टिक क्वांटाइज़ेशन, सिद्धांत को एक यादृच्छिक विकास के अपरिवर्ती माप के रूप में देखता है, और इस काम की एक समीक्षा दो और तीन आयामों को लेती है, जिन्हें चार से काफ़ी सरल माना जाता है [5]।",
+    "settle": "पूरा हल वह होगा जो सिद्धांत को चार आयामों में रचे, और साथ ही अंतराल को भी सिद्ध करे [1]। जैफ़े और विटेन ने लिखा था कि उस समय की विधियाँ यह नहीं सुझाती थीं कि अनंत-आयतन सीमा कैसे पाई जाए, और आयतन बढ़ने पर समान रूप से टिके रहने वाले अंतराल के लिए नए विचार चाहिए [1]।",
+    "recent": "26 अक्टूबर 2026 को OpenAI ने लिखा कि उसके काम में शुद्ध यांग–मिल्स सिद्धांत के अस्तित्व की उपपत्ति शामिल है, जिसे Lean प्रूफ़ असिस्टेंट में औपचारिक रूप दिया गया है, और भौतिकविद डेविड ग्रॉस (David Gross) के नेतृत्व वाला एक समूह इसकी देखरेख करेगा [6]। एथन ससमैन (Ethan Sussman) और लेवेंट आल्पोगे (Levent Alpöge) ने AI Claude की मदद से एक और रचना बनाई, जो Lean जाँच के साथ नवंबर में जारी हुई [7]। Quanta Magazine के अनुसार OpenAI की उपपत्ति ने द्रव्यमान अंतराल पर कोई प्रगति नहीं की, और Claude की मदद वाली रचना यह नहीं दिखाती कि लंबी दूरियों पर क्षेत्र अद्वितीय है [7]।"
+   }
   },
   "pt": {
-   "block": "Ninguém lhe deu uma base matemática rigorosa.",
-   "known": "Os físicos usam essa teoria da força forte com grande sucesso, e os experimentos a confirmam.",
-   "leads": "Cálculos em rede, teoria quântica de campos construtiva.",
+   "block": "O gap de massa não foi provado. Prová-lo provavelmente exigirá entender melhor como o campo se comporta em grandes distâncias.",
+   "known": "Os físicos usam com grande sucesso esta teoria da força forte, e os experimentos a confirmam. No fim de 2026, a OpenAI anunciou uma prova verificada por computador de que a teoria existe matematicamente, e dois matemáticos com ajuda da IA Claude divulgaram sua própria construção; o gap de massa continua sem prova.",
+   "leads": "Cálculos em rede, teoria construtiva de campos quânticos, verificação e compreensão das novas provas produzidas por IA.",
    "s": "Lacuna de massa de Yang–Mills",
    "t": "A teoria de Yang–Mills tem uma lacuna de massa?",
-   "why": "A teoria de Yang–Mills sustenta a maior parte da física de partículas. Uma prova mostraria matematicamente que as suas partículas têm massa, embora as suas ondas clássicas viajem à velocidade da luz; espera-se que isso exija ideias novas tanto em física como em matemática."
+   "why": "A teoria de Yang–Mills sustenta a maior parte da física de partículas. Uma prova mostraria matematicamente que as suas partículas têm massa, embora as suas ondas clássicas viajem à velocidade da luz; espera-se que isso exija ideias novas tanto em física como em matemática.",
+   "detail": {
+    "state": "O problema oficial, escrito por Arthur Jaffe e Edward Witten, pede a prova de que, para todo grupo de gauge compacto simples, existe uma teoria quântica de Yang–Mills em quatro dimensões e que ela tem um gap de massa [1]. Um gap de massa significa que todo estado diferente do vácuo tem pelo menos certa quantidade fixa e positiva de energia [1]. Simulações em computador incentivam fortemente os físicos a acreditar nele, mas o Instituto Clay ainda classifica o problema como não resolvido [1][2].",
+    "ideas": "Um caminho coloca a teoria numa rede e estuda o que acontece quando o espaçamento diminui; Tadeusz Balaban estendeu essa análise a quatro dimensões num toro finito, mas a construção não foi concluída [1]. Outro trabalha diretamente com acoplamento forte: Hao Shen, Rongchan Zhu e Xiangchan Zhu provaram um gap de massa na rede para os grupos SO(N) e SU(N) quando o parâmetro de acoplamento β é suficientemente pequeno [3]. Um preprint de Shen de 2026 amplia esse intervalo para um modelo de rede anisotrópico, enquanto o problema com acoplamentos arbitrários continua em aberto [4]. Um terceiro caminho, a quantização estocástica, vê a teoria como a medida invariante de uma evolução aleatória, e uma revisão desses trabalhos cobre duas e três dimensões, consideradas bem mais simples que quatro [5].",
+    "settle": "Uma solução completa precisa ao mesmo tempo construir a teoria em quatro dimensões e provar o gap [1]. Jaffe e Witten escreveram que os métodos da época não sugeriam como obter o limite de volume infinito, e que eram necessárias ideias novas para um gap que se mantenha uniformemente quando o volume aumenta [1].",
+    "recent": "Em 26 de outubro de 2026, a OpenAI escreveu que seu trabalho inclui uma prova da existência da teoria de Yang–Mills pura, formalizada no assistente de provas Lean, e que um grupo liderado pelo físico David Gross iria acompanhá-la [6]. Ethan Sussman e Levent Alpöge usaram a IA Claude para produzir outra construção, publicada em novembro com verificação em Lean [7]. Segundo a Quanta Magazine, a prova da OpenAI não fez nenhum progresso no gap de massa, e a assistida pelo Claude não mostra que o campo é único em grandes distâncias [7]."
+   }
   },
   "zh": {
-   "block": "还没有人为它建立严格的数学基础。",
-   "known": "物理学家非常成功地运用这一强力理论,实验也证实了它。",
-   "leads": "格点计算,构造性量子场论。",
+   "block": "质量间隙尚未得到证明。要证明它，很可能需要对场在长距离上的行为有更深入的理解。",
+   "known": "物理学家非常成功地运用这一强相互作用理论，实验也证实了它。2026年末，OpenAI 宣布了一个经计算机验证的证明，表明该理论在数学上存在；两位使用人工智能 Claude 的数学家也发布了自己的构造。质量间隙仍未得到证明。",
+   "leads": "格点计算、构造性量子场论，以及核查和理解由人工智能给出的新证明。",
    "s": "杨-米尔斯质量间隙",
    "t": "杨-米尔斯理论存在质量间隙吗?",
-   "why": "杨–米尔斯理论是大部分粒子物理学的基础。一个证明将从数学上表明，尽管其经典波以光速传播，它的粒子却具有质量；预计这需要物理学和数学两方面的新思想。"
+   "why": "杨–米尔斯理论是大部分粒子物理学的基础。一个证明将从数学上表明，尽管其经典波以光速传播，它的粒子却具有质量；预计这需要物理学和数学两方面的新思想。",
+   "detail": {
+    "state": "由阿瑟·贾菲（Arthur Jaffe）和爱德华·威滕（Edward Witten）撰写的官方问题要求证明：对任意紧单规范群，四维量子杨–米尔斯理论存在且具有质量间隙 [1]。质量间隙是指除真空以外的任何状态都至少具有某个固定的正能量 [1]。计算机模拟使物理学家有充分理由相信它成立，但克雷数学研究所仍将该问题列为未解决 [1][2]。",
+    "ideas": "一条途径是把理论放在格点上，研究格距缩小时会发生什么；塔德乌什·巴拉班（Tadeusz Balaban）把这种分析推广到有限环面上的四维情形，但构造并未完成 [1]。另一条途径直接研究强耦合：Hao Shen、Rongchan Zhu 和 Xiangchan Zhu 证明，当耦合参数 β 足够小时，SO(N) 和 SU(N) 群的格点理论具有质量间隙 [3]。Shen 在2026年的一篇预印本中，在各向异性格点模型里扩大了这一范围，而任意耦合下的问题仍未解决 [4]。第三条途径是随机量子化，把理论看作某个随机演化的不变测度；一篇相关综述涵盖二维和三维，这两种情形被认为比四维简单得多 [5]。",
+    "settle": "完整的解答必须既在四维中构造出该理论，又证明间隙的存在 [1]。贾菲和威滕写道，当时的方法并未提示如何得到无穷体积极限，而要让间隙在体积增大时一致成立，还需要新的思想 [1]。",
+    "recent": "2026年10月26日，OpenAI 写道，其工作包含纯杨–米尔斯理论存在性的证明（已用 Lean 证明助手形式化），并表示由物理学家戴维·格罗斯（David Gross）领导的小组将负责跟进指导 [6]。伊森·萨斯曼（Ethan Sussman）与列文特·阿尔珀格（Levent Alpöge）借助人工智能 Claude 给出了另一个构造，于11月发布并附有 Lean 验证 [7]。据《量子杂志》（Quanta Magazine）报道，OpenAI 的证明在质量间隙上没有任何进展，而借助 Claude 的构造未证明该场在长距离上是唯一的 [7]。"
+   }
   }
  },
  "links": [
@@ -69,17 +111,27 @@
    "t": "Yang-Mills & the Mass Gap (Clay Mathematics Institute)",
    "ty": "reference",
    "u": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+  },
+  {
+   "t": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem (Quanta Magazine, 2026)",
+   "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "ty": "press"
+  },
+  {
+   "t": "Working with academic communities to build scientific understanding (OpenAI, 2026)",
+   "u": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+   "ty": "company"
   }
  ],
  "sub": [
   {
-   "ar": "هل يمكن بناء نظرية يانغ–ميلز الكمومية بصرامة في زمكان رباعي الأبعاد؟ لا يوجد حتى الآن أي مثال كامل لنظرية معيارية كمومية.",
-   "en": "Can quantum Yang–Mills theory be built rigorously in four-dimensional spacetime? No complete example of a quantum gauge theory exists yet.",
-   "es": "¿Se puede construir rigurosamente la teoría cuántica de Yang–Mills en un espacio-tiempo de cuatro dimensiones? Aún no existe ningún ejemplo completo de teoría gauge cuántica.",
-   "fr": "Peut-on construire rigoureusement la théorie quantique de Yang–Mills dans un espace-temps à quatre dimensions ? Il n'existe encore aucun exemple complet de théorie de jauge quantique.",
-   "hi": "क्या क्वांटम यांग–मिल्स सिद्धांत को चार-आयामी दिक्-काल में कठोर गणितीय रूप से बनाया जा सकता है? अभी तक क्वांटम गेज सिद्धांत का कोई पूर्ण उदाहरण नहीं है।",
-   "pt": "É possível construir rigorosamente a teoria quântica de Yang–Mills num espaço-tempo de quatro dimensões? Ainda não existe nenhum exemplo completo de teoria de gauge quântica.",
-   "zh": "量子杨–米尔斯理论能否在四维时空中被严格构造？目前还没有任何完整的量子规范理论实例。"
+   "en": "Will the new computer-checked constructions hold up, and is the theory they build unique over long distances?",
+   "fr": "Les nouvelles constructions vérifiées par ordinateur tiendront-elles, et la théorie qu'elles construisent est-elle unique sur les grandes distances ?",
+   "zh": "这些经计算机验证的新构造能否经得起检验？它们构造出的理论在长距离上是否唯一？",
+   "es": "¿Resistirán las nuevas construcciones verificadas por ordenador, y es única a grandes distancias la teoría que construyen?",
+   "hi": "क्या कंप्यूटर से जाँची गई ये नई रचनाएँ टिकेंगी, और क्या इनसे बना सिद्धांत लंबी दूरियों पर अद्वितीय है?",
+   "ar": "هل ستصمد عمليات البناء الجديدة المدققة بالحاسوب، وهل النظرية التي تبنيها وحيدة على المسافات الطويلة؟",
+   "pt": "As novas construções verificadas por computador vão se sustentar, e a teoria que elas constroem é única em grandes distâncias?"
   },
   {
    "ar": "لماذا الكواركات محصورة، بحيث لا تُرى أبدًا منفردة؟",
@@ -98,6 +150,43 @@
    "hi": "जब जालक (लैटिस) की दूरी शून्य की ओर घटती है (सातत्य सीमा), तो क्या सिद्धांत के जालक संस्करण की कोई उचित सीमा होती है?",
    "pt": "A versão em rede da teoria tem um limite adequado quando o espaçamento da rede tende a zero (o limite do contínuo)?",
    "zh": "当格距缩小到零时（连续极限），该理论的格点版本是否有恰当的极限？"
+  }
+ ],
+ "dsrc": [
+  {
+   "t": "Quantum Yang–Mills Theory (Arthur Jaffe and Edward Witten, official problem description)",
+   "u": "https://www.claymath.org/wp-content/uploads/2022/06/yangmills.pdf",
+   "ty": "reference"
+  },
+  {
+   "t": "Yang-Mills & the Mass Gap (Clay Mathematics Institute)",
+   "ty": "reference",
+   "u": "https://www.claymath.org/millennium/yang-mills-the-maths-gap/"
+  },
+  {
+   "t": "A stochastic analysis approach to lattice Yang–Mills at strong coupling (Shen, Zhu and Zhu)",
+   "u": "https://arxiv.org/pdf/2204.12737",
+   "ty": "preprint"
+  },
+  {
+   "t": "Anisotropic lattice Yang-Mills: mass gap at semi-strong couplings (Hao Shen)",
+   "u": "https://arxiv.org/abs/2611.39042",
+   "ty": "preprint"
+  },
+  {
+   "t": "Stochastic quantisation of Yang-Mills (Ilya Chevyrev)",
+   "u": "https://arxiv.org/pdf/2202.13359",
+   "ty": "preprint"
+  },
+  {
+   "t": "Working with academic communities to build scientific understanding (OpenAI, 2026)",
+   "u": "https://openai.com/index/building-scientific-understanding-with-academic-communities/",
+   "ty": "company"
+  },
+  {
+   "t": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem (Quanta Magazine, 2026)",
+   "u": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/",
+   "ty": "press"
   }
  ]
 }

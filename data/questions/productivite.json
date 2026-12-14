@@ -1,62 +1,104 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "H",
  "i18n": {
   "ar": {
    "block": "مشكلات القياس، واحتمال أن الأفكار الجديدة أصبحت أصعب منالًا.",
-   "known": "تباطأ نمو الإنتاجية منذ منتصف العقد الأول من الألفية الثالثة، في الولايات المتحدة وفي عشرات البلدان الأخرى.",
+   "known": "تباطأ نمو الإنتاجية منذ منتصف العقد الأول من الألفية الثالثة، في الولايات المتحدة وفي عشرات البلدان الأخرى. أما في الولايات المتحدة، فقد كان النمو في الدورة الاقتصادية التي بدأت أواخر 2019 أسرع منه في الدورة السابقة.",
    "leads": "الذكاء الاصطناعي بوصفه تقنية عامة الأغراض، وإصلاحات تسرّع البناء والبحث.",
    "s": "تباطؤ الإنتاجية",
    "t": "لماذا تباطأ نمو الإنتاجية في الدول الغنية؟",
-   "why": "ينشأ النمو الاقتصادي من ابتكار الناس لأفكار جديدة. ومعرفة لماذا تباطأ نمو الإنتاجية، وهل أصبح العثور على الأفكار أصعب، ستساعد على تبيّن حجم الجهد البحثي اللازم لكي تواصل الاقتصادات نموها."
+   "why": "ينشأ النمو الاقتصادي من ابتكار الناس لأفكار جديدة. ومعرفة لماذا تباطأ نمو الإنتاجية، وهل أصبح العثور على الأفكار أصعب، ستساعد على تبيّن حجم الجهد البحثي اللازم لكي تواصل الاقتصادات نموها.",
+   "detail": {
+    "state": "تربط إنتاجية العمل ما ينتجه الاقتصاد بالوقت المبذول في العمل [1]. وفي الولايات المتحدة تباطأ نموها المقيس منذ عام 2004، كما حدث تباطؤ في عشرات البلدان الأخرى [2]. وتخلص مراجعة للاقتصادات المتقدمة إلى أن السبب المباشر للتباطؤ الذي بدأ في منتصف العقد الأول من القرن الحالي، في الولايات المتحدة وكبرى البلدان الأوروبية، هو تباطؤ نمو الإنتاجية الكلية لعوامل الإنتاج [3].",
+    "ideas": "من التفسيرات أن الإحصاءات تغفل قيمة السلع الرقمية الجديدة، لكن Chad Syverson وجد أن هذه الفكرة تواجه عقبات جدية في البيانات [2]. فحجم التباطؤ لا علاقة له بمدى استهلاك البلدان لتكنولوجيا المعلومات أو إنتاجها، وتقديرات القيمة الرقمية غير المحسوبة أقل بكثير من الإنتاج المفقود [2]. ويرى رأي آخر أن العثور على الأفكار يزداد صعوبة: فالجهد البحثي يرتفع بشدة بينما تتراجع إنتاجية البحث [4]. ويرى Ufuk Akcigit وSina Ates أن ضعف انتشار المعرفة من الشركات الرائدة إلى الشركات اللاحقة هو المحرك الرئيسي لتراجع حيوية قطاع الأعمال الأمريكي، بما في ذلك اتساع فجوة الإنتاجية بينها [5].",
+    "settle": "من الاختبارات الأساسية التوقيت: هل جاء التباطؤ من صدمة الأزمة المالية العالمية، أم من اتجاهات كانت تتباطأ من قبل [3]؟ ويصعب التمييز بينهما، وإن كان بدء التباطؤ الأمريكي قبل الركود يشير إلى دور مهم لتباطؤ مشترك في الاتجاهات [3]. وفي شأن الذكاء الاصطناعي، تجد ورقة عمل من عام 2026 أن مكاسب الإنتاجية التي يشعر بها المديرون أكبر من المكاسب المقيسة، ربما لأن الإيرادات تأتي لاحقًا [6].",
+    "recent": "تُظهر أرقام أمريكية نُشرت في ديسمبر 2026 أن إنتاجية العمل في قطاع الأعمال غير الزراعي تنمو بنسبة 2.3% سنويًا منذ أواخر 2019 [1]. وهذا أعلى من نسبة 1.5% في الدورة الاقتصادية السابقة، من أواخر 2007 إلى أواخر 2019، وقريب من المعدل الطويل الأمد البالغ 2.2% منذ 1947 [1]. وفي استطلاع شمل قرابة 750 من مديري الشركات، كانت مكاسب إنتاجية العمل من الذكاء الاصطناعي إيجابية، وأكبرها في الخدمات عالية المهارة والتمويل، ومن المتوقع أن تتعزز في 2026 [6]."
+   }
   },
   "en": {
    "block": "Measurement problems and the possibility that new ideas are getting harder to find.",
-   "known": "Productivity growth has slowed since the mid-2000s, in the United States and in dozens of other countries.",
+   "known": "Productivity growth has slowed since the mid-2000s, in the United States and in dozens of other countries. In the United States, it has been faster in the business cycle that began in late 2019 than in the one before.",
    "leads": "AI as a general-purpose technology, reforms that speed up building and research.",
    "s": "Productivity slowdown",
    "t": "Why has productivity growth slowed in rich countries?",
-   "why": "Economic growth comes from people creating new ideas. Knowing why productivity growth slowed, and whether ideas are getting harder to find, would help show how much research effort is needed to keep economies growing."
+   "why": "Economic growth comes from people creating new ideas. Knowing why productivity growth slowed, and whether ideas are getting harder to find, would help show how much research effort is needed to keep economies growing.",
+   "detail": {
+    "state": "Labor productivity relates what an economy produces to the time spent working [1]. In the United States, its measured growth has slowed since 2004, and a slowdown has also occurred in dozens of other countries [2]. A review of advanced economies finds that the immediate cause of the slowdown that began in the mid-2000s, in the United States and large European countries, was slower growth in total factor productivity [3].",
+    "ideas": "One explanation is that statistics miss the value of new digital goods, but Chad Syverson found that this idea faces serious hurdles in the data [2]. The size of the slowdown is unrelated to how much countries consume or produce information technology, and estimates of the uncounted digital value fall far short of the missing output [2]. Another view is that ideas are getting harder to find: research effort is rising sharply while research productivity is declining [4]. Ufuk Akcigit and Sina Ates argue that weaker spread of knowledge from leading firms to their followers is the main driver of falling US business dynamism, including a wider productivity gap between them [5].",
+    "settle": "A key test is timing: did the slowdown come from the shock of the global financial crisis, or from trends that were already slowing [3]? The two are hard to tell apart, although the fact that the US slowdown began before the recession suggests an important role for a common slowdown in trends [3]. For artificial intelligence, a 2026 working paper finds that the productivity gains executives perceive are larger than those measured, likely because revenues arrive later [6].",
+    "recent": "US figures released in December 2026 show labor productivity in the nonfarm business sector growing at 2.3% a year since late 2019 [1]. That is above the 1.5% of the previous business cycle, which ran from late 2007 to late 2019, and close to the long-term rate of 2.2% since 1947 [1]. In a survey of nearly 750 corporate executives, gains in labor productivity from artificial intelligence were positive, largest in high-skill services and finance, and expected to strengthen in 2026 [6]."
+   }
   },
   "es": {
    "block": "Problemas de medición y la posibilidad de que cada vez sea más difícil encontrar ideas nuevas.",
-   "known": "El crecimiento de la productividad se ha desacelerado desde mediados de la década de 2000, en Estados Unidos y en decenas de otros países.",
+   "known": "El crecimiento de la productividad se ha desacelerado desde mediados de la década de 2000, en Estados Unidos y en decenas de otros países. En Estados Unidos, ha sido más rápido en el ciclo económico iniciado a finales de 2019 que en el anterior.",
    "leads": "La IA como tecnología de propósito general, reformas que aceleren la construcción y la investigación.",
    "s": "Freno de la productividad",
    "t": "¿Por qué se ha ralentizado el crecimiento de la productividad en los países ricos?",
-   "why": "El crecimiento económico surge de que las personas crean nuevas ideas. Saber por qué se frenó el crecimiento de la productividad, y si las ideas son cada vez más difíciles de encontrar, ayudaría a mostrar cuánto esfuerzo de investigación hace falta para que las economías sigan creciendo."
+   "why": "El crecimiento económico surge de que las personas crean nuevas ideas. Saber por qué se frenó el crecimiento de la productividad, y si las ideas son cada vez más difíciles de encontrar, ayudaría a mostrar cuánto esfuerzo de investigación hace falta para que las economías sigan creciendo.",
+   "detail": {
+    "state": "La productividad laboral relaciona lo que produce una economía con el tiempo dedicado a trabajar [1]. En Estados Unidos, su crecimiento medido se ha frenado desde 2004, y también ha habido una desaceleración en decenas de otros países [2]. Una revisión sobre las economías avanzadas concluye que la causa inmediata de la desaceleración iniciada a mediados de la década de 2000, en Estados Unidos y los grandes países europeos, fue un crecimiento más lento de la productividad total de los factores [3].",
+    "ideas": "Una explicación es que las estadísticas no captan el valor de los nuevos bienes digitales, pero Chad Syverson halló que esta idea tropieza con serios obstáculos en los datos [2]. La magnitud de la desaceleración no guarda relación con cuánta tecnología de la información consumen o producen los países, y las estimaciones del valor digital no contado quedan muy por debajo de la producción que falta [2]. Otra visión es que las ideas son cada vez más difíciles de encontrar: el esfuerzo de investigación crece con fuerza mientras la productividad de la investigación cae [4]. Ufuk Akcigit y Sina Ates sostienen que la menor difusión del conocimiento de las empresas líderes a las seguidoras es el principal motor de la pérdida de dinamismo empresarial en Estados Unidos, incluida una mayor brecha de productividad entre ellas [5].",
+    "settle": "Una prueba clave es la cronología: ¿la desaceleración se debió al golpe de la crisis financiera mundial o a tendencias que ya se estaban frenando [3]? Es difícil distinguir ambas cosas, aunque el hecho de que la desaceleración estadounidense empezara antes de la recesión sugiere un papel importante de un freno común de las tendencias [3]. En cuanto a la inteligencia artificial, un documento de trabajo de 2026 halla que las mejoras de productividad que perciben los directivos son mayores que las medidas, probablemente porque los ingresos llegan más tarde [6].",
+    "recent": "Las cifras de Estados Unidos publicadas en diciembre de 2026 muestran que la productividad laboral del sector empresarial no agrícola crece un 2,3% al año desde finales de 2019 [1]. Esto supera el 1,5% del ciclo anterior, de finales de 2007 a finales de 2019, y se acerca al ritmo de largo plazo del 2,2% desde 1947 [1]. En una encuesta a casi 750 directivos de empresas, las mejoras de productividad laboral debidas a la inteligencia artificial fueron positivas, mayores en los servicios muy cualificados y las finanzas, y se esperaba que aumentaran en 2026 [6]."
+   }
   },
   "fr": {
    "block": "Problèmes de mesure, et possibilité que les idées nouvelles soient de plus en plus difficiles à trouver.",
-   "known": "La croissance de la productivité ralentit depuis le milieu des années 2000, aux États-Unis et dans des dizaines d'autres pays.",
+   "known": "La croissance de la productivité ralentit depuis le milieu des années 2000, aux États-Unis et dans des dizaines d'autres pays. Aux États-Unis, elle est plus rapide dans le cycle économique commencé fin 2019 que dans le précédent.",
    "leads": "L'IA comme technologie à usage général, réformes qui accélèrent la construction et la recherche.",
    "s": "Ralentissement de la productivité",
    "t": "Pourquoi la croissance de la productivité a-t-elle ralenti dans les pays riches ?",
-   "why": "La croissance économique vient de la création de nouvelles idées. Comprendre pourquoi la croissance de la productivité a ralenti, et si les idées deviennent plus difficiles à trouver, aiderait à mesurer l'effort de recherche nécessaire pour que les économies continuent de croître."
+   "why": "La croissance économique vient de la création de nouvelles idées. Comprendre pourquoi la croissance de la productivité a ralenti, et si les idées deviennent plus difficiles à trouver, aiderait à mesurer l'effort de recherche nécessaire pour que les économies continuent de croître.",
+   "detail": {
+    "state": "La productivité du travail rapporte ce qu'une économie produit au temps passé à travailler [1]. Aux États-Unis, sa croissance mesurée ralentit depuis 2004, et un ralentissement s'est aussi produit dans des dizaines d'autres pays [2]. Une synthèse sur les économies avancées conclut que la cause immédiate du ralentissement commencé au milieu des années 2000, aux États-Unis et dans les grands pays européens, est une croissance plus lente de la productivité globale des facteurs [3].",
+    "ideas": "Une explication est que les statistiques ne voient pas la valeur des nouveaux biens numériques, mais Chad Syverson a constaté que cette idée se heurte à de sérieux obstacles dans les données [2]. L'ampleur du ralentissement n'est pas liée au poids des technologies de l'information dans la consommation ou la production des pays, et les estimations de la valeur numérique non comptée sont loin de combler la production manquante [2]. Une autre vision est que les idées deviennent plus difficiles à trouver : l'effort de recherche augmente fortement tandis que la productivité de la recherche diminue [4]. Ufuk Akcigit et Sina Ates soutiennent qu'une moindre diffusion des connaissances des entreprises de tête vers les suiveuses est le principal moteur du recul du dynamisme des entreprises américaines, dont un écart de productivité plus grand entre elles [5].",
+    "settle": "Un test clé est la chronologie : le ralentissement vient-il du choc de la crise financière mondiale, ou de tendances qui fléchissaient déjà [3] ? Les deux sont difficiles à départager, même si le fait que le ralentissement américain ait commencé avant la récession suggère un rôle important d'un fléchissement commun des tendances [3]. Pour l'intelligence artificielle, un document de travail de 2026 constate que les gains de productivité perçus par les dirigeants dépassent les gains mesurés, probablement parce que les revenus arrivent plus tard [6].",
+    "recent": "Les chiffres américains publiés en décembre 2026 montrent une productivité du travail en hausse de 2,3 % par an dans le secteur marchand non agricole depuis fin 2019 [1]. C'est plus que les 1,5 % du cycle précédent, de fin 2007 à fin 2019, et proche du rythme de long terme de 2,2 % depuis 1947 [1]. Dans une enquête auprès de près de 750 dirigeants d'entreprise, les gains de productivité du travail dus à l'intelligence artificielle étaient positifs, les plus forts dans les services très qualifiés et la finance, et attendus en hausse en 2026 [6]."
+   }
   },
   "hi": {
    "block": "मापन की समस्याएँ और यह संभावना कि नए विचार खोजना कठिन होता जा रहा है।",
-   "known": "2000 के दशक के मध्य से अमेरिका और दर्जनों अन्य देशों में उत्पादकता की वृद्धि धीमी हो गई है।",
+   "known": "2000 के दशक के मध्य से अमेरिका और दर्जनों अन्य देशों में उत्पादकता की वृद्धि धीमी हो गई है। अमेरिका में 2019 के अंत में शुरू हुए कारोबारी चक्र में यह पिछले चक्र की तुलना में तेज़ रही है।",
    "leads": "सामान्य-उद्देश्य प्रौद्योगिकी के रूप में AI, निर्माण और शोध को तेज़ करने वाले सुधार।",
    "s": "उत्पादकता में सुस्ती",
    "t": "अमीर देशों में उत्पादकता वृद्धि धीमी क्यों हुई है?",
-   "why": "आर्थिक विकास लोगों के नए विचार बनाने से आता है। यह जानना कि उत्पादकता की वृद्धि क्यों धीमी हुई, और क्या नए विचार खोजना कठिन होता जा रहा है, यह दिखाने में मदद करेगा कि अर्थव्यवस्थाओं को बढ़ते रहने के लिए कितने शोध प्रयास की ज़रूरत है।"
+   "why": "आर्थिक विकास लोगों के नए विचार बनाने से आता है। यह जानना कि उत्पादकता की वृद्धि क्यों धीमी हुई, और क्या नए विचार खोजना कठिन होता जा रहा है, यह दिखाने में मदद करेगा कि अर्थव्यवस्थाओं को बढ़ते रहने के लिए कितने शोध प्रयास की ज़रूरत है।",
+   "detail": {
+    "state": "श्रम उत्पादकता किसी अर्थव्यवस्था के उत्पादन को काम में लगे समय से जोड़कर देखती है [1]। अमेरिका में इसकी मापी गई वृद्धि 2004 से धीमी हुई है, और दर्जनों अन्य देशों में भी मंदी आई है [2]। उन्नत अर्थव्यवस्थाओं की एक समीक्षा के अनुसार 2000 के दशक के मध्य में अमेरिका और बड़े यूरोपीय देशों में शुरू हुई मंदी का तात्कालिक कारण कुल कारक उत्पादकता की धीमी वृद्धि था [3]।",
+    "ideas": "एक व्याख्या यह है कि आँकड़े नए डिजिटल उत्पादों का मूल्य नहीं पकड़ पाते, पर Chad Syverson ने पाया कि आँकड़ों के सामने इस विचार को गंभीर अड़चनें हैं [2]। मंदी का आकार इस बात से जुड़ा नहीं है कि देश सूचना प्रौद्योगिकी का कितना उपभोग या उत्पादन करते हैं, और अनगिने डिजिटल मूल्य के अनुमान गायब उत्पादन से बहुत कम पड़ते हैं [2]। दूसरा मत यह है कि नए विचार खोजना कठिन होता जा रहा है: शोध में लगा प्रयास तेज़ी से बढ़ रहा है जबकि शोध की उत्पादकता घट रही है [4]। Ufuk Akcigit और Sina Ates का तर्क है कि अग्रणी कंपनियों से पीछे चलने वाली कंपनियों तक ज्ञान का कम फैलना अमेरिकी कारोबारी गतिशीलता में गिरावट का मुख्य कारण है, जिसमें दोनों के बीच उत्पादकता का बढ़ता अंतर भी शामिल है [5]।",
+    "settle": "एक अहम कसौटी समय का क्रम है: क्या मंदी वैश्विक वित्तीय संकट के झटके से आई, या उन रुझानों से जो पहले ही धीमे पड़ रहे थे [3]? दोनों को अलग करना कठिन है, हालाँकि अमेरिकी मंदी का मंदी के दौर से पहले शुरू होना रुझानों के साझा धीमेपन की महत्वपूर्ण भूमिका का संकेत देता है [3]। कृत्रिम बुद्धिमत्ता के बारे में 2026 का एक कार्य-पत्र पाता है कि अधिकारियों को महसूस होने वाले उत्पादकता लाभ मापे गए लाभों से बड़े हैं, संभवतः इसलिए कि राजस्व बाद में आता है [6]।",
+    "recent": "दिसंबर 2026 में जारी अमेरिकी आँकड़े दिखाते हैं कि 2019 के अंत से गैर-कृषि व्यापार क्षेत्र में श्रम उत्पादकता हर साल 2.3% की दर से बढ़ रही है [1]। यह 2007 के अंत से 2019 के अंत तक के पिछले कारोबारी चक्र के 1.5% से अधिक है, और 1947 से चली आ रही 2.2% की दीर्घकालिक दर के करीब है [1]। लगभग 750 कंपनी अधिकारियों के एक सर्वेक्षण में कृत्रिम बुद्धिमत्ता से श्रम उत्पादकता में लाभ सकारात्मक था, उच्च-कौशल सेवाओं और वित्त में सबसे अधिक था, और 2026 में और मज़बूत होने की उम्मीद थी [6]।"
+   }
   },
   "pt": {
    "block": "Problemas de medição e a possibilidade de que novas ideias estejam ficando mais difíceis de encontrar.",
-   "known": "O crescimento da produtividade abrandou desde meados dos anos 2000, nos Estados Unidos e em dezenas de outros países.",
+   "known": "O crescimento da produtividade abrandou desde meados dos anos 2000, nos Estados Unidos e em dezenas de outros países. Nos Estados Unidos, o crescimento tem sido mais rápido no ciclo econômico iniciado no fim de 2019 do que no anterior.",
    "leads": "A IA como tecnologia de uso geral, reformas que aceleram a construção e a pesquisa.",
    "s": "Queda da produtividade",
    "t": "Por que o crescimento da produtividade desacelerou nos países ricos?",
-   "why": "O crescimento económico vem da criação de novas ideias pelas pessoas. Saber por que o crescimento da produtividade abrandou, e se as ideias estão a ficar mais difíceis de encontrar, ajudaria a mostrar quanto esforço de investigação é necessário para que as economias continuem a crescer."
+   "why": "O crescimento económico vem da criação de novas ideias pelas pessoas. Saber por que o crescimento da produtividade abrandou, e se as ideias estão a ficar mais difíceis de encontrar, ajudaria a mostrar quanto esforço de investigação é necessário para que as economias continuem a crescer.",
+   "detail": {
+    "state": "A produtividade do trabalho relaciona o que uma economia produz com o tempo gasto trabalhando [1]. Nos Estados Unidos, seu crescimento medido desacelera desde 2004, e uma desaceleração também ocorreu em dezenas de outros países [2]. Uma revisão sobre as economias avançadas conclui que a causa imediata da desaceleração iniciada em meados dos anos 2000, nos Estados Unidos e nos grandes países europeus, foi o crescimento mais lento da produtividade total dos fatores [3].",
+    "ideas": "Uma explicação é que as estatísticas não captam o valor dos novos bens digitais, mas Chad Syverson constatou que essa ideia enfrenta sérios obstáculos nos dados [2]. O tamanho da desaceleração não tem relação com quanto os países consomem ou produzem de tecnologia da informação, e as estimativas do valor digital não contabilizado ficam muito abaixo da produção que falta [2]. Outra visão é que as ideias estão ficando mais difíceis de encontrar: o esforço de pesquisa cresce fortemente enquanto a produtividade da pesquisa cai [4]. Ufuk Akcigit e Sina Ates argumentam que a menor difusão de conhecimento das empresas líderes para as seguidoras é o principal motor da queda do dinamismo empresarial nos Estados Unidos, incluindo uma diferença maior de produtividade entre elas [5].",
+    "settle": "Um teste decisivo é a cronologia: a desaceleração veio do choque da crise financeira global ou de tendências que já perdiam ritmo [3]? É difícil separar as duas coisas, embora o fato de a desaceleração americana ter começado antes da recessão sugira um papel importante de uma perda de ritmo comum das tendências [3]. Quanto à inteligência artificial, um artigo preliminar de 2026 conclui que os ganhos de produtividade percebidos pelos executivos são maiores que os medidos, provavelmente porque as receitas chegam mais tarde [6].",
+    "recent": "Dados dos Estados Unidos divulgados em dezembro de 2026 mostram a produtividade do trabalho no setor empresarial não agrícola crescendo 2,3% ao ano desde o fim de 2019 [1]. Isso supera o 1,5% do ciclo anterior, do fim de 2007 ao fim de 2019, e se aproxima do ritmo de longo prazo de 2,2% desde 1947 [1]. Numa pesquisa com quase 750 executivos de empresas, os ganhos de produtividade do trabalho com inteligência artificial foram positivos, maiores em serviços de alta qualificação e finanças, e esperava-se que se fortalecessem em 2026 [6]."
+   }
   },
   "zh": {
    "block": "测量上的问题,以及新想法可能越来越难找到。",
-   "known": "自2000年代中期以来，美国和其他数十个国家的生产率增长都放缓了。",
+   "known": "自2000年代中期以来，美国和其他数十个国家的生产率增长都放缓了。在美国，2019年末开始的这一轮经济周期中，它的增长快于上一周期。",
    "leads": "把AI视为通用技术,加快建设和研究的改革。",
    "s": "生产率放缓",
    "t": "为什么富裕国家的生产率增长放缓了?",
-   "why": "经济增长来自人们创造新想法。了解生产率增长为何放缓、新想法是否越来越难找到，将有助于弄清需要多少研究投入才能让经济持续增长。"
+   "why": "经济增长来自人们创造新想法。了解生产率增长为何放缓、新想法是否越来越难找到，将有助于弄清需要多少研究投入才能让经济持续增长。",
+   "detail": {
+    "state": "劳动生产率把一个经济体的产出与工作所花时间联系起来 [1]。在美国，测得的劳动生产率增速自2004年以来放缓，另有数十个国家也出现了放缓 [2]。一篇关于发达经济体的综述认为，始于2000年代中期的美国和欧洲大国放缓，其直接原因是全要素生产率增长变慢 [3]。",
+    "ideas": "一种解释是统计数据漏掉了新数字产品的价值，但Chad Syverson发现这一看法在数据面前面临严重障碍 [2]。放缓的幅度与各国消费或生产信息技术的多少无关，对未计入的数字价值的估计也远不足以弥补缺失的产出 [2]。另一种观点认为新想法越来越难找到：研究投入大幅上升，而研究生产率在下降 [4]。Ufuk Akcigit和Sina Ates认为，知识从领先企业向追随企业的扩散减弱，是美国企业活力下降的主要动因，这种下降包括两类企业之间生产率差距扩大 [5]。",
+    "settle": "一个关键检验是时间顺序：放缓究竟来自全球金融危机的冲击，还是来自早已在放缓的趋势 [3]？两者很难区分，不过美国的放缓始于衰退之前，这表明趋势的共同放缓起了重要作用 [3]。关于人工智能，一篇2026年的工作论文发现，企业高管感受到的生产率提升大于实际测得的提升，可能是因为收入来得较晚 [6]。",
+    "recent": "2026年12月发布的美国数据显示，自2019年末以来非农商业部门劳动生产率年均增长2.3% [1]。这高于从2007年末到2019年末的上一周期的1.5%，接近1947年以来2.2%的长期增速 [1]。在一项对近750名企业高管的调查中，人工智能带来的劳动生产率提升为正，在高技能服务业和金融业最大，并预计在2026年进一步增强 [6]。"
+   }
   }
  },
  "links": [
@@ -73,7 +115,12 @@
   {
    "t": "Challenges to Mismeasurement Explanations for the US Productivity Slowdown",
    "ty": "study",
-   "u": "https://econpapers.repec.org/RePEc:aea:jecper:v:31:y:2017:i:2:p:165-86"
+   "u": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.31.2.165"
+  },
+  {
+   "t": "Productivity and Costs News Release - 2026 Q03 Results",
+   "u": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+   "ty": "official"
   }
  ],
  "sub": [
@@ -94,6 +141,47 @@
    "hi": "जब दशकों में यह बदल गया है कि किस चीज़ का पेटेंट हो सकता है, तो क्या पेटेंट नए विचारों को गिनने का भरोसेमंद तरीका हैं?",
    "pt": "As patentes são uma forma confiável de contar novas ideias, quando o que pode ser patenteado mudou ao longo das décadas?",
    "zh": "既然可申请专利的范围几十年来已经改变，专利还是统计新想法的可靠方法吗？"
+  },
+  {
+   "en": "Did productivity growth slow because of the global financial crisis, or was the trend already slowing before it?",
+   "fr": "La productivité a-t-elle ralenti à cause de la crise financière mondiale, ou la tendance fléchissait-elle déjà avant ?",
+   "zh": "生产率增长放缓是全球金融危机造成的，还是趋势在危机之前就已经放缓？",
+   "es": "¿Se frenó la productividad por la crisis financiera mundial, o la tendencia ya se estaba desacelerando antes?",
+   "hi": "क्या उत्पादकता वृद्धि वैश्विक वित्तीय संकट के कारण धीमी हुई, या रुझान उससे पहले ही धीमा पड़ रहा था?",
+   "ar": "هل تباطأ نمو الإنتاجية بسبب الأزمة المالية العالمية، أم كان الاتجاه يتباطأ قبلها؟",
+   "pt": "A produtividade desacelerou por causa da crise financeira global, ou a tendência já perdia ritmo antes dela?"
+  }
+ ],
+ "dsrc": [
+  {
+   "t": "Productivity and Costs News Release - 2026 Q03 Results",
+   "u": "https://www.bls.gov/news.release/archives/prod2_12082026.htm",
+   "ty": "official"
+  },
+  {
+   "t": "Challenges to Mismeasurement Explanations for the US Productivity Slowdown",
+   "u": "https://www.aeaweb.org/articles?id=10.1257%2Fjep.31.2.165",
+   "ty": "study"
+  },
+  {
+   "t": "The Productivity Slowdown in Advanced Economies: Common Shocks or Common Trends?",
+   "u": "https://www.frbsf.org/research-and-insights/publications/working-papers/the-productivity-slowdown-in-advanced-economies-common-shocks-or-common-trends",
+   "ty": "institution"
+  },
+  {
+   "t": "Are ideas getting harder to find?",
+   "u": "https://researchonline.lse.ac.uk/id/eprint/104481",
+   "ty": "study"
+  },
+  {
+   "t": "What Happened to US Business Dynamism?",
+   "u": "https://bfi.uchicago.edu/insight/research-summary/what-happened-to-us-business-dynamism/",
+   "ty": "institution"
+  },
+  {
+   "t": "Artificial Intelligence, Productivity, and the Workforce: Evidence from Corporate Executives",
+   "u": "https://ideas.repec.org/p/nbr/nberwo/34984.html",
+   "ty": "institution"
   }
  ]
 }

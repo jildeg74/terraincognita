@@ -1,0 +1,253 @@
+{
+ "date": "2026-12-14",
+ "items": [
+  {
+   "q": "apprentissage-continu",
+   "f": "src"
+  },
+  {
+   "q": "bonheur",
+   "f": "src"
+  },
+  {
+   "q": "bonheur",
+   "f": "sub"
+  },
+  {
+   "q": "champ-magnetique",
+   "f": "known"
+  },
+  {
+   "q": "champ-magnetique",
+   "f": "src"
+  },
+  {
+   "q": "depression",
+   "f": "src"
+  },
+  {
+   "q": "depression",
+   "f": "detail"
+  },
+  {
+   "q": "dispersion-humaine",
+   "f": "why"
+  },
+  {
+   "q": "dispersion-humaine",
+   "f": "src"
+  },
+  {
+   "q": "fusion",
+   "f": "src"
+  },
+  {
+   "q": "genome-fonction",
+   "f": "src"
+  },
+  {
+   "q": "genome-fonction",
+   "f": "detail"
+  },
+  {
+   "q": "hubble-tension",
+   "f": "src"
+  },
+  {
+   "q": "hubble-tension",
+   "f": "sub"
+  },
+  {
+   "q": "hubble-tension",
+   "f": "detail"
+  },
+  {
+   "q": "ia-generale",
+   "f": "src"
+  },
+  {
+   "q": "ia-generale",
+   "f": "detail"
+  },
+  {
+   "q": "ia-raisonnement",
+   "f": "why"
+  },
+  {
+   "q": "ia-raisonnement",
+   "f": "src"
+  },
+  {
+   "q": "ia-raisonnement",
+   "f": "sub"
+  },
+  {
+   "q": "ia-valeurs",
+   "f": "detail"
+  },
+  {
+   "q": "interpretabilite",
+   "f": "src"
+  },
+  {
+   "q": "maths-ia",
+   "f": "known"
+  },
+  {
+   "q": "maths-ia",
+   "f": "src"
+  },
+  {
+   "q": "mesure-quantique",
+   "f": "src"
+  },
+  {
+   "q": "natalite",
+   "f": "src"
+  },
+  {
+   "q": "natalite",
+   "f": "sub"
+  },
+  {
+   "q": "natalite",
+   "f": "detail"
+  },
+  {
+   "q": "navier-stokes",
+   "f": "block"
+  },
+  {
+   "q": "navier-stokes",
+   "f": "leads"
+  },
+  {
+   "q": "navier-stokes",
+   "f": "src"
+  },
+  {
+   "q": "nourrir-10-milliards",
+   "f": "why"
+  },
+  {
+   "q": "ordinateur-quantique",
+   "f": "block"
+  },
+  {
+   "q": "ordinateur-quantique",
+   "f": "src"
+  },
+  {
+   "q": "ordinateur-quantique",
+   "f": "detail"
+  },
+  {
+   "q": "p-np",
+   "f": "known"
+  },
+  {
+   "q": "p-np",
+   "f": "src"
+  },
+  {
+   "q": "p-np",
+   "f": "detail"
+  },
+  {
+   "q": "photosynthese",
+   "f": "known"
+  },
+  {
+   "q": "photosynthese",
+   "f": "why"
+  },
+  {
+   "q": "photosynthese",
+   "f": "src"
+  },
+  {
+   "q": "previsions-meteo",
+   "f": "src"
+  },
+  {
+   "q": "previsions-meteo",
+   "f": "sub"
+  },
+  {
+   "q": "productivite",
+   "f": "known"
+  },
+  {
+   "q": "productivite",
+   "f": "src"
+  },
+  {
+   "q": "productivite",
+   "f": "sub"
+  },
+  {
+   "q": "productivite",
+   "f": "detail"
+  },
+  {
+   "q": "reves",
+   "f": "why"
+  },
+  {
+   "q": "reves",
+   "f": "src"
+  },
+  {
+   "q": "richesse-nations",
+   "f": "src"
+  },
+  {
+   "q": "richesse-nations",
+   "f": "sub"
+  },
+  {
+   "q": "seismes",
+   "f": "detail"
+  },
+  {
+   "q": "theorie-apprentissage",
+   "f": "src"
+  },
+  {
+   "q": "vivre-espace",
+   "f": "leads"
+  },
+  {
+   "q": "yang-mills",
+   "f": "known"
+  },
+  {
+   "q": "yang-mills",
+   "f": "block"
+  },
+  {
+   "q": "yang-mills",
+   "f": "leads"
+  },
+  {
+   "q": "yang-mills",
+   "f": "src"
+  },
+  {
+   "q": "yang-mills",
+   "f": "sub"
+  },
+  {
+   "q": "yang-mills",
+   "f": "detail"
+  },
+  {
+   "k": "sources",
+   "n": 22
+  },
+  {
+   "k": "note",
+   "text": "Weekly check of the week-51 quarter (index % 4 == 3): 23 of 25 questions checked and marked; not marked: bonheur and mesure-quantique (main existing sources could not be reopened). Also marked: navier-stokes, fusion, previsions-meteo. 'In depth' added to 10 questions (ia-generale, ia-valeurs, yang-mills, ordinateur-quantique, hubble-tension, seismes, depression, genome-fonction, natalite, productivite). Open issues settled: navier-stokes, ia-raisonnement, dispersion-humaine, fusion, previsions-meteo, reves, vivre-espace. Still open: riemann/maths-ia (needs a human or non-Anthropic check). Independent verification by four Claude agents that did not write the changes (none independent of Anthropic): a few statements narrowed or removed, nothing false published knowingly. No new question (not the first session of the month)."
+  }
+ ]
+}

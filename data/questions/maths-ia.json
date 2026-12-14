@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "M",
  "i18n": {
   "ar": {
    "block": "يحتاج البحث إلى مفاهيم جديدة، لا مجرد حل مسائل طرحها غيرك.",
-   "known": "في عام 2025، بلغت أنظمة الذكاء الاصطناعي مستوى الميدالية الذهبية في الأولمبياد الدولي للرياضيات. وفي نوفمبر 2026 أعلن عالم الرياضيات ليفنت ألبوغه (Levent Alpöge) من Anthropic عن برهان لفرضية ريمان تحقّق منه الحاسوب، يقول إنه طوّره مع الذكاء الاصطناعي Claude؛ وشدّدت إحدى الخبيرات على أنه لم يكن عمل الذكاء الاصطناعي وحده، لأن عالم رياضيات متمرّسًا وجّه العمل.",
+   "known": "وفي نوفمبر 2026 أعلن عالم الرياضيات ليفنت ألبوغه (Levent Alpöge) من Anthropic عن برهان لفرضية ريمان تحقّق منه الحاسوب، يقول إنه طوّره مع الذكاء الاصطناعي Claude؛ وشدّدت إحدى الخبيرات على أنه لم يكن عمل الذكاء الاصطناعي وحده، لأن عالم رياضيات متمرّسًا وجّه العمل. وفي ديسمبر 2026، أعلنت Anthropic عن مثال مضاد يحسم مسألة الفضاء الجزئي اللامتغير، وأعلنت OpenAI دحض حدسية بوانكاريه الملساء في البعد الرابع، ولا يزال علماء الرياضيات يستوعبون هذه النتائج.",
    "leads": "البراهين الصورية في مساعد البراهين Lean، والتعاون بين الرياضيين والذكاء الاصطناعي.",
    "s": "رياضيات الذكاء الاصطناعي",
    "t": "هل يستطيع الذكاء الاصطناعي اكتشاف نتائج رياضية كبرى بمفرده؟",
@@ -12,7 +12,7 @@
   },
   "en": {
    "block": "Research needs new concepts, not just solving problems someone else posed.",
-   "known": "In 2025, AI systems reached gold-medal level at the International Mathematical Olympiad. In November 2026, mathematician Levent Alpöge of Anthropic announced a proof of the Riemann hypothesis, checked by computer, which he says he developed with the AI Claude; one expert stressed that this was not AI alone, since an experienced mathematician guided the work.",
+   "known": "In November 2026, mathematician Levent Alpöge of Anthropic announced a proof of the Riemann hypothesis, checked by computer, which he says he developed with the AI Claude; one expert stressed that this was not AI alone, since an experienced mathematician guided the work. In December 2026, Anthropic reported a counterexample that settles the invariant subspace problem, and OpenAI announced a disproof of the smooth four-dimensional Poincaré conjecture; mathematicians are still digesting such results.",
    "leads": "Formal proofs in the Lean proof assistant, collaboration between mathematicians and AI.",
    "s": "AI mathematics",
    "t": "Can AI discover major mathematical results on its own?",
@@ -20,7 +20,7 @@
   },
   "es": {
    "block": "La investigación necesita conceptos nuevos, no solo resolver problemas planteados por otros.",
-   "known": "En 2025, sistemas de IA alcanzaron el nivel de medalla de oro en la Olimpiada Internacional de Matemáticas. En noviembre de 2026, el matemático Levent Alpöge, de Anthropic, anunció una demostración de la hipótesis de Riemann, verificada por ordenador, que según dice desarrolló con la IA Claude; una experta subrayó que no fue obra de la IA sola, ya que un matemático con experiencia guio el trabajo.",
+   "known": "En noviembre de 2026, el matemático Levent Alpöge, de Anthropic, anunció una demostración de la hipótesis de Riemann, verificada por ordenador, que según dice desarrolló con la IA Claude; una experta subrayó que no fue obra de la IA sola, ya que un matemático con experiencia guio el trabajo. En diciembre de 2026, Anthropic anunció un contraejemplo que resuelve el problema del subespacio invariante, y OpenAI anunció una refutación de la conjetura de Poincaré suave en dimensión cuatro; los matemáticos aún están asimilando estos resultados.",
    "leads": "Demostraciones formales en el asistente de pruebas Lean, colaboración entre matemáticos e IA.",
    "s": "Matemáticas con IA",
    "t": "¿Puede la IA descubrir por sí sola grandes resultados matemáticos?",
@@ -28,7 +28,7 @@
   },
   "fr": {
    "block": "La recherche demande des concepts nouveaux, pas seulement résoudre des problèmes posés.",
-   "known": "En 2025, des IA ont atteint le niveau médaille d'or aux Olympiades internationales de mathématiques. En novembre 2026, le mathématicien Levent Alpöge, d'Anthropic, a annoncé une preuve de l'hypothèse de Riemann, vérifiée par ordinateur, qu'il dit avoir mise au point avec l'IA Claude ; une spécialiste a souligné que ce n'était pas l'IA seule, puisqu'un mathématicien expérimenté a guidé le travail.",
+   "known": "En novembre 2026, le mathématicien Levent Alpöge, d'Anthropic, a annoncé une preuve de l'hypothèse de Riemann, vérifiée par ordinateur, qu'il dit avoir mise au point avec l'IA Claude ; une spécialiste a souligné que ce n'était pas l'IA seule, puisqu'un mathématicien expérimenté a guidé le travail. En décembre 2026, Anthropic a annoncé un contre-exemple qui tranche le problème du sous-espace invariant, et OpenAI a annoncé une réfutation de la conjecture de Poincaré lisse en dimension quatre ; les mathématiciens sont encore en train d'assimiler ces résultats.",
    "leads": "Preuves formelles dans l'assistant Lean, collaboration entre mathématiciens et IA.",
    "s": "Mathématiques par IA",
    "t": "L'IA peut-elle découvrir seule des résultats mathématiques majeurs ?",
@@ -36,7 +36,7 @@
   },
   "hi": {
    "block": "शोध के लिए नई अवधारणाएँ चाहिए, केवल किसी और की पूछी समस्याएँ हल करना काफ़ी नहीं।",
-   "known": "2025 में AI प्रणालियाँ अंतर्राष्ट्रीय गणित ओलंपियाड में स्वर्ण-पदक स्तर तक पहुँचीं। नवंबर 2026 में Anthropic के गणितज्ञ लेवेंट आल्पोगे (Levent Alpöge) ने रीमान परिकल्पना के एक कंप्यूटर-सत्यापित प्रमाण की घोषणा की, जिसे उनके अनुसार उन्होंने AI Claude के साथ तैयार किया; एक विशेषज्ञ ने ज़ोर देकर कहा कि यह अकेले AI का काम नहीं था, क्योंकि एक अनुभवी गणितज्ञ ने इसका मार्गदर्शन किया।",
+   "known": "नवंबर 2026 में Anthropic के गणितज्ञ लेवेंट आल्पोगे (Levent Alpöge) ने रीमान परिकल्पना के एक कंप्यूटर-सत्यापित प्रमाण की घोषणा की, जिसे उनके अनुसार उन्होंने AI Claude के साथ तैयार किया; एक विशेषज्ञ ने ज़ोर देकर कहा कि यह अकेले AI का काम नहीं था, क्योंकि एक अनुभवी गणितज्ञ ने इसका मार्गदर्शन किया। दिसंबर 2026 में Anthropic ने एक प्रतिउदाहरण की घोषणा की जो अपरिवर्ती उपसमष्टि (invariant subspace) समस्या को सुलझाता है, और OpenAI ने चार-आयामी स्मूथ प्वाँकारे अनुमान को गलत सिद्ध करने की घोषणा की; गणितज्ञ अभी इन नतीजों को समझने में लगे हैं।",
    "leads": "Lean प्रूफ़ असिस्टेंट में औपचारिक प्रमाण, गणितज्ञों और AI के बीच सहयोग।",
    "s": "AI गणित",
    "t": "क्या AI अपने आप प्रमुख गणितीय परिणाम खोज सकता है?",
@@ -44,7 +44,7 @@
   },
   "pt": {
    "block": "A pesquisa exige novos conceitos, não apenas resolver problemas propostos por outras pessoas.",
-   "known": "Em 2025, sistemas de IA atingiram o nível de medalha de ouro na Olimpíada Internacional de Matemática. Em novembro de 2026, o matemático Levent Alpöge, da Anthropic, anunciou uma prova da hipótese de Riemann, verificada por computador, que ele diz ter desenvolvido com a IA Claude; uma especialista destacou que não foi obra da IA sozinha, pois um matemático experiente guiou o trabalho.",
+   "known": "Em novembro de 2026, o matemático Levent Alpöge, da Anthropic, anunciou uma prova da hipótese de Riemann, verificada por computador, que ele diz ter desenvolvido com a IA Claude; uma especialista destacou que não foi obra da IA sozinha, pois um matemático experiente guiou o trabalho. Em dezembro de 2026, a Anthropic anunciou um contraexemplo que resolve o problema do subespaço invariante, e a OpenAI anunciou uma refutação da conjectura de Poincaré suave em dimensão quatro; os matemáticos ainda estão assimilando esses resultados.",
    "leads": "Demonstrações formais no assistente de provas Lean, colaboração entre matemáticos e IA.",
    "s": "Matemática com IA",
    "t": "A IA pode descobrir sozinha grandes resultados matemáticos?",
@@ -52,7 +52,7 @@
   },
   "zh": {
    "block": "研究需要新的概念,而不只是解决别人提出的问题。",
-   "known": "2025年,AI系统在国际数学奥林匹克竞赛中达到了金牌水平。2026年11月，Anthropic的数学家列文特·阿尔珀格（Levent Alpöge）宣布了一个经计算机验证的黎曼猜想证明，他说这是与人工智能Claude一起完成的；一位专家强调，这并非人工智能独自完成，因为有一位经验丰富的数学家在指导这项工作。",
+   "known": "2026年11月，Anthropic的数学家列文特·阿尔珀格（Levent Alpöge）宣布了一个经计算机验证的黎曼猜想证明，他说这是与人工智能Claude一起完成的；一位专家强调，这并非人工智能独自完成，因为有一位经验丰富的数学家在指导这项工作。2026年12月，Anthropic 宣布找到一个解决不变子空间问题的反例，OpenAI 宣布否证了四维光滑庞加莱猜想；数学家们仍在消化这类结果。",
    "leads": "在Lean证明助手中进行形式化证明,数学家与AI的合作。",
    "s": "AI数学",
    "t": "人工智能能自己发现重大的数学成果吗?",
@@ -73,14 +73,14 @@
    "u": "https://www.nature.com/articles/s41586-025-09833-y"
   },
   {
-   "t": "Google DeepMind achieves gold-level Math Olympiad performance, matching OpenAI (TechRepublic, 2025)",
-   "ty": "press",
-   "u": "https://www.techrepublic.com/article/news-google-deepmind-math-olympiad/"
-  },
-  {
    "t": "Math’s holy grail, the Riemann hypothesis, appears solved with AI’s help (Science News, 2026)",
    "ty": "press",
    "u": "https://www.sciencenews.org/article/riemann-hypothesis-solved-math-ai"
+  },
+  {
+   "t": "The AI Avalanche Continues to Sweep Over Math (Quanta Magazine, 2026)",
+   "u": "https://www.quantamagazine.org/the-ai-avalanche-continues-to-sweep-over-math-20261211/",
+   "ty": "press"
   }
  ],
  "sub": [

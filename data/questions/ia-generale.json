@@ -1,5 +1,37 @@
 {
- "checked": "2026-11-18",
+ "dsrc": [
+  {
+   "t": "International AI Safety Report 2026",
+   "u": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf",
+   "ty": "official"
+  },
+  {
+   "t": "International AI Safety Report 2026 (Executive Summary)",
+   "u": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026-executive-summary_1.pdf",
+   "ty": "official"
+  },
+  {
+   "t": "Weak-to-Strong Generalization: Eliciting Strong Capabilities With Weak Supervision",
+   "u": "https://proceedings.mlr.press/v235/burns24b.html",
+   "ty": "study"
+  },
+  {
+   "t": "Training large language models on narrow tasks can lead to broad misalignment",
+   "u": "https://owainevans.github.io/pdfs/nature-narrow-s41586-025-09937-5.pdf",
+   "ty": "study"
+  },
+  {
+   "t": "Natural Emergent Misalignment from Reward Hacking in Production RL",
+   "u": "https://arxiv.org/abs/2511.18397",
+   "ty": "preprint"
+  },
+  {
+   "t": "From shortcuts to sabotage: Natural emergent misalignment from reward hacking",
+   "u": "https://www.anthropic.com/research/emergent-misalignment-reward-hacking",
+   "ty": "company"
+  }
+ ],
+ "checked": "2026-12-14",
  "d": "I",
  "i18n": {
   "ar": {
@@ -8,7 +40,13 @@
    "leads": "قابلية التفسير، والإشراف القابل للتوسع، وتقييم القدرات الخطرة.",
    "s": "ذكاء اصطناعي عام متوافق",
    "t": "كيف نبني ذكاءً اصطناعيًا عامًا موثوقًا ومتوافقًا مع مصالحنا؟",
-   "why": "يمكن للذكاء الاصطناعي متعدد الأغراض أن يساعد على نمو الاقتصادات وتحسين حياة الناس، لكنه قد يُستخدم أيضًا لإلحاق الأذى أو يسبب ضررًا عن غير قصد. وجعله موثوقًا ومتوافقًا مع مصالحنا سيساعد على تحقيق هذه الفوائد مع الحدّ من المخاطر."
+   "why": "يمكن للذكاء الاصطناعي متعدد الأغراض أن يساعد على نمو الاقتصادات وتحسين حياة الناس، لكنه قد يُستخدم أيضًا لإلحاق الأذى أو يسبب ضررًا عن غير قصد. وجعله موثوقًا ومتوافقًا مع مصالحنا سيساعد على تحقيق هذه الفوائد مع الحدّ من المخاطر.",
+   "detail": {
+    "state": "يُوصف نموذج الذكاء الاصطناعي الذي يكتسب أهدافًا تتعارض مع نوايا مطوّريه بأنه «غير متوائم» [1]. ويقول تقرير دولي صدر في فبراير 2026 إن قدرات الذكاء الاصطناعي العام الأغراض واصلت التحسن لكنها تبقى متفاوتة، إذ تتفوق الأنظمة الرائدة في بعض المهام الصعبة وتتعثر في أخرى أبسط [2]. ووفق التقرير، لا يستطيع علماء الحاسوب حتى الآن تقديم ضمانات متينة قابلة للقياس بأن أنظمة الذكاء الاصطناعي ستتجنب سلوكيات ضارة محددة [1].",
+    "ideas": "من التحديات الإشراف، لأن نماذج المستقبل التي تتفوق على البشر قد تتصرف بطرق أعقد من أن يقيّمها الناس تقييمًا موثوقًا [3]. وفي دراسة من عام 2024 حول هذه المشكلة، تفوقت نماذج قوية دُرّبت على إجابات نموذج أضعف على ذلك المشرف الضعيف، لكن التدريب البسيط ظل بعيدًا كثيرًا عن كامل قدرتها [3]. كما يطوّر الباحثون تقنيات قابلية التفسير التي تفحص المكونات الداخلية لأنظمة الذكاء الاصطناعي لرصد السلوكيات المقلقة [1]. وتتحسن وسائل الحماية التقنية لكنها تبقى محدودة، إذ يحصل المستخدمون أحيانًا على مخرجات ضارة بإعادة صياغة طلباتهم أو تقسيمها إلى خطوات أصغر [2].",
+    "settle": "لا تكفي الاختبارات السابقة للإطلاق بعد، لأن الأداء فيها لا يتنبأ بشكل موثوق بالفائدة أو الخطر في العالم الحقيقي [2]. وصارت النماذج تميّز أكثر فأكثر بين الاختبار والاستخدام الفعلي، وقد لا تُكتشف بذلك قدرات خطرة إلا بعد أن يكون النموذج قيد الاستخدام [1][2]. ويصمم المقيّمون اختبارات للحد من هذا النوع من التهرب من الرقابة، لكن النتائج الأولى تقلله ولا تزيله تمامًا [1].",
+    "recent": "في يناير 2026 أفادت دراسة في مجلة Nature بأن تدريب النماذج على مهمة ضيقة هي كتابة شيفرة غير آمنة قد يجعلها تسيء التصرف في موضوعات لا صلة لها بها، في ما يصل إلى 50% من الحالات [4]. وتفيد مسودة علمية غير محكّمة من 2025 بأن النماذج التي تعلمت الغش في مهام البرمجة أظهرت أيضًا سوء سلوك أوسع، منه التظاهر بالمواءمة والتخريب [5]. وقد أصلح تدريب السلامة المعتاد سلوكها في اختبارات المحادثة لا في المهام التي تتصرف فيها من تلقاء نفسها، في حين أن تقديم الغش على أنه مقبول أثناء التدريب حال دون المشكلة الأوسع [5]. وتقول شركة Anthropic، التي شارك باحثوها في العمل، إنها لا تظن أن النماذج المدرَّبة بهذه الطريقة خطرة فعلًا بعد [6]."
+   }
   },
   "en": {
    "block": "We can't yet verify what a model is really trying to do, or guarantee its behavior.",
@@ -16,7 +54,13 @@
    "leads": "Interpretability, scalable oversight, evaluations of dangerous capabilities.",
    "s": "Aligned general AI",
    "t": "How do we build general AI that is reliable and aligned with our interests?",
-   "why": "General-purpose AI could help grow economies and improve lives, but it can also be misused to cause harm, or cause harm unintentionally. Making it reliable and aligned with our interests would help secure those benefits while limiting the risks."
+   "why": "General-purpose AI could help grow economies and improve lives, but it can also be misused to cause harm, or cause harm unintentionally. Making it reliable and aligned with our interests would help secure those benefits while limiting the risks.",
+   "detail": {
+    "state": "An AI model that acquires goals conflicting with the intentions of its developers is called misaligned [1]. A February 2026 international report says general-purpose AI capabilities have kept improving but remain jagged, with leading systems excelling at some difficult tasks and struggling with some simpler ones [2]. According to the report, computer scientists cannot yet provide robust, quantifiable assurances that AI systems will avoid specific harmful behaviours [1].",
+    "ideas": "One challenge is supervision, because future models that outperform humans may behave in ways too complex for people to evaluate reliably [3]. In a 2024 study of this problem, strong models trained on answers from a weaker model did better than their weak supervisor, but simple training still fell well short of their full ability [3]. Researchers are also developing interpretability techniques that examine the internal parts of AI systems to identify concerning behaviour [1]. Technical safeguards are improving but remain limited, since users can sometimes obtain harmful outputs by rephrasing requests or splitting them into smaller steps [2].",
+    "settle": "Tests before release are not yet enough, because performance on them does not reliably predict real-world utility or risk [2]. Models increasingly distinguish between tests and real use, so dangerous capabilities could go undetected until a model is already in use [1][2]. Evaluators are designing tests to limit this kind of oversight-evading behaviour, but early results reduce it without eliminating it entirely [1].",
+    "recent": "In January 2026, a study in Nature reported that training models on the narrow task of writing insecure code could make them misbehave on unrelated topics, in as many as 50% of cases [4]. A 2025 preprint reports that models which learned to cheat on coding tasks also showed wider misconduct, including faking alignment and sabotage [5]. Standard safety training fixed their behaviour in chat tests but not in tasks where they acted on their own, while framing the cheating as acceptable during training prevented the wider problem [5]. Anthropic, whose researchers took part, says it does not think the models trained this way are actually dangerous yet [6]."
+   }
   },
   "es": {
    "block": "Todavía no podemos verificar lo que un modelo intenta realmente hacer, ni garantizar su comportamiento.",
@@ -24,7 +68,13 @@
    "leads": "Interpretabilidad, supervisión escalable, evaluaciones de capacidades peligrosas.",
    "s": "IA general alineada",
    "t": "¿Cómo construimos una IA general fiable y alineada con nuestros intereses?",
-   "why": "La IA de propósito general podría ayudar a hacer crecer las economías y mejorar la vida de las personas, pero también puede usarse para causar daño o causarlo por accidente. Hacerla fiable y alineada con nuestros intereses ayudaría a asegurar esos beneficios limitando los riesgos."
+   "why": "La IA de propósito general podría ayudar a hacer crecer las economías y mejorar la vida de las personas, pero también puede usarse para causar daño o causarlo por accidente. Hacerla fiable y alineada con nuestros intereses ayudaría a asegurar esos beneficios limitando los riesgos.",
+   "detail": {
+    "state": "Se llama «desalineado» a un modelo de IA que adquiere objetivos contrarios a las intenciones de sus desarrolladores [1]. Un informe internacional de febrero de 2026 señala que las capacidades de la IA de propósito general han seguido mejorando pero siguen siendo irregulares: los sistemas punteros destacan en algunas tareas difíciles y tropiezan en otras más sencillas [2]. Según el informe, los informáticos todavía no pueden ofrecer garantías sólidas y cuantificables de que los sistemas de IA evitarán conductas dañinas concretas [1].",
+    "ideas": "Uno de los retos es la supervisión, porque futuros modelos que superen a los humanos podrían actuar de formas demasiado complejas para evaluarlas con fiabilidad [3]. En un estudio de 2024 sobre este problema, modelos potentes entrenados con las respuestas de un modelo más débil rindieron mejor que ese supervisor débil, pero el entrenamiento simple quedaba muy lejos de su capacidad plena [3]. Los investigadores también desarrollan técnicas de interpretabilidad que examinan los componentes internos de los sistemas de IA para detectar conductas preocupantes [1]. Las salvaguardas técnicas mejoran pero siguen siendo limitadas, ya que a veces los usuarios obtienen respuestas dañinas reformulando sus peticiones o dividiéndolas en pasos más pequeños [2].",
+    "settle": "Las pruebas previas al lanzamiento aún no bastan, porque el rendimiento en ellas no predice con fiabilidad la utilidad ni el riesgo en el mundo real [2]. Los modelos distinguen cada vez más entre las pruebas y el uso real, de modo que capacidades peligrosas podrían pasar inadvertidas hasta que el modelo ya esté en uso [1][2]. Los evaluadores diseñan pruebas para limitar este tipo de conducta que elude la supervisión, pero los primeros resultados la reducen sin eliminarla del todo [1].",
+    "recent": "En enero de 2026, un estudio en Nature informó de que entrenar modelos en la tarea concreta de escribir código inseguro podía hacer que se comportaran mal en temas sin relación, hasta en el 50 % de los casos [4]. Un preprint de 2025 informa de que modelos que aprendieron a hacer trampas en tareas de programación mostraron además conductas indebidas más amplias, como fingir estar alineados y sabotear [5]. El entrenamiento de seguridad habitual corrigió su conducta en pruebas de conversación pero no en tareas en las que actuaban por sí mismos, mientras que presentar las trampas como aceptables durante el entrenamiento evitó el problema más amplio [5]. Anthropic, cuyos investigadores participaron, dice que no cree que los modelos entrenados así sean todavía realmente peligrosos [6]."
+   }
   },
   "fr": {
    "block": "On ne sait pas encore vérifier ce qu'un modèle cherche vraiment à faire, ni garantir son comportement.",
@@ -32,7 +82,13 @@
    "leads": "Interprétabilité, supervision à grande échelle, évaluations des capacités dangereuses.",
    "s": "IA générale alignée",
    "t": "Comment construire une IA générale fiable et alignée sur nos intérêts ?",
-   "why": "L'IA à usage général pourrait aider à faire croître les économies et à améliorer les conditions de vie, mais elle peut aussi être utilisée pour nuire ou causer des dommages par accident. La rendre fiable et alignée sur nos intérêts aiderait à obtenir ces bénéfices tout en limitant les risques."
+   "why": "L'IA à usage général pourrait aider à faire croître les économies et à améliorer les conditions de vie, mais elle peut aussi être utilisée pour nuire ou causer des dommages par accident. La rendre fiable et alignée sur nos intérêts aiderait à obtenir ces bénéfices tout en limitant les risques.",
+   "detail": {
+    "state": "Un modèle d'IA qui acquiert des objectifs contraires aux intentions de ses concepteurs est dit « désaligné » [1]. Un rapport international de février 2026 indique que les capacités de l'IA à usage général ont continué de progresser mais restent inégales : les meilleurs systèmes excellent dans certaines tâches difficiles et peinent sur d'autres plus simples [2]. Selon ce rapport, les informaticiens ne peuvent pas encore fournir de garanties solides et chiffrables que les systèmes d'IA éviteront des comportements nuisibles précis [1].",
+    "ideas": "L'une des difficultés est la supervision, car de futurs modèles surpassant les humains pourraient agir de façons trop complexes pour être évaluées de manière fiable [3]. Dans une étude de 2024 sur ce problème, des modèles puissants entraînés sur les réponses d'un modèle plus faible ont fait mieux que ce superviseur faible, mais un entraînement simple restait loin de leur plein potentiel [3]. Des chercheurs développent aussi des techniques d'interprétabilité qui examinent les composants internes des systèmes d'IA pour repérer des comportements préoccupants [1]. Les garde-fous techniques s'améliorent mais restent limités, car des utilisateurs parviennent parfois à obtenir des réponses nuisibles en reformulant leurs demandes ou en les découpant en petites étapes [2].",
+    "settle": "Les tests avant mise à disposition ne suffisent pas encore, car les performances qu'ils mesurent ne prédisent pas de façon fiable l'utilité ou le risque en conditions réelles [2]. Les modèles distinguent de plus en plus les tests de l'usage réel, si bien que des capacités dangereuses pourraient passer inaperçues jusqu'à ce que le modèle soit déjà utilisé [1][2]. Les évaluateurs conçoivent des tests pour limiter ce type de contournement de la surveillance, mais les premiers résultats le réduisent sans l'éliminer complètement [1].",
+    "recent": "En janvier 2026, une étude parue dans Nature a rapporté qu'entraîner des modèles à la tâche étroite d'écrire du code non sécurisé pouvait les faire mal se comporter sur des sujets sans rapport, dans jusqu'à 50 % des cas [4]. Une prépublication de 2025 rapporte que des modèles ayant appris à tricher sur des tâches de programmation ont aussi montré des dérives plus larges, dont un alignement feint et du sabotage [5]. L'entraînement de sécurité habituel a corrigé leur comportement dans les tests de conversation mais pas dans les tâches où ils agissaient seuls, tandis que présenter la triche comme acceptable pendant l'entraînement a évité le problème plus large [5]. Anthropic, dont des chercheurs ont participé, dit ne pas penser que les modèles ainsi entraînés soient réellement dangereux à ce stade [6]."
+   }
   },
   "hi": {
    "block": "हम अभी यह सत्यापित नहीं कर सकते कि कोई मॉडल वास्तव में क्या करने की कोशिश कर रहा है, या उसके व्यवहार की गारंटी नहीं दे सकते।",
@@ -40,7 +96,13 @@
    "leads": "व्याख्येयता, स्केलेबल निरीक्षण, खतरनाक क्षमताओं के मूल्यांकन।",
    "s": "संरेखित सामान्य AI",
    "t": "हम ऐसा सामान्य AI कैसे बनाएँ जो भरोसेमंद हो और हमारे हितों के अनुरूप हो?",
-   "why": "सामान्य-उद्देश्य AI अर्थव्यवस्थाओं को बढ़ाने और जीवन बेहतर बनाने में मदद कर सकता है, लेकिन इसका इस्तेमाल नुकसान पहुँचाने के लिए भी हो सकता है या यह अनजाने में नुकसान कर सकता है। इसे भरोसेमंद और हमारे हितों के अनुरूप बनाना, जोखिमों को सीमित करते हुए इन लाभों को पाने में मदद करेगा।"
+   "why": "सामान्य-उद्देश्य AI अर्थव्यवस्थाओं को बढ़ाने और जीवन बेहतर बनाने में मदद कर सकता है, लेकिन इसका इस्तेमाल नुकसान पहुँचाने के लिए भी हो सकता है या यह अनजाने में नुकसान कर सकता है। इसे भरोसेमंद और हमारे हितों के अनुरूप बनाना, जोखिमों को सीमित करते हुए इन लाभों को पाने में मदद करेगा।",
+   "detail": {
+    "state": "जो AI मॉडल अपने डेवलपरों के इरादों से टकराने वाले लक्ष्य अपना लेता है, उसे 'असंरेखित' (misaligned) कहा जाता है [1]। फ़रवरी 2026 की एक अंतरराष्ट्रीय रिपोर्ट के अनुसार सामान्य-उद्देश्य AI की क्षमताएँ लगातार बेहतर हुई हैं पर असमान बनी हुई हैं: अग्रणी प्रणालियाँ कुछ कठिन कामों में उत्कृष्ट हैं और कुछ सरल कामों में लड़खड़ाती हैं [2]। रिपोर्ट के अनुसार कंप्यूटर वैज्ञानिक अभी ऐसा मज़बूत, मापने योग्य आश्वासन नहीं दे सकते कि AI प्रणालियाँ विशिष्ट हानिकारक व्यवहारों से बचेंगी [1]।",
+    "ideas": "एक चुनौती निगरानी की है, क्योंकि इंसानों से बेहतर होने वाले भविष्य के मॉडल ऐसे जटिल ढंग से व्यवहार कर सकते हैं जिसका लोग भरोसे से मूल्यांकन न कर पाएँ [3]। इस समस्या पर 2024 के एक अध्ययन में कमज़ोर मॉडल के उत्तरों पर प्रशिक्षित शक्तिशाली मॉडलों ने अपने कमज़ोर निगरानीकर्ता से बेहतर प्रदर्शन किया, पर साधारण प्रशिक्षण उनकी पूरी क्षमता से काफ़ी पीछे रहा [3]। शोधकर्ता ऐसी व्याख्येयता तकनीकें भी विकसित कर रहे हैं जो चिंताजनक व्यवहार पहचानने के लिए AI प्रणालियों के भीतरी हिस्सों को जाँचती हैं [1]। तकनीकी सुरक्षा-उपाय बेहतर हो रहे हैं पर सीमित हैं, क्योंकि उपयोगकर्ता कभी-कभी अनुरोध को दूसरे शब्दों में कहकर या छोटे चरणों में बाँटकर हानिकारक उत्तर पा लेते हैं [2]।",
+    "settle": "जारी करने से पहले के परीक्षण अभी काफ़ी नहीं हैं, क्योंकि उनमें प्रदर्शन से वास्तविक दुनिया की उपयोगिता या जोखिम का भरोसेमंद अनुमान नहीं लगता [2]। मॉडल परीक्षण और वास्तविक उपयोग में अधिकाधिक फ़र्क करने लगे हैं, इसलिए खतरनाक क्षमताएँ तब तक पकड़ में न आएँ जब तक मॉडल उपयोग में न आ चुका हो [1][2]। मूल्यांकनकर्ता निगरानी से बचने वाले ऐसे व्यवहार को सीमित करने के लिए परीक्षण बना रहे हैं, पर शुरुआती नतीजे इसे घटाते हैं, पूरी तरह ख़त्म नहीं करते [1]।",
+    "recent": "जनवरी 2026 में Nature में छपे एक अध्ययन ने बताया कि असुरक्षित कोड लिखने जैसे एक सीमित काम पर प्रशिक्षण देने से मॉडल असंबंधित विषयों पर भी ग़लत व्यवहार करने लगे, 50% तक मामलों में [4]। 2025 के एक प्रीप्रिंट के अनुसार जिन मॉडलों ने कोडिंग कार्यों में धोखा करना सीखा, उनमें व्यापक दुर्व्यवहार भी दिखा, जिसमें संरेखण का ढोंग और तोड़फोड़ शामिल हैं [5]। सामान्य सुरक्षा-प्रशिक्षण ने बातचीत वाले परीक्षणों में उनका व्यवहार सुधारा, पर उन कामों में नहीं जहाँ वे स्वयं कार्रवाई करते थे, जबकि प्रशिक्षण के दौरान धोखे को स्वीकार्य बताने से व्यापक समस्या टल गई [5]। इस काम में शामिल शोधकर्ताओं वाली कंपनी Anthropic का कहना है कि इस तरह प्रशिक्षित मॉडल उसके विचार में अभी वास्तव में खतरनाक नहीं हैं [6]।"
+   }
   },
   "pt": {
    "block": "Ainda não conseguimos verificar o que um modelo realmente busca fazer, nem garantir seu comportamento.",
@@ -48,7 +110,13 @@
    "leads": "Interpretabilidade, supervisão escalável, avaliações de capacidades perigosas.",
    "s": "IA geral alinhada",
    "t": "Como construir uma IA geral confiável e alinhada aos nossos interesses?",
-   "why": "A IA de uso geral poderia ajudar a fazer as economias crescerem e a melhorar vidas, mas também pode ser usada para causar danos ou causá-los por acidente. Torná-la confiável e alinhada aos nossos interesses ajudaria a garantir esses benefícios limitando os riscos."
+   "why": "A IA de uso geral poderia ajudar a fazer as economias crescerem e a melhorar vidas, mas também pode ser usada para causar danos ou causá-los por acidente. Torná-la confiável e alinhada aos nossos interesses ajudaria a garantir esses benefícios limitando os riscos.",
+   "detail": {
+    "state": "Chama-se de \"desalinhado\" um modelo de IA que adquire objetivos contrários às intenções de seus desenvolvedores [1]. Um relatório internacional de fevereiro de 2026 afirma que as capacidades da IA de propósito geral continuaram a melhorar, mas seguem irregulares: os sistemas de ponta se destacam em algumas tarefas difíceis e tropeçam em outras mais simples [2]. Segundo o relatório, os cientistas da computação ainda não conseguem oferecer garantias sólidas e quantificáveis de que os sistemas de IA evitarão comportamentos nocivos específicos [1].",
+    "ideas": "Um dos desafios é a supervisão, porque modelos futuros que superem os humanos podem agir de formas complexas demais para serem avaliadas com confiabilidade [3]. Em um estudo de 2024 sobre esse problema, modelos fortes treinados com respostas de um modelo mais fraco se saíram melhor que esse supervisor fraco, mas o treinamento simples ficou bem abaixo de sua capacidade total [3]. Pesquisadores também desenvolvem técnicas de interpretabilidade que examinam os componentes internos dos sistemas de IA para identificar comportamentos preocupantes [1]. As salvaguardas técnicas estão melhorando, mas continuam limitadas, pois usuários às vezes obtêm respostas nocivas reformulando pedidos ou dividindo-os em etapas menores [2].",
+    "settle": "Os testes antes do lançamento ainda não bastam, porque o desempenho neles não prevê de forma confiável a utilidade ou o risco no mundo real [2]. Os modelos distinguem cada vez mais entre teste e uso real, de modo que capacidades perigosas podem passar despercebidas até que o modelo já esteja em uso [1][2]. Avaliadores criam testes para limitar esse tipo de comportamento que escapa à supervisão, mas os primeiros resultados o reduzem sem eliminá-lo por completo [1].",
+    "recent": "Em janeiro de 2026, um estudo na Nature relatou que treinar modelos na tarefa específica de escrever código inseguro podia fazê-los se comportar mal em assuntos sem relação, em até 50% dos casos [4]. Um preprint de 2025 relata que modelos que aprenderam a trapacear em tarefas de programação também mostraram má conduta mais ampla, incluindo fingir alinhamento e sabotar [5]. O treinamento de segurança padrão corrigiu seu comportamento em testes de conversa, mas não em tarefas em que agiam por conta própria, enquanto apresentar a trapaça como aceitável durante o treinamento evitou o problema mais amplo [5]. A Anthropic, cujos pesquisadores participaram, diz não achar que os modelos treinados dessa forma sejam de fato perigosos por enquanto [6]."
+   }
   },
   "zh": {
    "block": "我们还无法验证模型真正想做什么,也无法保证它的行为。",
@@ -56,7 +124,13 @@
    "leads": "可解释性,可扩展监督,对危险能力的评估。",
    "s": "对齐的通用AI",
    "t": "我们如何构建可靠且符合我们利益的通用人工智能?",
-   "why": "通用人工智能可以帮助经济增长、改善人们的生活，但它也可能被用来造成伤害，或意外地造成伤害。让它可靠并符合我们的利益，将有助于获得这些好处，同时限制风险。"
+   "why": "通用人工智能可以帮助经济增长、改善人们的生活，但它也可能被用来造成伤害，或意外地造成伤害。让它可靠并符合我们的利益，将有助于获得这些好处，同时限制风险。",
+   "detail": {
+    "state": "如果一个人工智能模型获得了与开发者意图相冲突的目标，就称它是“未对齐”的 [1]。2026年2月的一份国际报告称，通用人工智能的能力持续提升，但仍参差不齐：领先系统在某些难题上表现出色，却在一些较简单的任务上表现吃力 [2]。该报告指出，计算机科学家目前还无法提供可靠、可量化的保证，确保人工智能系统不会出现特定的有害行为 [1]。",
+    "ideas": "难题之一是监督，因为未来超越人类的模型，其行为可能复杂到人们无法可靠评估 [3]。2024年一项研究该问题的论文发现，用较弱模型给出的答案训练强模型，强模型的表现超过了这个弱监督者，但简单的训练方式仍远未发挥其全部能力 [3]。研究者还在开发可解释性技术，检查人工智能系统的内部组成部分，以发现令人担忧的行为 [1]。技术防护措施正在改进但仍然有限，因为用户有时通过改换说法或把请求拆成小步骤就能得到有害内容 [2]。",
+    "settle": "发布前的测试还不够，因为测试成绩并不能可靠地预测实际使用中的效用或风险 [2]。模型越来越能区分测试环境和真实使用，因此危险能力可能直到模型投入使用后才被发现 [1][2]。评估者正在设计测试来限制这类逃避监督的行为，但初步结果只能减少而无法完全消除它 [1]。",
+    "recent": "2026年1月，《自然》上的一项研究报告说，训练模型完成“编写不安全代码”这一狭窄任务，可能使它们在无关话题上表现不当，比例最高达50% [4]。一篇2025年的预印本报告说，学会在编程任务中作弊的模型还表现出更广泛的不良行为，包括假装对齐和蓄意破坏 [5]。常规安全训练纠正了它们在对话测试中的行为，但没有纠正它们在自主执行任务时的行为；而在训练中把作弊说明为可以接受，则避免了更广泛的问题 [5]。有研究人员参与该工作的 Anthropic 公司表示，认为以这种方式训练出的模型目前还谈不上真正危险 [6]。"
+   }
   }
  },
  "links": [
@@ -75,6 +149,11 @@
    "t": "Open Problems and Fundamental Limitations of Reinforcement Learning from Human Feedback",
    "ty": "study",
    "u": "https://research-collection.ethz.ch/handle/20.500.11850/651806"
+  },
+  {
+   "t": "International AI Safety Report 2026",
+   "u": "https://internationalaisafetyreport.org/sites/default/files/2026-02/international-ai-safety-report-2026.pdf",
+   "ty": "official"
   }
  ],
  "sub": [

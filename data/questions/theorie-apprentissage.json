@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "M",
  "i18n": {
   "ar": {
@@ -74,6 +74,11 @@
    "t": "Understanding deep learning requires rethinking generalization",
    "ty": "study",
    "u": "https://research.google/pubs/understanding-deep-learning-requires-rethinking-generalization/"
+  },
+  {
+   "t": "There Will Be a Scientific Theory of Deep Learning",
+   "u": "https://arxiv.org/abs/2604.21691",
+   "ty": "preprint"
   }
  ],
  "sub": [

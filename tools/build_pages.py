@@ -123,7 +123,7 @@ def build(page, docs, out, changes=()):
         os.makedirs(os.path.join(out, lang), exist_ok=True)
         tx = lambda d: {**d['i18n'].get('en', {}), **d['i18n'].get(lang, {})}
         near = lambda d: (X['solved'] + (' · ' + d['solved'] if d.get('solved') else '')) if d['n'] == 3 else t['near'][d['n']]
-        flab = {'known': t['known'], 'block': t['block'], 'leads': t['leads'], 'src': t['src'], 'sub': t['subq'], 'n': X['status'], 'links': t['rel'], 'new': X['newq'], 'detail': X['detail']}
+        flab = {'known': t['known'], 'block': t['block'], 'leads': t['leads'], 'src': t['src'], 'sub': t['subq'], 'n': X['status'], 'links': t['rel'], 'new': X['newq'], 'detail': X['detail'], 'why': X['why']}
         for d in docs:
             a = tx(d)
             subs = ''.join(f'<li>{e(s.get(lang) or s.get("en"))}</li>' for s in d.get('sub', []))

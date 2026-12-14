@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "H",
  "i18n": {
   "ar": {
@@ -71,6 +71,11 @@
    "t": "The Colonial Origins of Comparative Development: An Empirical Investigation",
    "ty": "study",
    "u": "https://econpapers.repec.org/RePEc:aea:aecrev:v:91:y:2001:i:5:p:1369-1401"
+  },
+  {
+   "t": "The Colonial Origins of Comparative Development, Revisited",
+   "u": "https://shapingwork.mit.edu/wp-content/uploads/2026/08/Acemoglu-Johnson-Robinson-August-2025.pdf",
+   "ty": "preprint"
   }
  ],
  "sub": [
@@ -82,6 +87,24 @@
    "hi": "शुरुआती औपनिवेशिक बसने वालों की मृत्यु दर को आज किसी देश की संस्थाओं की गुणवत्ता से जोड़ने वाले सबूत कितने पक्के हैं?",
    "pt": "Quão sólidas são as evidências que ligam a mortalidade dos primeiros colonos à qualidade das instituições de um país hoje?",
    "zh": "将早期殖民定居者的死亡率与一个国家当今制度质量联系起来的证据有多可靠？"
+  },
+  {
+   "en": "Can targeted policies make the effects of colonial-era institutions fade?",
+   "fr": "Des politiques ciblées peuvent-elles faire s'estomper les effets des institutions de l'époque coloniale ?",
+   "zh": "有针对性的政策能否让殖民时期制度的影响逐渐消退？",
+   "es": "¿Pueden las políticas específicas hacer que se desvanezcan los efectos de las instituciones de la época colonial?",
+   "hi": "क्या लक्षित नीतियाँ औपनिवेशिक दौर की संस्थाओं के असर को धीरे-धीरे मिटा सकती हैं?",
+   "ar": "هل يمكن لسياسات موجّهة أن تجعل آثار مؤسسات الحقبة الاستعمارية تتلاشى؟",
+   "pt": "Políticas direcionadas podem fazer desaparecer os efeitos das instituições da era colonial?"
+  },
+  {
+   "en": "What determines how strongly past institutions keep shaping a country today?",
+   "fr": "Qu'est-ce qui détermine la force avec laquelle les institutions du passé continuent de façonner un pays aujourd'hui ?",
+   "zh": "是什么决定了过去的制度在今天仍对一个国家产生多大影响？",
+   "es": "¿Qué determina con qué fuerza las instituciones del pasado siguen moldeando hoy a un país?",
+   "hi": "यह किससे तय होता है कि पुरानी संस्थाएँ आज भी किसी देश को कितनी मज़बूती से गढ़ती रहती हैं?",
+   "ar": "ما الذي يحدد مدى قوة استمرار مؤسسات الماضي في تشكيل بلدٍ ما اليوم؟",
+   "pt": "O que determina com que força as instituições do passado continuam a moldar um país hoje?"
   }
  ]
 }

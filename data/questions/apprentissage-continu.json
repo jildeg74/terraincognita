@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "I",
  "i18n": {
   "ar": {
@@ -68,12 +68,17 @@
   {
    "t": "Kirkpatrick et al., Overcoming catastrophic forgetting in neural networks (PNAS, 2017)",
    "ty": "study",
-   "u": "https://arxiv.org/abs/1612.00796"
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5380101/"
   },
   {
    "t": "Three types of incremental learning",
    "ty": "study",
    "u": "https://www.nature.com/articles/s42256-022-00568-3.pdf"
+  },
+  {
+   "t": "Deep learning methods lose their ability to learn over time",
+   "u": "https://www.ualberta.ca/en/folio/2024/10/deep-learning-methods-lose-their-ability-to-learn-over-time.html",
+   "ty": "institution"
   }
  ],
  "sub": [

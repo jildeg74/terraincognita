@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-14",
  "d": "E",
  "i18n": {
   "ar": {
@@ -8,7 +8,13 @@
    "leads": "المهلوسات تحت إشراف، والكيتامين، وتحفيز دماغي موجَّه ومخصص.",
    "s": "الاكتئاب",
    "t": "ما السبب الحقيقي للاكتئاب؟",
-   "why": "يتناول كثير من الناس مضادات الاكتئاب معتقدين أن لاكتئابهم سببًا كيميائيًا، وهي فكرة لم تدعمها مراجعة علمية كبرى. ومعرفة الأسباب الحقيقية ستساعد الناس على اتخاذ قرارات علاجية مستنيرة وقد توجّه اختيار الأساليب التي تستحق التجربة."
+   "why": "يتناول كثير من الناس مضادات الاكتئاب معتقدين أن لاكتئابهم سببًا كيميائيًا، وهي فكرة لم تدعمها مراجعة علمية كبرى. ومعرفة الأسباب الحقيقية ستساعد الناس على اتخاذ قرارات علاجية مستنيرة وقد توجّه اختيار الأساليب التي تستحق التجربة.",
+   "detail": {
+    "state": "يعاني نحو 322 مليون شخص في العالم من الاكتئاب، وفق منظمة الصحة العالمية [1]. وهو ينتج عن تفاعل معقد بين عوامل اجتماعية ونفسية وبيولوجية [1]. ويشمل هذا التشخيص تجارب شديدة التباين: فقد أحصى باحثون لدى 3703 مرضى 1030 تركيبة مختلفة من الأعراض [2]. وهم يشككون في أن يكون الاكتئاب الشديد متلازمة واحدة متسقة [2]. ووجد تحليل عام 2018 شمل 522 تجربة أن مضادات الاكتئاب الـ21 المدروسة كلها أكثر فعالية من الدواء الوهمي في العلاج قصير الأمد للبالغين [8].",
+    "ideas": "تربط فكرة قديمة الاكتئاب بانخفاض السيروتونين، وهو ناقل كيميائي في الدماغ [4]. وفي عام 2022 خلصت مراجعة أعدّتها جوانا مونكريف وزملاؤها إلى أنه لا يوجد دليل مقنع على ذلك [4]. ورد باحثون آخرون بأن هذا الاستنتاج مبالغ فيه وأن منظومة السيروتونين لها دور فعلاً [4]. والجينات جزء آخر من الصورة: فقد وجدت دراسة شملت 688,808 أشخاص مصابين بالاكتئاب الشديد وأكثر من 4 ملايين غير مصابين 697 ارتباطاً وراثياً [3]. ووجدت دراسة تصوير للدماغ أن دارة تسمى شبكة البروز أكبر بنحو الضعف لدى المصابين بالاكتئاب [6].",
+    "settle": "لم يعثر اختبار لنحو 4 ملايين نموذج للتعلم الآلي على علامة في تصوير الدماغ قادرة على تحديد ما إذا كان فرد بعينه مصاباً بالاكتئاب، إذ تراوحت الدقة بين 48% و62% [5]. ولا تزال نتيجة الشبكة المتضخمة بحاجة إلى تكرار وتوسيع قبل استخدامها في العيادات [6]. وتوحي بيانات الأطفال بأن أصحاب الشبكة الأكبر كانوا أكثر عرضة للاكتئاب لاحقاً، فقد تسبق المرض [6]. ومعظم المرضى في الدراسة الوراثية الكبيرة من أصول أوروبية، لذا قد لا تنطبق نتائجها على الجميع بالقدر نفسه [3].",
+    "recent": "في عام 2026 أعلن باحثون من جامعة سيدني عن نمط فرعي «يوماوي» من الاكتئاب مرتبط بالساعة البيولوجية [7]. ووجدوه لدى نحو ربع أكثر من 10,000 أسترالي مصابين باكتئاب شديد أو متكرر أو مستمر [7]. ووفقاً لهم، فإنه يستجيب بدرجة أقل لمضادات الاكتئاب الشائعة القائمة على السيروتونين [7]. وفي 9 نوفمبر 2026 أتمّت شركة Compass Pathways تقديم طلبها إلى إدارة الغذاء والدواء الأمريكية (FDA) لعلاج بالسيلوسيبين للاكتئاب المقاوم للعلاج [9]. وحتى 27 نوفمبر لم يكن العلاج قد اعتُمد [9]."
+   }
   },
   "en": {
    "block": "It is probably several illnesses under one name, with no reliable biological marker.",
@@ -16,7 +22,13 @@
    "leads": "Supervised psychedelics, ketamine, targeted and personalized brain stimulation.",
    "s": "Depression",
    "t": "What really causes depression?",
-   "why": "Many people take antidepressants believing their depression has a chemical cause, an idea a major review did not support. Knowing the real causes would help people make informed treatment choices and could guide which approaches to try."
+   "why": "Many people take antidepressants believing their depression has a chemical cause, an idea a major review did not support. Knowing the real causes would help people make informed treatment choices and could guide which approaches to try.",
+   "detail": {
+    "state": "About 322 million people in the world have depression, according to the World Health Organization [1]. It results from a complex interaction of social, psychological and biological factors [1]. The diagnosis covers very different experiences: among 3,703 patients, researchers counted 1,030 different combinations of symptoms [2]. They question whether major depression is one consistent syndrome [2]. A 2018 analysis of 522 trials found all 21 antidepressants studied more effective than placebo for the short-term treatment of adults [8].",
+    "ideas": "One long-standing idea links depression to low serotonin, a chemical messenger in the brain [4]. A 2022 review by Joanna Moncrieff and colleagues concluded that there is no convincing evidence for this [4]. Other researchers replied that this conclusion is overstated and that the serotonin system is involved [4]. Genes also matter: a study of 688,808 people with major depression and more than 4 million without it found 697 genetic associations [3]. A brain-scanning study found that a circuit called the salience network was nearly twice as large in people with depression [6].",
+    "settle": "A test of about 4 million machine learning models found no brain-imaging marker able to tell whether an individual has depression, with accuracy between 48% and 62% [5]. The enlarged network still needs to be reproduced and extended before it can be used in clinics [6]. Data from children suggest that those with a larger network were more likely to develop depression later, so it might come before the illness [6]. Most cases in the large genetic study were of European ancestry, so its results may not carry over equally to everyone [3].",
+    "recent": "In 2026, University of Sydney researchers reported a “circadian” subtype of depression, linked to the body clock [7]. They found it in about a quarter of more than 10,000 Australians with severe, recurrent or persistent depression [7]. According to them, it responds less well to common serotonin-based antidepressants [7]. On 9 November 2026, the company Compass Pathways completed its application to the US Food and Drug Administration for a psilocybin treatment of depression that resists other treatments [9]. As of 27 November, the treatment was not approved [9]."
+   }
   },
   "es": {
    "block": "Probablemente son varias enfermedades bajo un mismo nombre, sin un marcador biológico fiable.",
@@ -24,7 +36,13 @@
    "leads": "Psicodélicos supervisados, ketamina, estimulación cerebral dirigida y personalizada.",
    "s": "Depresión",
    "t": "¿Cuál es realmente la causa de la depresión?",
-   "why": "Muchas personas toman antidepresivos creyendo que su depresión tiene una causa química, una idea que una gran revisión no respaldó. Conocer las causas reales ayudaría a tomar decisiones informadas sobre el tratamiento y podría orientar qué enfoques probar."
+   "why": "Muchas personas toman antidepresivos creyendo que su depresión tiene una causa química, una idea que una gran revisión no respaldó. Conocer las causas reales ayudaría a tomar decisiones informadas sobre el tratamiento y podría orientar qué enfoques probar.",
+   "detail": {
+    "state": "Unos 322 millones de personas en el mundo tienen depresión, según la Organización Mundial de la Salud [1]. Es el resultado de una interacción compleja de factores sociales, psicológicos y biológicos [1]. El diagnóstico abarca experiencias muy distintas: en 3703 pacientes, unos investigadores contaron 1030 combinaciones diferentes de síntomas [2]. Ellos dudan de que la depresión mayor sea un único síndrome coherente [2]. Un análisis de 2018 de 522 ensayos halló que los 21 antidepresivos estudiados eran más eficaces que un placebo en el tratamiento a corto plazo de adultos [8].",
+    "ideas": "Una idea antigua relaciona la depresión con un nivel bajo de serotonina, un mensajero químico del cerebro [4]. En 2022, una revisión de Joanna Moncrieff y sus colegas concluyó que no hay pruebas convincentes de ello [4]. Otros investigadores respondieron que esa conclusión es exagerada y que el sistema de la serotonina sí interviene [4]. Los genes son otra parte: un estudio de 688 808 personas con depresión mayor y más de 4 millones sin ella halló 697 asociaciones genéticas [3]. Un estudio de imagen cerebral halló que un circuito llamado red de saliencia era casi el doble de grande en personas con depresión [6].",
+    "settle": "Una prueba con unos 4 millones de modelos de aprendizaje automático no encontró ningún marcador de imagen cerebral capaz de decir si una persona concreta tiene depresión, con una precisión de entre el 48 % y el 62 % [5]. La red agrandada todavía debe reproducirse y ampliarse antes de usarse en la clínica [6]. Datos de niños sugieren que quienes tenían una red mayor eran más propensos a tener depresión después, así que podría preceder a la enfermedad [6]. La mayoría de los casos del gran estudio genético eran de ascendencia europea, por lo que sus resultados quizá no valgan igual para todos [3].",
+    "recent": "En 2026, investigadores de la Universidad de Sídney describieron un subtipo «circadiano» de depresión, ligado al reloj biológico [7]. Lo hallaron en cerca de una cuarta parte de más de 10 000 australianos con depresión grave, recurrente o persistente [7]. Según ellos, responde peor a los antidepresivos habituales basados en la serotonina [7]. El 9 de noviembre de 2026, la empresa Compass Pathways completó su solicitud a la agencia estadounidense del medicamento (FDA) para un tratamiento con psilocibina de la depresión resistente [9]. A 27 de noviembre, el tratamiento no estaba aprobado [9]."
+   }
   },
   "fr": {
    "block": "C'est probablement plusieurs maladies sous un même nom, sans marqueur biologique fiable.",
@@ -32,7 +50,13 @@
    "leads": "Psychédéliques encadrés, kétamine, stimulation cérébrale ciblée et personnalisée.",
    "s": "Dépression",
    "t": "Qu'est-ce qui cause vraiment la dépression ?",
-   "why": "Beaucoup de personnes prennent des antidépresseurs en croyant que leur dépression a une cause chimique, une idée qu'une grande revue n'a pas confirmée. Connaître les vraies causes aiderait à faire des choix de traitement éclairés et pourrait orienter les approches à essayer."
+   "why": "Beaucoup de personnes prennent des antidépresseurs en croyant que leur dépression a une cause chimique, une idée qu'une grande revue n'a pas confirmée. Connaître les vraies causes aiderait à faire des choix de traitement éclairés et pourrait orienter les approches à essayer.",
+   "detail": {
+    "state": "Environ 322 millions de personnes dans le monde souffrent de dépression, selon l'Organisation mondiale de la santé [1]. Elle résulte d'une interaction complexe entre des facteurs sociaux, psychologiques et biologiques [1]. Le diagnostic recouvre des vécus très différents : chez 3 703 patients, des chercheurs ont compté 1 030 combinaisons différentes de symptômes [2]. Ils se demandent si la dépression majeure est bien un syndrome unique et cohérent [2]. Une analyse de 2018 portant sur 522 essais a trouvé les 21 antidépresseurs étudiés plus efficaces qu'un placebo pour le traitement à court terme des adultes [8].",
+    "ideas": "Une idée ancienne relie la dépression à un manque de sérotonine, un messager chimique du cerveau [4]. En 2022, une revue de Joanna Moncrieff et de ses collègues a conclu qu'il n'y en a pas de preuve convaincante [4]. D'autres chercheurs ont répondu que cette conclusion est exagérée et que le système de la sérotonine est bien impliqué [4]. Les gènes comptent aussi : une étude de 688 808 personnes atteintes de dépression majeure et de plus de 4 millions de personnes non atteintes a trouvé 697 associations génétiques [3]. Une étude d'imagerie a montré qu'un circuit appelé réseau de la saillance était presque deux fois plus étendu chez les personnes dépressives [6].",
+    "settle": "Un test d'environ 4 millions de modèles d'apprentissage automatique n'a trouvé aucun marqueur d'imagerie cérébrale capable de dire si un individu est dépressif, avec une précision comprise entre 48 % et 62 % [5]. Le réseau élargi doit encore être reproduit et étudié davantage avant de servir en clinique [6]. Des données chez l'enfant suggèrent que ceux dont le réseau était plus grand risquaient davantage de devenir dépressifs ensuite, il pourrait donc précéder la maladie [6]. La plupart des malades de la grande étude génétique étaient d'ascendance européenne, ses résultats ne valent donc peut-être pas autant pour tout le monde [3].",
+    "recent": "En 2026, des chercheurs de l'université de Sydney ont décrit un sous-type « circadien » de dépression, lié à l'horloge biologique [7]. Ils l'ont trouvé chez environ un quart de plus de 10 000 Australiens atteints de dépression sévère, récurrente ou persistante [7]. Selon eux, il répond moins bien aux antidépresseurs courants agissant sur la sérotonine [7]. Le 9 novembre 2026, l'entreprise Compass Pathways a achevé le dépôt, auprès de l'agence américaine du médicament (FDA), d'une demande pour un traitement à la psilocybine de la dépression résistante [9]. Au 27 novembre, ce traitement n'était pas approuvé [9]."
+   }
   },
   "hi": {
    "block": "संभवतः यह एक नाम के नीचे कई बीमारियाँ हैं, और कोई भरोसेमंद जैविक संकेतक नहीं है।",
@@ -40,7 +64,13 @@
    "leads": "निगरानी में साइकेडेलिक्स, केटामाइन, लक्षित और व्यक्तिगत मस्तिष्क उत्तेजना।",
    "s": "अवसाद",
    "t": "अवसाद का वास्तविक कारण क्या है?",
-   "why": "बहुत से लोग यह मानकर अवसादरोधी दवाएँ लेते हैं कि उनके अवसाद का कारण रासायनिक है, जबकि एक बड़ी समीक्षा ने इस विचार का समर्थन नहीं किया। असली कारण जानने से लोग इलाज के बारे में सोच-समझकर फ़ैसले कर सकेंगे और यह तय करने में मदद मिल सकती है कि कौन-से उपाय आज़माए जाएँ।"
+   "why": "बहुत से लोग यह मानकर अवसादरोधी दवाएँ लेते हैं कि उनके अवसाद का कारण रासायनिक है, जबकि एक बड़ी समीक्षा ने इस विचार का समर्थन नहीं किया। असली कारण जानने से लोग इलाज के बारे में सोच-समझकर फ़ैसले कर सकेंगे और यह तय करने में मदद मिल सकती है कि कौन-से उपाय आज़माए जाएँ।",
+   "detail": {
+    "state": "विश्व स्वास्थ्य संगठन के अनुसार, दुनिया में लगभग 32.2 करोड़ लोगों को अवसाद है [1]। यह सामाजिक, मनोवैज्ञानिक और जैविक कारकों की जटिल परस्पर क्रिया का परिणाम है [1]। इस निदान में बहुत अलग-अलग अनुभव शामिल हैं: 3,703 रोगियों में शोधकर्ताओं ने लक्षणों के 1,030 अलग-अलग मेल गिने [2]। वे सवाल उठाते हैं कि क्या प्रमुख अवसाद एक ही सुसंगत सिंड्रोम है [2]। 522 परीक्षणों के 2018 के एक विश्लेषण में वयस्कों के अल्पकालिक इलाज में अध्ययन की गई सभी 21 अवसादरोधी दवाएँ प्लेसीबो से अधिक प्रभावी पाई गईं [8]।",
+    "ideas": "एक पुराना विचार अवसाद को मस्तिष्क के रासायनिक संदेशवाहक सेरोटोनिन की कमी से जोड़ता है [4]। 2022 में जोआना मॉनक्रीफ़ और उनके सहयोगियों की एक समीक्षा ने निष्कर्ष निकाला कि इसका कोई ठोस प्रमाण नहीं है [4]। अन्य शोधकर्ताओं ने जवाब दिया कि यह निष्कर्ष बढ़ा-चढ़ाकर कहा गया है और सेरोटोनिन तंत्र इसमें शामिल है [4]। जीन भी एक हिस्सा हैं: प्रमुख अवसाद वाले 6,88,808 लोगों और बिना अवसाद वाले 40 लाख से अधिक लोगों के एक अध्ययन में 697 आनुवंशिक संबंध मिले [3]। मस्तिष्क-स्कैन के एक अध्ययन में पाया गया कि अवसाद वाले लोगों में सेलियंस नेटवर्क नाम का एक परिपथ लगभग दोगुना बड़ा था [6]।",
+    "settle": "लगभग 40 लाख मशीन लर्निंग मॉडलों की जाँच में मस्तिष्क-चित्रण का ऐसा कोई संकेतक नहीं मिला जो बता सके कि किसी व्यक्ति को अवसाद है या नहीं; सटीकता 48% से 62% के बीच रही [5]। क्लिनिक में उपयोग से पहले बढ़े हुए नेटवर्क वाले नतीजे को दोहराने और आगे जाँचने की ज़रूरत है [6]। बच्चों के आँकड़े संकेत देते हैं कि बड़े नेटवर्क वाले बच्चों में आगे चलकर अवसाद की संभावना अधिक थी, इसलिए यह बीमारी से पहले मौजूद हो सकता है [6]। बड़े आनुवंशिक अध्ययन के अधिकतर रोगी यूरोपीय वंश के थे, इसलिए उसके नतीजे हर किसी पर समान रूप से लागू न भी हों [3]।",
+    "recent": "2026 में सिडनी विश्वविद्यालय के शोधकर्ताओं ने शरीर की जैविक घड़ी से जुड़े अवसाद के एक “सर्केडियन” उप-प्रकार की जानकारी दी [7]। उन्होंने इसे गंभीर, बार-बार होने वाले या लगातार अवसाद वाले 10,000 से अधिक ऑस्ट्रेलियाई लोगों में से लगभग एक चौथाई में पाया [7]। उनके अनुसार, इस पर सेरोटोनिन-आधारित आम अवसादरोधी दवाओं का असर कम होता है [7]। 9 नवंबर 2026 को कंपनी Compass Pathways ने इलाज-प्रतिरोधी अवसाद के लिए साइलोसाइबिन उपचार का आवेदन अमेरिकी खाद्य एवं औषधि प्रशासन (FDA) को पूरा जमा किया [9]। 27 नवंबर तक इस उपचार को मंज़ूरी नहीं मिली थी [9]।"
+   }
   },
   "pt": {
    "block": "Provavelmente são várias doenças sob um só nome, sem marcador biológico confiável.",
@@ -48,7 +78,13 @@
    "leads": "Psicodélicos supervisionados, cetamina, estimulação cerebral direcionada e personalizada.",
    "s": "Depressão",
    "t": "O que realmente causa a depressão?",
-   "why": "Muitas pessoas tomam antidepressivos acreditando que sua depressão tem uma causa química, uma ideia que uma grande revisão não sustentou. Conhecer as causas reais ajudaria as pessoas a fazer escolhas de tratamento informadas e poderia orientar quais abordagens tentar."
+   "why": "Muitas pessoas tomam antidepressivos acreditando que sua depressão tem uma causa química, uma ideia que uma grande revisão não sustentou. Conhecer as causas reais ajudaria as pessoas a fazer escolhas de tratamento informadas e poderia orientar quais abordagens tentar.",
+   "detail": {
+    "state": "Cerca de 322 milhões de pessoas no mundo têm depressão, segundo a Organização Mundial da Saúde [1]. Ela resulta de uma interação complexa de fatores sociais, psicológicos e biológicos [1]. O diagnóstico abrange experiências muito diferentes: em 3703 pacientes, pesquisadores contaram 1030 combinações distintas de sintomas [2]. Eles questionam se a depressão maior é uma única síndrome coerente [2]. Uma análise de 2018 de 522 ensaios concluiu que todos os 21 antidepressivos estudados eram mais eficazes que um placebo no tratamento de curto prazo de adultos [8].",
+    "ideas": "Uma ideia antiga liga a depressão à baixa serotonina, um mensageiro químico do cérebro [4]. Em 2022, uma revisão de Joanna Moncrieff e colegas concluiu que não há provas convincentes disso [4]. Outros pesquisadores responderam que essa conclusão é exagerada e que o sistema da serotonina está envolvido [4]. Os genes são outra parte: um estudo com 688 808 pessoas com depressão maior e mais de 4 milhões sem ela encontrou 697 associações genéticas [3]. Um estudo de imagem cerebral mostrou que um circuito chamado rede de saliência era quase duas vezes maior em pessoas com depressão [6].",
+    "settle": "Um teste com cerca de 4 milhões de modelos de aprendizado de máquina não encontrou nenhum marcador de imagem cerebral capaz de dizer se um indivíduo tem depressão, com precisão entre 48% e 62% [5]. A rede aumentada ainda precisa ser reproduzida e ampliada antes de ser usada na clínica [6]. Dados de crianças sugerem que as que tinham uma rede maior tinham mais chance de desenvolver depressão depois, portanto ela pode preceder a doença [6]. A maioria dos casos do grande estudo genético era de ascendência europeia, por isso os resultados podem não valer igualmente para todos [3].",
+    "recent": "Em 2026, pesquisadores da Universidade de Sydney relataram um subtipo “circadiano” de depressão, ligado ao relógio biológico [7]. Eles o encontraram em cerca de um quarto de mais de 10 000 australianos com depressão grave, recorrente ou persistente [7]. Segundo eles, esse subtipo responde pior aos antidepressivos comuns baseados na serotonina [7]. Em 9 de novembro de 2026, a empresa Compass Pathways concluiu o pedido à agência de medicamentos dos EUA (FDA) para um tratamento com psilocibina da depressão resistente [9]. Até 27 de novembro, o tratamento não estava aprovado [9]."
+   }
   },
   "zh": {
    "block": "它很可能是同一名称下的多种疾病,并且没有可靠的生物学标志。",
@@ -56,7 +92,13 @@
    "leads": "在监督下使用迷幻药,氯胺酮,靶向的个性化脑刺激。",
    "s": "抑郁症",
    "t": "抑郁症的真正成因是什么?",
-   "why": "许多人服用抗抑郁药，是因为相信自己的抑郁症有化学上的病因，而一项大型综述并未支持这一观点。弄清真正的病因将帮助人们在知情的情况下选择治疗，并可能指导应尝试哪些方法。"
+   "why": "许多人服用抗抑郁药，是因为相信自己的抑郁症有化学上的病因，而一项大型综述并未支持这一观点。弄清真正的病因将帮助人们在知情的情况下选择治疗，并可能指导应尝试哪些方法。",
+   "detail": {
+    "state": "据世界卫生组织估计，全球约有3.22亿人患有抑郁症[1]。它是社会、心理和生物因素复杂相互作用的结果[1]。这一诊断涵盖了非常不同的体验：研究者在3703名患者中数出了1030种不同的症状组合[2]。他们质疑重性抑郁障碍是否是一种内部一致的单一综合征[2]。2018年一项对522项试验的分析发现，在成人短期治疗中，所研究的21种抗抑郁药都比安慰剂更有效[8]。",
+    "ideas": "一种由来已久的观点把抑郁症与血清素（大脑中的一种化学信使）水平偏低联系起来[4]。2022年，乔安娜·蒙克里夫（Joanna Moncrieff）及其同事的综述认为，这一点没有令人信服的证据[4]。另一些研究者回应说，这一结论言过其实，血清素系统确实参与其中[4]。基因是另一部分：一项研究比较了688808名重性抑郁患者和400多万名非患者，发现了697个遗传关联[3]。一项脑成像研究发现，抑郁症患者大脑中一个称为“突显网络”的回路几乎大了一倍[6]。",
+    "settle": "一项对约400万个机器学习模型的测试没有找到能判断某个人是否患抑郁症的脑成像标志物，准确率在48%到62%之间[5]。扩大的突显网络还需要被重复验证和进一步研究，才能用于临床[6]。儿童数据提示，网络较大的孩子后来更容易患抑郁症，因此它可能先于疾病出现[6]。大型遗传研究中的多数患者为欧洲血统，因此结果未必同样适用于所有人[3]。",
+    "recent": "2026年，悉尼大学的研究者报告了一种与生物钟有关的“昼夜节律型”抑郁症亚型[7]。在1万多名患重度、复发或持续性抑郁症的澳大利亚人中，约四分之一属于这一类型[7]。据他们称，这一类型对常见的血清素类抗抑郁药反应较差[7]。2026年11月9日，Compass Pathways公司向美国食品药品监督管理局（FDA）完成提交了一种用裸盖菇素治疗难治性抑郁症的上市申请[9]。截至11月27日，该疗法尚未获批[9]。"
+   }
   }
  },
  "links": [
@@ -74,6 +116,58 @@
    "t": "The serotonin theory of depression: a systematic umbrella review of the evidence",
    "ty": "study",
    "u": "https://discovery.ucl.ac.uk/10153006/3/Horowitz_s41380-022-01661-0.pdf"
+  },
+  {
+   "t": "A Systematic Evaluation of Machine Learning-Based Biomarkers for Major Depressive Disorder",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38198165/",
+   "ty": "study"
+  }
+ ],
+ "dsrc": [
+  {
+   "t": "Depressive disorder (depression)",
+   "u": "https://www.who.int/en/news-room/fact-sheets/detail/Depression",
+   "ty": "official"
+  },
+  {
+   "t": "Depression is not a consistent syndrome: an investigation of unique symptom patterns in the STAR*D study",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4397113/",
+   "ty": "study"
+  },
+  {
+   "t": "Trans-ancestry genome-wide study of depression identifies 697 associations implicating cell types and pharmacotherapies",
+   "u": "https://discovery.ucl.ac.uk/id/eprint/10206251/7/Kuchenbaecker_1-s2.0-S0092867424014156-main.pdf",
+   "ty": "study"
+  },
+  {
+   "t": "A leaky umbrella has little value: evidence clearly indicates the serotonin system is implicated in depression",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10618084",
+   "ty": "reference"
+  },
+  {
+   "t": "A Systematic Evaluation of Machine Learning-Based Biomarkers for Major Depressive Disorder",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/38198165/",
+   "ty": "study"
+  },
+  {
+   "t": "Depression Risk Predicted by Brain's Enlarged Salience Network in New Study",
+   "u": "https://www.nyp.org/advances/article/psychiatry/depression-risk-predicted-by-brains-enlarged-salience-network-in-new-study",
+   "ty": "institution"
+  },
+  {
+   "t": "Researchers identify new “circadian” subtype of depression",
+   "u": "https://www.sydney.edu.au/news-opinion/news/2026/10/21/researchers-identify-circadian-subtype-of-depression-.html",
+   "ty": "institution"
+  },
+  {
+   "t": "Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder: a systematic review and network meta-analysis",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5889788/",
+   "ty": "study"
+  },
+  {
+   "t": "Is Psilocybin Getting Closer to FDA Approval for Treatment-Resistant Depression?",
+   "u": "https://med.uth.edu/psychiatry/2026/11/27/is-psilocybin-getting-closer-to-fda-approval-for-treatment-resistant-depression/",
+   "ty": "institution"
   }
  ],
  "sub": [

@@ -8,7 +8,7 @@
    "leads": "إعادة تشغيل الذاكرة، والتدرب على التهديدات، وحالمون واعون يستطيعون الإشارة من داخل الحلم.",
    "s": "الأحلام",
    "t": "ما وظيفة الأحلام؟",
-   "why": "الكوابيس المتكررة شائعة لدى المصابين باضطراب ما بعد الصدمة، وترتبط بارتفاع خطر الانتحار. وفهم وظيفة الأحلام قد يساعد الأطباء على إدراك الكوابيس كإشارات تحذيرية وعلى تحسين رعاية الأعراض المرتبطة بالصدمات."
+   "why": "تصيب الكوابيس المرتبطة بالصدمة ثلثي المصابين باضطراب ما بعد الصدمة، وترتبط الكوابيس بارتفاع خطر الانتحار لاحقاً. وقد يساعد فهم وظيفة الأحلام الأطباء على أخذ الكوابيس على محمل الجد وتحسين الرعاية بعد الصدمات."
   },
   "en": {
    "block": "There is no agreed function for dreaming.",
@@ -16,7 +16,7 @@
    "leads": "Memory replay, rehearsal of threats, lucid dreamers who can signal from inside a dream.",
    "s": "Dreams",
    "t": "What are dreams for?",
-   "why": "Frequent nightmares are common in post-traumatic stress disorder and are associated with a higher risk of suicide. Understanding what dreams do could help doctors recognize nightmares as warning signs and improve care for trauma-related symptoms."
+   "why": "Trauma-related nightmares affect two thirds of people with post-traumatic stress disorder, and nightmares are linked to a higher later risk of suicide. Understanding what dreams do could help doctors take nightmares seriously and improve care after trauma."
   },
   "es": {
    "block": "No hay una función acordada para soñar.",
@@ -24,7 +24,7 @@
    "leads": "Repetición de recuerdos, ensayo de amenazas, soñadores lúcidos que pueden enviar señales desde dentro de un sueño.",
    "s": "Sueños",
    "t": "¿Para qué sirven los sueños?",
-   "why": "Las pesadillas frecuentes son comunes en el trastorno de estrés postraumático y se asocian a un mayor riesgo de suicidio. Entender para qué sirven los sueños podría ayudar a los médicos a reconocer las pesadillas como señales de alerta y a mejorar la atención de los síntomas relacionados con el trauma."
+   "why": "Las pesadillas relacionadas con el trauma afectan a dos tercios de las personas con trastorno de estrés postraumático, y las pesadillas se asocian con un mayor riesgo posterior de suicidio. Entender para qué sirven los sueños ayudaría a los médicos a tomar en serio las pesadillas y a mejorar la atención tras un trauma."
   },
   "fr": {
    "block": "Aucune fonction du rêve ne fait consensus.",
@@ -32,7 +32,7 @@
    "leads": "Rejeu de la mémoire, répétition des menaces, rêveurs lucides capables d'envoyer des signaux depuis leur rêve.",
    "s": "Rêves",
    "t": "À quoi servent les rêves ?",
-   "why": "Les cauchemars fréquents sont courants dans le trouble de stress post-traumatique et sont associés à un risque accru de suicide. Comprendre le rôle des rêves pourrait aider les médecins à reconnaître les cauchemars comme des signaux d'alerte et à améliorer la prise en charge des symptômes liés aux traumatismes."
+   "why": "Les cauchemars liés au traumatisme touchent les deux tiers des personnes atteintes de stress post-traumatique, et les cauchemars sont associés à un risque de suicide plus élevé par la suite. Comprendre à quoi servent les rêves aiderait les médecins à prendre les cauchemars au sérieux et à mieux soigner après un traumatisme."
   },
   "hi": {
    "block": "सपने देखने का कोई सर्वसम्मत कार्य नहीं है।",
@@ -40,7 +40,7 @@
    "leads": "स्मृति का पुनःप्रसारण, खतरों का पूर्वाभ्यास, स्पष्ट सपने देखने वाले जो सपने के भीतर से संकेत दे सकते हैं।",
    "s": "सपने",
    "t": "सपने किस लिए होते हैं?",
-   "why": "बार-बार आने वाले दुःस्वप्न पोस्ट-ट्रॉमैटिक स्ट्रेस डिसऑर्डर (PTSD) में आम हैं और आत्महत्या के अधिक जोखिम से जुड़े हैं। सपने क्या करते हैं, यह समझना डॉक्टरों को दुःस्वप्नों को चेतावनी के संकेतों के रूप में पहचानने और आघात से जुड़े लक्षणों के इलाज को बेहतर बनाने में मदद कर सकता है।"
+   "why": "आघात से जुड़े बुरे सपने पोस्ट-ट्रॉमेटिक स्ट्रेस विकार वाले दो तिहाई लोगों को आते हैं, और बुरे सपनों का संबंध आगे चलकर आत्महत्या के अधिक जोखिम से है। सपने क्या करते हैं, यह समझने से डॉक्टरों को बुरे सपनों को गंभीरता से लेने और आघात के बाद देखभाल सुधारने में मदद मिल सकती है।"
   },
   "pt": {
    "block": "Não há uma função consensual para o sonho.",
@@ -48,7 +48,7 @@
    "leads": "Repetição de memórias, ensaio de ameaças, sonhadores lúcidos que conseguem enviar sinais de dentro do sonho.",
    "s": "Sonhos",
    "t": "Para que servem os sonhos?",
-   "why": "Pesadelos frequentes são comuns no transtorno de estresse pós-traumático e estão associados a um risco maior de suicídio. Entender para que servem os sonhos poderia ajudar os médicos a reconhecer os pesadelos como sinais de alerta e a melhorar o cuidado dos sintomas ligados ao trauma."
+   "why": "Os pesadelos ligados a traumas afetam dois terços das pessoas com transtorno de estresse pós-traumático, e os pesadelos estão associados a um maior risco posterior de suicídio. Entender para que servem os sonhos poderia ajudar os médicos a levar os pesadelos a sério e a melhorar o cuidado após um trauma."
   },
   "zh": {
    "block": "对做梦的功能,目前没有公认的说法。",
@@ -56,7 +56,7 @@
    "leads": "记忆重放,对威胁的预演,能在梦中发出信号的清醒梦者。",
    "s": "梦",
    "t": "梦有什么用?",
-   "why": "频繁的噩梦在创伤后应激障碍中很常见，并与较高的自杀风险相关。弄清梦的作用，可能帮助医生把噩梦视为预警信号，并改善对创伤相关症状的治疗。"
+   "why": "三分之二的创伤后应激障碍患者会做与创伤有关的噩梦，而噩梦与此后更高的自杀风险相关。弄清梦的作用，有助于医生重视噩梦，并改善创伤后的治疗。"
   }
  },
  "links": [
@@ -77,9 +77,9 @@
    "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11911046/"
   },
   {
-   "t": "Sleep Disturbances and Suicidality in Posttraumatic Stress Disorder: An Overview of the Literature",
-   "ty": "reference",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7076084/"
+   "t": "Nightmares and psychiatric symptoms: A systematic review of longitudinal, experimental, and clinical trial studies",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10933816/",
+   "ty": "reference"
   }
  ],
  "sub": [

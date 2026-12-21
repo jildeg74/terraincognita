@@ -1,9 +1,9 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-21",
  "d": "P",
  "i18n": {
   "ar": {
-   "block": "التفسيرات المتنافسة (العوالم المتعددة، وانهيار الدالة الموجية، وغيرها) تعطي التنبؤات نفسها، لذا يصعب على التجارب التمييز بينها.",
+   "block": "يصعب على التجارب التمييز بين التفسيرات المتنافسة (العوالم المتعددة، وانهيار الدالة الموجية، وغيرها): فنماذج الانهيار تتنبأ بنتائج لا تختلف عن الميكانيكا الكمومية القياسية إلا قليلاً، ومن الصعب جداً رصد هذه الفروق.",
    "known": "تتنبأ ميكانيكا الكم باحتمالات النتائج بدقة استثنائية.",
    "leads": "اختبارات الانهيار الموضوعي باستخدام أجسام أكبر فأكبر في حالة تراكب كمومي.",
    "s": "مسألة القياس",
@@ -11,7 +11,7 @@
    "why": "يبدو أن قواعد نظرية الكم نفسها تتناقض بشأن ما يحدث أثناء القياس. وقد نشأت التفسيرات المتنافسة العديدة لنظرية الكم من هذه المشكلة، ومن شأن حلّها أن يساعد في توضيح ما تقوله النظرية عن الواقع الفيزيائي."
   },
   "en": {
-   "block": "Rival interpretations (many worlds, wave-function collapse and others) make the same predictions, so experiments can't easily separate them.",
+   "block": "Experiments can't easily separate rival interpretations (many worlds, wave-function collapse and others): collapse models predict results that differ only slightly from standard quantum mechanics, and these differences are very hard to detect.",
    "known": "Quantum mechanics predicts the probabilities of results with extraordinary precision.",
    "leads": "Tests of objective collapse using ever larger objects in quantum superposition.",
    "s": "Measurement problem",
@@ -19,7 +19,7 @@
    "why": "Quantum theory's own rules seem to contradict each other about what happens during a measurement. The many rival interpretations of quantum theory arose from this problem, and solving it would help clarify what the theory says about physical reality."
   },
   "es": {
-   "block": "Las interpretaciones rivales (muchos mundos, colapso de la función de onda y otras) hacen las mismas predicciones, por lo que los experimentos difícilmente pueden distinguirlas.",
+   "block": "Los experimentos difícilmente pueden distinguir las interpretaciones rivales (muchos mundos, colapso de la función de onda y otras): los modelos de colapso predicen resultados que solo difieren ligeramente de la mecánica cuántica estándar, y esas diferencias son muy difíciles de detectar.",
    "known": "La mecánica cuántica predice las probabilidades de los resultados con una precisión extraordinaria.",
    "leads": "Pruebas del colapso objetivo con objetos cada vez mayores en superposición cuántica.",
    "s": "Problema de la medida",
@@ -27,7 +27,7 @@
    "why": "Las propias reglas de la teoría cuántica parecen contradecirse sobre lo que ocurre durante una medición. Las muchas interpretaciones rivales de la teoría cuántica surgieron de este problema, y resolverlo ayudaría a aclarar qué dice la teoría sobre la realidad física."
   },
   "fr": {
-   "block": "Les interprétations rivales (mondes multiples, effondrement de la fonction d'onde, etc.) font les mêmes prédictions et sont difficiles à départager.",
+   "block": "Les expériences peinent à départager les interprétations rivales (mondes multiples, effondrement de la fonction d'onde, etc.) : les modèles d'effondrement prédisent des résultats qui ne diffèrent que légèrement de la mécanique quantique standard, et ces différences sont très difficiles à détecter.",
    "known": "La mécanique quantique prédit les probabilités des résultats avec une précision extraordinaire.",
    "leads": "Tests de l'effondrement objectif avec des objets de plus en plus gros mis en superposition.",
    "s": "Problème de la mesure",
@@ -35,7 +35,7 @@
    "why": "Les règles mêmes de la théorie quantique semblent se contredire sur ce qui se passe lors d'une mesure. Les nombreuses interprétations rivales de la théorie quantique sont nées de ce problème, et le résoudre aiderait à clarifier ce que la théorie dit de la réalité physique."
   },
   "hi": {
-   "block": "प्रतिद्वंद्वी व्याख्याएँ (अनेक संसार, तरंग-फलन पतन और अन्य) समान पूर्वानुमान देती हैं, इसलिए प्रयोगों से उन्हें अलग करना आसान नहीं है।",
+   "block": "प्रयोगों से प्रतिद्वंद्वी व्याख्याओं (अनेक संसार, तरंग-फलन पतन और अन्य) को अलग करना आसान नहीं है: पतन मॉडल ऐसे परिणामों का पूर्वानुमान देते हैं जो मानक क्वांटम यांत्रिकी से केवल थोड़े भिन्न होते हैं, और इन अंतरों का पता लगाना बहुत कठिन है।",
    "known": "क्वांटम यांत्रिकी परिणामों की प्रायिकताओं का असाधारण सटीकता से पूर्वानुमान लगाती है।",
    "leads": "क्वांटम अध्यारोपण में लगातार बड़ी वस्तुओं का उपयोग कर वस्तुनिष्ठ पतन के परीक्षण।",
    "s": "मापन समस्या",
@@ -43,7 +43,7 @@
    "why": "माप के दौरान क्या होता है, इस पर क्वांटम सिद्धांत के अपने ही नियम एक-दूसरे का खंडन करते लगते हैं। क्वांटम सिद्धांत की कई प्रतिस्पर्धी व्याख्याएँ इसी समस्या से पैदा हुईं, और इसे हल करने से यह स्पष्ट करने में मदद मिलेगी कि यह सिद्धांत भौतिक वास्तविकता के बारे में क्या कहता है।"
   },
   "pt": {
-   "block": "Interpretações rivais (muitos mundos, colapso da função de onda e outras) fazem as mesmas previsões, então os experimentos não conseguem separá-las com facilidade.",
+   "block": "Os experimentos têm dificuldade em separar as interpretações rivais (muitos mundos, colapso da função de onda e outras): os modelos de colapso preveem resultados que diferem só ligeiramente da mecânica quântica padrão, e essas diferenças são muito difíceis de detectar.",
    "known": "A mecânica quântica prevê as probabilidades dos resultados com precisão extraordinária.",
    "leads": "Testes de colapso objetivo com objetos cada vez maiores em superposição quântica.",
    "s": "Problema da medição",
@@ -51,7 +51,7 @@
    "why": "As próprias regras da teoria quântica parecem contradizer-se sobre o que acontece durante uma medição. As muitas interpretações rivais da teoria quântica nasceram deste problema, e resolvê-lo ajudaria a esclarecer o que a teoria diz sobre a realidade física."
   },
   "zh": {
-   "block": "相互竞争的诠释(多世界、波函数坍缩等)给出相同的预言,因此实验很难将它们区分开。",
+   "block": "实验很难区分相互竞争的诠释(多世界、波函数坍缩等):坍缩模型预言的结果与标准量子力学只有细微差别,而这些差别极难探测。",
    "known": "量子力学能极其精确地预测结果的概率。",
    "leads": "用处于量子叠加态的越来越大的物体检验客观坍缩。",
    "s": "测量问题",
@@ -72,8 +72,8 @@
    "u": "https://plato.stanford.edu/entries/qt-measurement/"
   },
   {
-   "t": "Collapse Theories (Stanford Encyclopedia of Philosophy, Summer 2026 Edition)",
-   "u": "https://plato.stanford.edu/archives/sum2026/entries/qm-collapse/",
+   "t": "Collapse Theories (Stanford Encyclopedia of Philosophy)",
+   "u": "https://plato.stanford.edu/entries/qm-collapse/",
    "ty": "reference"
   }
  ],

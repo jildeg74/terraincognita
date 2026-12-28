@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-18",
+ "checked": "2026-12-28",
  "d": "H",
  "i18n": {
   "ar": {
@@ -71,13 +71,13 @@
   },
   {
    "t": "Nobel Prize 2022 for Svante Pääbo",
-   "u": "https://www.mpg.de/19316395/medicine-nobel-prize-2022-for-svante-paabo",
-   "ty": "institution"
+   "ty": "institution",
+   "u": "https://www.mpg.de/19316395/medicine-nobel-prize-2022-for-svante-paabo"
   },
   {
    "t": "The history and evolution of the Denisovan-EPAS1 haplotype in Tibetans",
-   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8179186/",
-   "ty": "study"
+   "ty": "study",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8179186/"
   }
  ],
  "sub": [

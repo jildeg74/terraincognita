@@ -10,12 +10,60 @@
    "f": "src"
   },
   {
+   "q": "premiers-jumeaux",
+   "f": "known"
+  },
+  {
+   "q": "premiers-jumeaux",
+   "f": "src"
+  },
+  {
+   "q": "stockage-energie",
+   "f": "known"
+  },
+  {
+   "q": "stockage-energie",
+   "f": "src"
+  },
+  {
+   "q": "robotique",
+   "f": "src"
+  },
+  {
+   "q": "vaccin-vih",
+   "f": "src"
+  },
+  {
+   "q": "gravite-quantique",
+   "f": "src"
+  },
+  {
+   "q": "ia-economie",
+   "f": "src"
+  },
+  {
+   "q": "moralite",
+   "f": "src"
+  },
+  {
+   "q": "cooperation",
+   "f": "src"
+  },
+  {
+   "q": "biodiversite",
+   "f": "src"
+  },
+  {
+   "q": "vivre-espace",
+   "f": "src"
+  },
+  {
    "k": "sources",
-   "n": 1
+   "n": 8
   },
   {
    "k": "note",
-   "text": "Weekly check of the week-53 quarter (index % 4 == 1), very partial: only alzheimer and matiere-noire were checked this week (searches run and sources reopened); the other 23 questions of the quarter were not checked. alzheimer: leads now mention tau-targeting drugs, citing the UCL news page on interim phase 2 results for diranersen (a 2026 conference presentation, not a journal paper). matiere-noire: no new verified fact, marked as checked. premiers-jumeaux was searched but its status after 7 September 2026 could not be confirmed, so it is not marked as checked. No 'In depth' section added and no new question (not the first session of the month). Open issues unchanged."
+   "text": "Weekly check of the week-53 quarter (index % 4 == 1): 24 of the 25 questions checked (sources reopened and searches run); fleche-temps was not searched this week and is not marked as checked. Text changed in alzheimer (leads: tau-targeting drug diranersen, interim phase 2 results presented at a 2026 conference), premiers-jumeaux (known: 2026 bound claims 240/212/186 and later; independent verification of several full proofs not reported as of late December 2026) and stockage-energie (known: battery pack prices fell about 90% since 2010 but rose 5% in 2026). Sources added or replaced in robotique, vaccin-vih, gravite-quantique, ia-economie, moralite, cooperation (retyped as preprint), biodiversite and vivre-espace (working URLs). The other questions were checked with no verified new fact. No 'In depth' section added and no new question (not the first session of the month). The independent verifier rejected the claims 'refereed' and '246 remains the accepted bound' in premiers-jumeaux (removed). Open issues unchanged."
   }
  ]
 }

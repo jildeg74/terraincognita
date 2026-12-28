@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-28",
  "d": "T",
  "i18n": {
   "ar": {
    "block": "يجب أن يصبح التخزين الذي يدوم أيامًا أرخص بكثير ليحلّ محل محطات الكهرباء التي تعمل عند الطلب.",
-   "known": "انخفضت أسعار البطاريات بنحو 90% منذ عام 2010.",
+   "known": "انخفضت أسعار البطاريات بنحو 90% منذ عام 2010، لكنها ارتفعت 5% في عام 2026، وهو ثاني ارتفاع سنوي فقط في السجلات.",
    "leads": "تقنيات جديدة مصممة لتخزين الطاقة لمدة 100 ساعة أو أكثر.",
    "s": "تخزين الطاقة",
    "t": "كيف يمكن تخزين الطاقة المتجددة بكلفة منخفضة لفترات طويلة؟",
@@ -12,7 +12,7 @@
   },
   "en": {
    "block": "Storage that lasts for days must become much cheaper to replace power plants that run on demand.",
-   "known": "Battery prices have fallen by about 90% since 2010.",
+   "known": "Battery prices have fallen by about 90% since 2010, but they rose 5% in 2026, only the second yearly rise on record.",
    "leads": "New technologies designed to store energy for 100 hours or more.",
    "s": "Energy storage",
    "t": "How can renewable energy be stored cheaply for long periods?",
@@ -20,7 +20,7 @@
   },
   "es": {
    "block": "El almacenamiento que dura varios días debe abaratarse mucho para sustituir a las centrales que producen a demanda.",
-   "known": "Los precios de las baterías han bajado cerca de un 90 % desde 2010.",
+   "known": "Los precios de las baterías han bajado cerca de un 90 % desde 2010, pero subieron un 5 % en 2026, solo la segunda subida anual registrada.",
    "leads": "Nuevas tecnologías diseñadas para almacenar energía durante 100 horas o más.",
    "s": "Almacenar energía",
    "t": "¿Cómo se puede almacenar energía renovable de forma barata durante largos periodos?",
@@ -28,7 +28,7 @@
   },
   "fr": {
    "block": "Le stockage qui dure plusieurs jours doit devenir beaucoup moins cher pour remplacer les centrales pilotables.",
-   "known": "Le prix des batteries a baissé d'environ 90 % depuis 2010.",
+   "known": "Les prix des batteries ont baissé d'environ 90 % depuis 2010, mais ils ont augmenté de 5 % en 2026, seulement la deuxième hausse annuelle jamais enregistrée.",
    "leads": "De nouvelles technologies conçues pour stocker l'énergie 100 heures ou plus.",
    "s": "Stockage d'énergie",
    "t": "Comment stocker l'énergie renouvelable longtemps et à bas coût ?",
@@ -36,7 +36,7 @@
   },
   "hi": {
    "block": "कई दिनों तक चलने वाले भंडारण को मांग पर बिजली देने वाले संयंत्रों की जगह लेने के लिए बहुत सस्ता होना होगा।",
-   "known": "2010 से बैटरी की कीमतें लगभग 90% गिरी हैं।",
+   "known": "2010 से बैटरी की कीमतें लगभग 90% गिरी हैं, लेकिन 2026 में वे 5% बढ़ीं, जो रिकॉर्ड में केवल दूसरी वार्षिक वृद्धि है।",
    "leads": "100 घंटे या उससे अधिक समय तक ऊर्जा संग्रहित करने के लिए बनाई गई नई तकनीकें।",
    "s": "ऊर्जा भंडारण",
    "t": "नवीकरणीय ऊर्जा को लंबे समय तक सस्ते में कैसे संग्रहित किया जा सकता है?",
@@ -44,7 +44,7 @@
   },
   "pt": {
    "block": "O armazenamento que dura vários dias precisa ficar muito mais barato para substituir as usinas que produzem sob demanda.",
-   "known": "Os preços das baterias caíram cerca de 90% desde 2010.",
+   "known": "Os preços das baterias caíram cerca de 90 % desde 2010, mas subiram 5 % em 2026, apenas a segunda alta anual já registrada.",
    "leads": "Novas tecnologias projetadas para armazenar energia por 100 horas ou mais.",
    "s": "Armazenar energia",
    "t": "Como armazenar energia renovável de forma barata por longos períodos?",
@@ -52,7 +52,7 @@
   },
   "zh": {
    "block": "可持续数天的储能必须大幅降低成本，才能取代可按需发电的电厂。",
-   "known": "自2010年以来,电池价格已下降约90%。",
+   "known": "自2010年以来，电池价格已下降约90%，但2026年上涨了5%，这是有记录以来仅有的第二次年度上涨。",
    "leads": "可储能100小时以上的新技术。",
    "s": "储能",
    "t": "如何低成本、长时间地储存可再生能源?",
@@ -74,6 +74,11 @@
    "t": "The design space for long-duration energy storage in decarbonized power systems",
    "ty": "study",
    "u": "https://ideas.repec.org/a/nat/natene/v6y2021i5d10.1038_s41560-021-00796-8.html"
+  },
+  {
+   "t": "Battery pack prices rise for only second time on record as BNEF reports 5% increase in 2026",
+   "ty": "press",
+   "u": "https://www.energy-storage.news/battery-pack-prices-rise-for-only-second-time-on-record-as-bnef-reports-5-increase-in-2026/"
   }
  ],
  "sub": [

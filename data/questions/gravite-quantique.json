@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-28",
  "d": "P",
  "i18n": {
   "ar": {
@@ -74,6 +74,11 @@
    "t": "A tabletop experiment for quantum gravity (AIP Inside Science)",
    "ty": "press",
    "u": "https://www.aip.org/inside-science/a-tabletop-experiment-for-quantum-gravity"
+  },
+  {
+   "t": "Spin entanglement witness for quantum gravity",
+   "ty": "study",
+   "u": "https://wrap.warwick.ac.uk/id/eprint/100523"
   }
  ],
  "sub": [

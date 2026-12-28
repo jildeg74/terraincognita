@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-07",
+ "checked": "2026-12-28",
  "d": "V",
  "i18n": {
   "ar": {
@@ -71,9 +71,14 @@
    "u": "https://repository.up.ac.za/items/ea42cc12-766e-4bd2-ad7b-0982b8298db1"
   },
   {
-   "t": "HIV prevention drug hailed as a 'breakthrough' gets FDA approval",
+   "t": "Vaccination with mRNA-encoded nanoparticles drives early maturation of HIV bnAb precursors in humans",
+   "ty": "study",
+   "u": "https://pubmed.ncbi.nlm.nih.gov/40373112/"
+  },
+  {
+   "t": "Last year was disaster for an HIV vaccine trial. This year? A new way forward",
    "ty": "press",
-   "u": "https://www.nhpr.org/2025-06-18/hiv-prevention-drug-hailed-as-a-breakthrough-gets-fda-approval"
+   "u": "https://www.npr.org/2026/01/22/nx-s1-5683201/last-year-was-disaster-for-an-hiv-vaccine-trial-this-year-a-new-way-forward"
   }
  ],
  "sub": [

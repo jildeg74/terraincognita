@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-28",
  "d": "I",
  "i18n": {
   "ar": {
@@ -75,6 +75,11 @@
    "t": "Generative AI at Work",
    "ty": "study",
    "u": "https://econpapers.repec.org/RePEc:oup:qjecon:v:140:y:2025:i:2:p:889-942."
+  },
+  {
+   "t": "Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of Artificial Intelligence",
+   "ty": "preprint",
+   "u": "https://digitaleconomy.stanford.edu/publication/canaries-in-the-coal-mine-six-facts-about-the-recent-employment-effects"
   }
  ],
  "sub": [

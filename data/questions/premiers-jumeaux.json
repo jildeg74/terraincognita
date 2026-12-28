@@ -1,10 +1,10 @@
 {
- "checked": "2026-11-30",
+ "checked": "2026-12-28",
  "d": "M",
  "i18n": {
   "ar": {
    "block": "يبدو أن خفض الفرق إلى 2 يحتاج إلى أفكار جديدة جذريًا.",
-   "known": "منذ عام 2013 نعلم بوجود عدد لا نهائي من أزواج الأعداد الأولية التي يفصل بينها فارق محدود؛ وفي عام 2014 وصل الحد إلى 246. وفي عام 2026 أعلنت تقارير نُشرت على الإنترنت، استعان عدد منها بالذكاء الاصطناعي، عن حدود أصغر تصل إلى 186 (OpenAI). والتحقق الحاسوبي من ذلك البرهان يسلّم ببعض الخطوات دون إثباتها، وحتى 7 سبتمبر 2026 لم يُعلَن عن أي تحقق مستقل كامل من الحدود الجديدة.",
+   "known": "منذ عام 2013 نعلم بوجود عدد لا نهائي من أزواج الأعداد الأولية التي يفصل بينها فارق محدود؛ وفي عام 2014 وصل الحد إلى 246. وفي عام 2026 أعلنت تقارير نُشرت على الإنترنت، استعان عدد منها بالذكاء الاصطناعي، عن حدود أصغر: 240 (Stadlmann) و212 (Axiom) و186 (OpenAI)، ثم ادعاءات لاحقة أدنى منها. والتحقق الحاسوبي من بعض هذه البراهين يسلّم ببعض الخطوات الأساسية دون إثباتها. وحتى نهاية ديسمبر 2026 لم يُعلَن عن تحقق مستقل من عدة براهين كاملة من هذه البراهين.",
    "leads": "تحسينات على طرائق الغربال.",
    "s": "الأعداد الأولية التوأم",
    "t": "هل يوجد عدد لا نهائي من الأعداد الأولية التوأم؟",
@@ -12,7 +12,7 @@
   },
   "en": {
    "block": "Bringing the gap down to 2 seems to need fundamentally new ideas.",
-   "known": "Since 2013 we know there are infinitely many pairs of primes separated by a bounded gap; in 2014 the bound reached 246. In 2026, reports posted online, several using AI, claimed smaller bounds, down to 186 (OpenAI). The computer check of that proof takes some steps as given, and as of 7 September 2026 no independent verification of the complete new bounds had been reported.",
+   "known": "Since 2013 we know there are infinitely many pairs of primes separated by a bounded gap; in 2014 the bound reached 246. In 2026, reports posted online, several using AI, claimed smaller bounds: 240 (Stadlmann), 212 (Axiom), 186 (OpenAI) and later claims lower still. The computer checks of some of these proofs take key steps as given. As of late December 2026, independent verification of several of the full proofs had not been reported.",
    "leads": "Refinements of sieve methods.",
    "s": "Twin primes",
    "t": "Are there infinitely many twin primes?",
@@ -20,7 +20,7 @@
   },
   "es": {
    "block": "Reducir la distancia a 2 parece requerir ideas radicalmente nuevas.",
-   "known": "Desde 2013 sabemos que hay infinitos pares de primos separados por una distancia acotada; en 2014 la cota llegó a 246. En 2026, trabajos difundidos en internet, varios con ayuda de la IA, anunciaron cotas menores, hasta 186 (OpenAI). La verificación informática de esa demostración da por supuestos algunos pasos, y a 7 de septiembre de 2026 no se había informado de ninguna verificación independiente completa de las nuevas cotas.",
+   "known": "Desde 2013 sabemos que hay infinitos pares de primos separados por una distancia acotada; en 2014 la cota llegó a 246. En 2026, trabajos difundidos en internet, varios con ayuda de la IA, anunciaron cotas menores: 240 (Stadlmann), 212 (Axiom), 186 (OpenAI) y otras posteriores aún más bajas. Las verificaciones informáticas de algunas de esas demostraciones dan por supuestos pasos clave. A finales de diciembre de 2026 no se había informado de la verificación independiente de varias de las demostraciones completas.",
    "leads": "Refinamientos de los métodos de criba.",
    "s": "Primos gemelos",
    "t": "¿Hay infinitos primos gemelos?",
@@ -28,7 +28,7 @@
   },
   "fr": {
    "block": "Descendre l'écart jusqu'à 2 semble demander des idées fondamentalement nouvelles.",
-   "known": "Depuis 2013, on sait qu'il existe une infinité de paires de nombres premiers séparés par un écart borné ; en 2014, la borne a atteint 246. En 2026, des travaux mis en ligne, dont plusieurs utilisant l'IA, ont annoncé des bornes plus petites, jusqu'à 186 (OpenAI). La vérification informatique de cette preuve admet certaines étapes sans les démontrer, et au 7 septembre 2026 aucune vérification indépendante de l'ensemble des nouvelles bornes n'avait été signalée.",
+   "known": "Depuis 2013, on sait qu'il existe une infinité de paires de nombres premiers séparés par un écart borné ; en 2014, la borne a atteint 246. En 2026, des travaux mis en ligne, dont plusieurs utilisant l'IA, ont annoncé des bornes plus petites : 240 (Stadlmann), 212 (Axiom), 186 (OpenAI), puis d'autres encore plus basses. Les vérifications informatiques de certaines de ces preuves admettent des étapes clés sans les démontrer. Fin décembre 2026, la vérification indépendante de plusieurs de ces preuves complètes n'avait pas été signalée.",
    "leads": "Raffinements des méthodes de crible.",
    "s": "Premiers jumeaux",
    "t": "Existe-t-il une infinité de nombres premiers jumeaux ?",
@@ -36,7 +36,7 @@
   },
   "hi": {
    "block": "अंतर को 2 तक लाने के लिए मूलभूत रूप से नए विचार चाहिए लगते हैं।",
-   "known": "2013 से हम जानते हैं कि सीमित अंतर वाले अभाज्य संख्याओं के अनंत जोड़े हैं; 2014 में यह सीमा 246 तक पहुँची। 2026 में ऑनलाइन जारी की गई रिपोर्टों ने, जिनमें से कई में AI का उपयोग हुआ, इससे छोटी सीमाओं का दावा किया, जो 186 (OpenAI) तक जाती हैं। उस प्रमाण की कंप्यूटर जाँच कुछ चरणों को सिद्ध किए बिना मान लेती है, और 7 सितंबर 2026 तक नई सीमाओं के पूर्ण स्वतंत्र सत्यापन की कोई सूचना नहीं थी।",
+   "known": "2013 से हम जानते हैं कि सीमित अंतर वाले अभाज्य संख्याओं के अनंत जोड़े हैं; 2014 में यह सीमा 246 तक पहुँची। 2026 में ऑनलाइन जारी की गई रिपोर्टों ने, जिनमें से कई में AI का उपयोग हुआ, इससे छोटी सीमाओं का दावा किया: 240 (Stadlmann), 212 (Axiom), 186 (OpenAI) और उसके बाद और भी कम सीमाओं के दावे। इनमें से कुछ प्रमाणों की कंप्यूटर जाँच मुख्य चरणों को सिद्ध किए बिना मान लेती है। दिसंबर 2026 के अंत तक कई पूर्ण प्रमाणों के स्वतंत्र सत्यापन की सूचना नहीं थी।",
    "leads": "छलनी विधियों का परिष्कार।",
    "s": "जुड़वाँ अभाज्य",
    "t": "क्या जुड़वाँ अभाज्य संख्याएँ अनंत हैं?",
@@ -44,7 +44,7 @@
   },
   "pt": {
    "block": "Reduzir essa distância para 2 parece exigir ideias fundamentalmente novas.",
-   "known": "Desde 2013 sabemos que há infinitos pares de primos separados por uma distância limitada; em 2014 o limite chegou a 246. Em 2026, trabalhos divulgados na internet, vários com uso de IA, anunciaram limites menores, até 186 (OpenAI). A verificação computacional dessa prova toma alguns passos como dados, e até 7 de setembro de 2026 não havia notícia de verificação independente completa dos novos limites.",
+   "known": "Desde 2013 sabemos que há infinitos pares de primos separados por uma distância limitada; em 2014 o limite chegou a 246. Em 2026, trabalhos divulgados na internet, vários com uso de IA, anunciaram limites menores: 240 (Stadlmann), 212 (Axiom), 186 (OpenAI) e outros posteriores ainda mais baixos. As verificações computacionais de algumas dessas provas tomam passos essenciais como dados. No fim de dezembro de 2026, não havia notícia da verificação independente de várias das provas completas.",
    "leads": "Refinamentos dos métodos de crivo.",
    "s": "Primos gêmeos",
    "t": "Existem infinitos primos gêmeos?",
@@ -52,7 +52,7 @@
   },
   "zh": {
    "block": "要把间距降到2,似乎需要全新的思想。",
-   "known": "自2013年起，我们知道存在无穷多对间距有界的素数；2014年这个界降至246。2026年，一些发布在网上的报告（其中多篇使用了人工智能）宣称得到了更小的界，最低为186（OpenAI）。该证明的计算机验证将某些步骤作为假定直接采用，而且截至2026年9月7日，尚无关于这些新界得到完整独立验证的报道。",
+   "known": "自2013年起，我们知道存在无穷多对间距有界的素数；2014年这个界降至246。2026年，一些发布在网上的报告（其中多篇使用了人工智能）宣称得到了更小的界：240（Stadlmann）、212（Axiom）、186（OpenAI），之后还有更低的声明。其中一些证明的计算机验证将关键步骤作为假定直接采用。截至2026年12月底，尚未有报道称其中数个完整证明已获独立验证。",
    "leads": "筛法的改进。",
    "s": "孪生素数",
    "t": "孪生素数有无穷多对吗?",
@@ -66,11 +66,6 @@
  "n": 1,
  "src": [
   {
-   "t": "The bounded gaps between primes Polymath project: a retrospective (arXiv)",
-   "ty": "preprint",
-   "u": "https://arxiv.org/abs/1409.8361"
-  },
-  {
    "t": "Bounded Gaps Between Primes -- from Wolfram MathWorld",
    "ty": "encyclopedia",
    "u": "https://mathworld.wolfram.com/BoundedGapsBetweenPrimes.html"
@@ -79,6 +74,11 @@
    "t": "Variants of the Selberg sieve, and bounded intervals containing many primes",
    "ty": "study",
    "u": "https://link.springer.com/article/10.1186%2Fs40687-014-0012-7"
+  },
+  {
+   "t": "A human set a new mathematical record. Then AI came for it",
+   "ty": "press",
+   "u": "https://www.sciencenews.org/article/human-math-record-twin-primes-openai"
   }
  ],
  "sub": [

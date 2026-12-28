@@ -51,11 +51,11 @@
    "why": "Parece ser um exemplo típico de problema muito simples de enunciar, mas extremamente difícil de resolver. Segundo um ponto de vista, representa uma grande classe de problemas semelhantes, por isso avanços em métodos gerais para essa classe seriam muito importantes."
   },
   "zh": {
-   "block": "数学可能还缺少工具;它是一条简单的规则，没有已知的结构可供利用。",
+   "block": "数学可能还缺少工具；它是一条简单的规则，没有已知的结构可供利用。",
    "known": "它已对极大的数验证过，2019年陶哲轩证明，几乎所有起始值都会变得很小。",
    "leads": "概率方法，计算机辅助证明。",
    "s": "考拉兹猜想",
-   "t": "考拉兹数列总会以1结束吗?",
+   "t": "考拉兹数列总会以1结束吗？",
    "why": "它似乎是“极易表述、极难解决”问题的典型例子。有一种观点认为，它代表了一大类相似的问题，因此在针对这类问题的一般方法上取得进展将非常重要。"
   }
  },

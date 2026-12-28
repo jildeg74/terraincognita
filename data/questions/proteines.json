@@ -51,11 +51,11 @@
    "why": "Ser capaz de projetar novas proteínas à vontade poderia gerar blocos de construção para vacinas, moléculas que bloqueiam interações entre proteínas, enzimas sob medida e novos materiais."
   },
   "zh": {
-   "block": "形状并不是全部:运动、相互作用和功能仍然很难预测。",
+   "block": "形状并不是全部：运动、相互作用和功能仍然很难预测。",
    "known": "AlphaFold能预测几乎所有已知蛋白质的形状。",
    "leads": "从零开始设计蛋白质的生成模型，定制酶和药物。",
    "s": "蛋白质设计",
-   "t": "我们能预测任意蛋白质的功能并随意设计新蛋白质吗?",
+   "t": "我们能预测任意蛋白质的功能并随意设计新蛋白质吗？",
    "why": "如果能够随心设计新的蛋白质，就可能制造出用于疫苗的基础构件、阻断蛋白质之间相互作用的分子、定制的酶以及新材料。"
   }
  },

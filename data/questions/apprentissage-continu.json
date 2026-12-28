@@ -51,11 +51,11 @@
    "why": "As redes neurais tendem a esquecer tarefas anteriores quando aprendem novas. Os pesquisadores consideram crucial para o desenvolvimento da inteligência artificial aprender tarefas uma após a outra: resolver isso poderia permitir que os sistemas de IA continuem adquirindo novas habilidades ao longo do tempo sem perder as antigas."
   },
   "zh": {
-   "block": "学习新东西往往会抹掉旧知识(灾难性遗忘)。",
+   "block": "学习新东西往往会抹掉旧知识（灾难性遗忘）。",
    "known": "如今的模型大多在训练结束后就停止学习。",
    "leads": "外部记忆系统，对模型进行有针对性的稀疏更新。",
    "s": "持续学习",
-   "t": "人工智能能像人一样不断从经验中学习吗?",
+   "t": "人工智能能像人一样不断从经验中学习吗？",
    "why": "神经网络在学习新任务时往往会忘记之前的任务。研究人员认为，依次学习多项任务的能力对人工智能的发展至关重要：解决这一问题可以让人工智能系统随着时间不断掌握新技能，而不丢失旧技能。"
   }
  },

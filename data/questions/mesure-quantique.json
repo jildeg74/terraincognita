@@ -51,11 +51,11 @@
    "why": "As próprias regras da teoria quântica parecem contradizer-se sobre o que acontece durante uma medição. As muitas interpretações rivais da teoria quântica nasceram deste problema, e resolvê-lo ajudaria a esclarecer o que a teoria diz sobre a realidade física."
   },
   "zh": {
-   "block": "实验很难区分相互竞争的诠释(多世界、波函数坍缩等):坍缩模型预言的结果与标准量子力学只有细微差别，而这些差别极难探测。",
+   "block": "实验很难区分相互竞争的诠释（多世界、波函数坍缩等）：坍缩模型预言的结果与标准量子力学只有细微差别，而这些差别极难探测。",
    "known": "量子力学能极其精确地预测结果的概率。",
    "leads": "用处于量子叠加态的越来越大的物体检验客观坍缩。",
    "s": "测量问题",
-   "t": "测量一个量子系统时到底发生了什么?",
+   "t": "测量一个量子系统时到底发生了什么？",
    "why": "量子理论自身的规则在测量时会发生什么这一点上似乎相互矛盾。量子理论众多相互竞争的诠释正是由这个问题产生的，解决它将有助于厘清这一理论对物理实在究竟说了什么。"
   }
  },

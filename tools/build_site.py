@@ -58,6 +58,13 @@ head = head.replace('<style>', '<script type="application/ld+json">' + json.dump
 te = page.index('</title>') + len('</title>')
 html = head + page[:te] + '\n' + page[te:].replace('<div class="wrap">', '</head><body>\n<div class="wrap">', 1) + '\n' + build_pages.CFWA + '\n</body></html>\n'
 
+import html as _h
+_en = sorted(docs, key=lambda d: d['i18n']['en']['t'])
+_ns = ('<noscript><section style="max-width:860px;margin:24px auto;padding:0 16px;font:16px/1.5 system-ui,sans-serif"><h2>All questions</h2>'
+       '<p>The interactive map needs JavaScript. Every question is also available as a plain page: '
+       '<a href="en/index.html">list by field</a>, <a href="en/about.html">about</a>, <a href="data.json">open data</a>.</p><ul>'
+       + ''.join('<li><a href="en/%s.html">%s</a></li>' % (d['id'], _h.escape(d['i18n']['en']['t'])) for d in _en) + '</ul></section></noscript>')
+html = html.replace('<p id="how" class="how"></p>', '<p id="how" class="how"></p>' + _ns, 1)
 os.makedirs(out, exist_ok=True)
 urls, extra = build_pages.build(src_page, docs, out, changes)
 html = html.replace('const EXTRA={};', 'const EXTRA=' + dump(extra) + ';', 1)

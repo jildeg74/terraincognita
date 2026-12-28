@@ -33,7 +33,7 @@
     "state": "يُقدَّر أن 57 مليون شخص كانوا يعيشون مع الخرف في العالم عام 2019، ويُتوقع أن يصل العدد إلى 153 مليونًا بحلول عام 2050 [1]. ويُعرَّف مرض ألزهايمر في الدماغ بلويحات الأميلويد وتشابكات بروتين تاو، لكن معظم المرضى تظهر لديهم أيضًا أنواع أخرى من التلف في الوقت نفسه [2]. وقدّرت لجنة تابعة لمجلة لانسيت عام 2024 أن 14 عامل خطر قابلًا للتعديل، منها ضعف البصر غير المعالج وارتفاع الكوليسترول الضار LDL، تفسّر قرابة نصف خطر الإصابة بالخرف [1]."
    },
    "known": "تتراكم لويحات الأميلويد وبروتين تاو. وتبطئ الأجسام المضادة لـ الأميلويد التدهور بعض الشيء.",
-   "leads": "الالتهاب العصبي، ودور محتمل للعدوى الفيروسية، ومؤشرات حيوية في الدم للتشخيص المبكر. أدوية تستهدف بروتين تاو: عُرضت في مؤتمر عام 2026 نتائج مرحلية من المرحلة الثانية للدواء ديرانرسن.",
+   "leads": "الالتهاب العصبي، ودور محتمل للعدوى الفيروسية، ومؤشرات حيوية في الدم للتشخيص المبكر، وأدوية تستهدف بروتين تاو: عُرضت في مؤتمر عام 2026 نتائج مرحلية من المرحلة الثانية للدواء ديرانرسن.",
    "s": "ألزهايمر",
    "t": "ما سبب مرض ألزهايمر؟",
    "why": "مرض ألزهايمر هو أكثر أشكال الخرف شيوعًا، والخرف سبب رئيسي للوفاة والاعتماد على الغير في الشيخوخة، ويثقل كاهل الأسر أيضًا. ومعرفة سببه قد تقود إلى علاجات تفعل أكثر من مجرد إبطاء التدهور بشكل متواضع."
@@ -47,7 +47,7 @@
     "state": "An estimated 57 million people lived with dementia worldwide in 2019, a number projected to reach 153 million by 2050 [1]. Alzheimer's disease is defined in the brain by amyloid plaques and tau tangles, but most patients also show other kinds of damage at the same time [2]. A 2024 Lancet Commission estimated that 14 modifiable risk factors, including untreated vision loss and high LDL cholesterol, account for nearly half of the risk of dementia [1]."
    },
    "known": "Amyloid plaques and tau protein build up. Anti-amyloid antibodies slow decline somewhat.",
-   "leads": "Neuroinflammation, a possible role for viral infections, blood biomarkers for early diagnosis. Tau-targeting drugs: interim phase 2 results for diranersen were presented at a 2026 conference.",
+   "leads": "Neuroinflammation, a possible role for viral infections, blood biomarkers for early diagnosis, and drugs aimed at tau: interim phase 2 results for diranersen were presented at a 2026 conference.",
    "s": "Alzheimer's",
    "t": "What causes Alzheimer's disease?",
    "why": "Alzheimer's is the most common form of dementia, a leading cause of death and dependency in old age that also burdens families. Knowing its cause could lead to treatments that do more than modestly slow decline."
@@ -61,7 +61,7 @@
     "state": "Se estima que 57 millones de personas vivían con demencia en el mundo en 2019, una cifra que podría llegar a 153 millones en 2050 [1]. En el cerebro, la enfermedad de Alzheimer se define por placas amiloides y ovillos de proteína tau, pero la mayoría de los pacientes presentan también otros tipos de daño al mismo tiempo [2]. Una comisión de The Lancet de 2024 estimó que 14 factores de riesgo modificables, entre ellos la pérdida de visión no tratada y el colesterol LDL alto, explican casi la mitad del riesgo de demencia [1]."
    },
    "known": "Se acumulan placas de amiloide y proteína tau. Los anticuerpos contra el amiloide frenan algo el deterioro.",
-   "leads": "Neuroinflamación, un posible papel de las infecciones víricas, biomarcadores en sangre para el diagnóstico temprano. Fármacos dirigidos a la proteína tau: se presentaron en un congreso de 2026 resultados intermedios de fase 2 del diranersén.",
+   "leads": "Neuroinflamación, un posible papel de las infecciones víricas, biomarcadores en sangre para el diagnóstico temprano y fármacos dirigidos a la proteína tau: se presentaron en un congreso de 2026 resultados intermedios de fase 2 del diranersén.",
    "s": "Alzheimer",
    "t": "¿Qué causa la enfermedad de Alzheimer?",
    "why": "El alzhéimer es la forma más común de demencia, una causa principal de muerte y dependencia en la vejez que también pesa sobre las familias. Conocer su causa podría llevar a tratamientos que hagan algo más que frenar modestamente el deterioro."
@@ -75,7 +75,7 @@
     "state": "On estime que 57 millions de personnes vivaient avec une démence dans le monde en 2019, un nombre qui pourrait atteindre 153 millions d'ici 2050 [1]. Dans le cerveau, la maladie d'Alzheimer se définit par des plaques amyloïdes et des enchevêtrements de protéine tau, mais la plupart des patients présentent aussi d'autres lésions en même temps [2]. Une commission du Lancet de 2024 a estimé que 14 facteurs de risque modifiables, dont une perte de vision non corrigée et un taux élevé de cholestérol LDL, représentent près de la moitié du risque de démence [1]."
    },
    "known": "Les plaques amyloïdes et la protéine tau s'accumulent. Les anticorps anti-amyloïdes ralentissent un peu le déclin.",
-   "leads": "Neuro-inflammation, rôle possible d'infections virales, biomarqueurs sanguins pour diagnostiquer tôt. Médicaments ciblant la protéine tau : des résultats intermédiaires de phase 2 pour le diranersen ont été présentés lors d'un congrès en 2026.",
+   "leads": "Neuro-inflammation, rôle possible d'infections virales, biomarqueurs sanguins pour diagnostiquer tôt, et médicaments ciblant la protéine tau : des résultats intermédiaires de phase 2 pour le diranersen ont été présentés lors d'un congrès en 2026.",
    "s": "Alzheimer",
    "t": "Qu'est-ce qui cause la maladie d'Alzheimer ?",
    "why": "La maladie d'Alzheimer est la forme la plus courante de démence, une cause majeure de décès et de dépendance chez les personnes âgées qui pèse aussi sur les familles. Connaître sa cause pourrait mener à des traitements qui font plus que ralentir modestement le déclin."
@@ -89,7 +89,7 @@
     "state": "अनुमान है कि 2019 में दुनिया भर में 5.7 करोड़ लोग डिमेंशिया के साथ जी रहे थे, और 2050 तक यह संख्या 15.3 करोड़ तक पहुँच सकती है [1]। मस्तिष्क में अल्ज़ाइमर रोग की पहचान एमिलॉइड प्लाक और टाउ प्रोटीन के उलझे गुच्छों से होती है, लेकिन अधिकांश रोगियों में साथ-साथ अन्य प्रकार की क्षति भी दिखती है [2]। 2024 के एक लैंसेट आयोग ने अनुमान लगाया कि 14 बदले जा सकने वाले जोखिम कारक, जिनमें बिना इलाज की दृष्टि-हानि और ऊँचा LDL कोलेस्ट्रॉल शामिल हैं, डिमेंशिया के लगभग आधे जोखिम के लिए ज़िम्मेदार हैं [1]।"
    },
    "known": "एमिलॉइड प्लाक और टाउ प्रोटीन जमा होते हैं। एंटी-एमिलॉइड एंटीबॉडी गिरावट को कुछ हद तक धीमा करती हैं।",
-   "leads": "तंत्रिका-सूजन, वायरल संक्रमणों की संभावित भूमिका, शुरुआती निदान के लिए रक्त बायोमार्कर। टाउ प्रोटीन को लक्ष्य बनाने वाली दवाएँ: 2026 के एक सम्मेलन में डिरानर्सेन के फेज़ 2 परीक्षण के अंतरिम परिणाम प्रस्तुत किए गए।",
+   "leads": "तंत्रिका-सूजन, वायरल संक्रमणों की संभावित भूमिका, शुरुआती निदान के लिए रक्त बायोमार्कर, और टाउ प्रोटीन को लक्ष्य बनाने वाली दवाएँ: 2026 के एक सम्मेलन में डिरानर्सेन के फेज़ 2 परीक्षण के अंतरिम परिणाम प्रस्तुत किए गए।",
    "s": "अल्ज़ाइमर",
    "t": "अल्ज़ाइमर रोग का कारण क्या है?",
    "why": "अल्ज़ाइमर डिमेंशिया का सबसे आम रूप है, जो बुढ़ापे में मृत्यु और दूसरों पर निर्भरता का एक प्रमुख कारण है और परिवारों पर भी बोझ डालता है। इसका कारण जानने से ऐसे उपचार मिल सकते हैं जो गिरावट को केवल थोड़ा धीमा करने से अधिक कर सकें।"
@@ -103,7 +103,7 @@
     "state": "Estima-se que 57 milhões de pessoas viviam com demência no mundo em 2019, um número que poderá chegar a 153 milhões em 2050 [1]. No cérebro, a doença de Alzheimer define-se por placas amiloides e emaranhados de proteína tau, mas a maioria dos doentes apresenta também outros tipos de lesões ao mesmo tempo [2]. Uma comissão da revista The Lancet de 2024 estimou que 14 fatores de risco modificáveis, incluindo a perda de visão não corrigida e o colesterol LDL elevado, explicam quase metade do risco de demência [1]."
    },
    "known": "Placas de amiloide e a proteína tau se acumulam. Anticorpos anti-amiloide retardam um pouco o declínio.",
-   "leads": "Neuroinflamação, um possível papel de infecções virais, biomarcadores no sangue para diagnóstico precoce. Medicamentos que visam a proteína tau: resultados intermediários de fase 2 do diranersen foram apresentados em um congresso em 2026.",
+   "leads": "Neuroinflamação, um possível papel de infecções virais, biomarcadores no sangue para diagnóstico precoce e medicamentos que visam a proteína tau: resultados intermediários de fase 2 do diranersen foram apresentados em um congresso em 2026.",
    "s": "Alzheimer",
    "t": "O que causa a doença de Alzheimer?",
    "why": "O Alzheimer é a forma mais comum de demência, uma das principais causas de morte e dependência na velhice que também pesa sobre as famílias. Conhecer sua causa poderia levar a tratamentos que façam mais do que retardar modestamente o declínio."
@@ -117,7 +117,7 @@
     "state": "据估计，2019年全球约有5700万人患有痴呆症，预计到2050年将达到1.53亿人[1]。阿尔茨海默病在大脑中的标志是淀粉样斑块和tau蛋白缠结，但大多数患者同时还存在其他类型的损伤[2]。2024年《柳叶刀》委员会估计，14个可改变的风险因素（包括未矫正的视力丧失和高LDL胆固醇）约占痴呆风险的近一半[1]。"
    },
    "known": "淀粉样斑块和tau蛋白会不断堆积。抗淀粉样蛋白抗体能在一定程度上减缓衰退。",
-   "leads": "神经炎症,病毒感染可能起的作用,用于早期诊断的血液生物标志物。针对tau蛋白的药物：diranersen的2期试验中期结果已于2026年在一次会议上公布。",
+   "leads": "神经炎症,病毒感染可能起的作用,用于早期诊断的血液生物标志物,以及针对tau蛋白的药物：diranersen的2期试验中期结果已于2026年在一次会议上公布。",
    "s": "阿尔茨海默病",
    "t": "阿尔茨海默病的成因是什么?",
    "why": "阿尔茨海默病是最常见的痴呆形式，而痴呆是老年人死亡和失能的主要原因之一，也给家庭带来沉重负担。弄清其病因可能带来比仅仅略微减缓衰退更有效的治疗。"

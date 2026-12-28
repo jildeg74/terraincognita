@@ -51,9 +51,9 @@
    "why": "O cérebro humano funciona com 20 watts ou menos, enquanto a IA consome enormes quantidades de eletricidade e sobrecarrega as redes elétricas. Computadores que funcionem mais como o cérebro poderiam reduzir significativamente a pegada energética da IA."
   },
   "zh": {
-   "block": "如今的芯片把存储和计算分开,这会浪费能量。",
+   "block": "如今的芯片把存储和计算分开，这会浪费能量。",
    "known": "人脑只需约20瓦的功率就能运转。",
-   "leads": "类脑芯片,模拟计算和光计算。",
+   "leads": "类脑芯片，模拟计算和光计算。",
    "s": "类脑计算",
    "t": "计算机能变得和大脑一样节能吗?",
    "why": "人脑的功耗只有20瓦或更低，而人工智能消耗大量电力，给电网带来压力。更像大脑那样工作的计算机，有可能大幅降低人工智能的能源足迹。"

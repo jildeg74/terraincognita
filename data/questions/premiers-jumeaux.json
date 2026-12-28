@@ -51,7 +51,7 @@
    "why": "Saber se os pares de primos próximos continuam para sempre diria até que ponto os primos podem continuar agrupados; o trabalho sobre isto já produziu novos métodos e uma colaboração online entre matemáticos."
   },
   "zh": {
-   "block": "要把间距降到2,似乎需要全新的思想。",
+   "block": "要把间距降到2，似乎需要全新的思想。",
    "known": "自2013年起，我们知道存在无穷多对间距有界的素数；2014年这个界降至246。2026年，一些发布在网上的报告（其中多篇使用了人工智能）宣称得到了更小的界：240（Stadlmann）、212（Axiom）、186（OpenAI），之后还有更低的声明。其中一些证明的计算机验证将关键步骤作为假定直接采用。截至2026年12月底，尚未有报道称其中数个完整证明已获独立验证。",
    "leads": "筛法的改进。",
    "s": "孪生素数",

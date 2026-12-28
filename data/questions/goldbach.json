@@ -51,7 +51,7 @@
    "why": "Como muitos problemas sobre somas de números primos, depende de aproveitar ao máximo a informação limitada que temos sobre como os primos estão distribuídos. Uma versão muito próxima para os números ímpares tem servido de banco de ensaio que afina as técnicas de teoria dos números."
   },
   "zh": {
-   "block": "尽管努力了近三个世纪,仍没有对所有偶数的证明。",
+   "block": "尽管努力了近三个世纪，仍没有对所有偶数的证明。",
    "known": "已用计算机验证到4 × 10^18。针对奇数的较弱版本于2013年被证明。",
    "leads": "解析数论和筛法。",
    "s": "哥德巴赫猜想",

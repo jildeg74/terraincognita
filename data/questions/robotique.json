@@ -51,9 +51,9 @@
    "why": "Alguns líderes do setor de tecnologia afirmam que robôs humanoides poderão realizar cirurgias, substituir operários de fábrica ou servir como ajudantes em casa, mas os robôs ainda têm dificuldade com coisas que achamos fáceis, como pegar um copo. Responder a esta pergunta mostraria se, e quando, esses usos são realistas."
   },
   "zh": {
-   "block": "与文本相比,关于身体技能的数据很少。",
-   "known": "机器人在工厂里表现出色,但在家庭这样杂乱的环境里很吃力;对我们容易的事,对它们往往很难。",
-   "leads": "机器人基础模型,仿真训练,人形机器人。",
+   "block": "与文本相比，关于身体技能的数据很少。",
+   "known": "机器人在工厂里表现出色，但在家庭这样杂乱的环境里很吃力;对我们容易的事，对它们往往很难。",
+   "leads": "机器人基础模型，仿真训练，人形机器人。",
    "s": "通用机器人",
    "t": "机器人能像我们一样应对物理世界吗?",
    "why": "一些科技界领袖声称，人形机器人将能够做手术、取代工厂工人或在家中充当帮手，但机器人仍难以完成我们觉得很简单的事情，比如拿起一个玻璃杯。回答这个问题，将表明这些用途是否现实、何时能够实现。"

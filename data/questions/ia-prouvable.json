@@ -51,9 +51,9 @@
    "why": "Saídas erradas de redes neurais podem ter consequências custosas, e testes por si só podem não mostrar que um sistema de IA evita comportamentos perigosos. Provas matemáticas poderiam dar fortes garantias de segurança, como os altos padrões já exigidos para infraestruturas críticas."
   },
   "zh": {
-   "block": "神经网络太庞大、太不透明,现有的证明方法无法应对。",
+   "block": "神经网络太庞大、太不透明，现有的证明方法无法应对。",
    "known": "形式化验证已经证明了一些关键软件的正确性。",
-   "leads": "验证小的部分或输出,能自己写出可检验证明的AI。",
+   "leads": "验证小的部分或输出，能自己写出可检验证明的AI。",
    "s": "可证明安全的AI",
    "t": "我们能用数学方法证明一个AI系统是安全的吗?",
    "why": "神经网络的错误输出可能造成高昂的代价，而仅靠测试可能无法证明人工智能系统能避免危险行为。数学证明可以提供强有力的安全保证，就像关键基础设施已被要求达到的高标准一样。"

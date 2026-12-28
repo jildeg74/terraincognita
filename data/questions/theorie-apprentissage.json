@@ -51,9 +51,9 @@
    "why": "A aprendizagem profunda funciona muito bem na prática, mas ainda não percebemos porquê. Saber porque é que as redes generalizam poderia explicar comportamentos intrigantes, como aprender a partir de rótulos com ruído, e sugerir métodos de treino que memorizam menos e generalizam melhor."
   },
   "zh": {
-   "block": "目前没有完整的理论来解释其原因,也无法预测它何时会失效。",
-   "known": "用有限数据训练的巨型网络仍然能处理新样本,这与经典统计学相悖。",
-   "leads": "缩放定律,无限宽度极限,学习动力学研究。",
+   "block": "目前没有完整的理论来解释其原因，也无法预测它何时会失效。",
+   "known": "用有限数据训练的巨型网络仍然能处理新样本，这与经典统计学相悖。",
+   "leads": "缩放定律，无限宽度极限，学习动力学研究。",
    "s": "深度学习理论",
    "t": "为什么深度神经网络的泛化能力这么强?",
    "why": "深度学习在实践中效果很好，但我们还不明白其中的原因。了解神经网络为何能泛化，可能解释一些令人困惑的现象（例如能从带噪声的标签中学习），并启发出记忆更少、泛化更好的训练方法。"

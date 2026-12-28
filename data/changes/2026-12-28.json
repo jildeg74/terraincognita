@@ -1,0 +1,21 @@
+{
+ "date": "2026-12-28",
+ "items": [
+  {
+   "q": "alzheimer",
+   "f": "leads"
+  },
+  {
+   "q": "alzheimer",
+   "f": "src"
+  },
+  {
+   "k": "sources",
+   "n": 1
+  },
+  {
+   "k": "note",
+   "text": "Weekly check of the week-53 quarter (index % 4 == 1), very partial: only alzheimer and matiere-noire were checked this week (searches run and sources reopened); the other 23 questions of the quarter were not checked. alzheimer: leads now mention tau-targeting drugs, citing the UCL news page on interim phase 2 results for diranersen (a 2026 conference presentation, not a journal paper). matiere-noire: no new verified fact, marked as checked. premiers-jumeaux was searched but its status after 7 September 2026 could not be confirmed, so it is not marked as checked. No 'In depth' section added and no new question (not the first session of the month). Open issues unchanged."
+  }
+ ]
+}
